@@ -1,0 +1,269 @@
+{
+  "version": "0.3.1",
+  "stories": [
+    {
+      "id": "dhruva",
+      "title": "The Prince Who Found a Greater Treasure",
+      "value": "Hope & determination",
+      "subtitle": "A hurt young prince sets out on an unexpected spiritual journey.",
+      "art": 0,
+      "week": 9,
+      "sources": [
+        {
+          "reference": "SB 4.8",
+          "url": "https://vedabase.io/en/library/sb/4/8/"
+        },
+        {
+          "reference": "SB 4.9",
+          "url": "https://vedabase.io/en/library/sb/4/9/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A place on Father's lap",
+          "young": "Five-year-old Dhruva lived in a royal palace. One day he saw his brother sitting on their father's lap and tried to climb up too. But his stepmother Suruci spoke harshly to him, and his father did not defend him. Dhruva was deeply hurt. He rushed to his mother Suniti, crying and angry. Suniti comforted him. Rather than encourage revenge, she guided him to seek the shelter of the Supreme Lord.",
+          "older": "Dhruva's pain was real. Suniti helped him turn a painful experience toward devotional service instead of wishing suffering on someone else."
+        },
+        {
+          "title": "A guide in the forest",
+          "young": "Dhruva left for the forest, determined to find the Lord. The sage Narada met him and tested his resolve. Seeing how determined the boy was, Narada kindly gave him instructions for worship and meditation. Dhruva followed them with extraordinary concentration. His desire to meet the Lord grew stronger. Would all his efforts bring him what he had been seeking?",
+          "older": "Narada taught Dhruva the mantra om namo bhagavate vasudevaya and a form of worship. His guidance transformed determination into a spiritual practice. Dhruva's unusual austerities are not activities for children to imitate."
+        },
+        {
+          "title": "A treasure beyond a throne",
+          "young": "The Lord appeared before Dhruva. The boy was overwhelmed with devotion, and the Lord helped him offer prayers. Dhruva received the Lord's blessings and returned home. Yet he now regretted that he had originally sought a position of power instead of loving service. Meeting the Lord had awakened a much greater treasure in his heart.",
+          "older": "Dhruva's transformation shows the difference between seeking God to fulfill an ambition and discovering devotion itself. The Lord's association changed what Dhruva considered valuable."
+        }
+      ],
+      "prompt": "A friend is chosen for something you wanted. How could you respond to the disappointment?",
+      "choices": [
+        [
+          "Tell a trusted adult how I feel and ask for help.",
+          "Sharing feelings safely can help you find a kind next step."
+        ],
+        [
+          "Try to make my friend feel bad too.",
+          "Hurt is understandable, but hurting someone else will not heal it."
+        ],
+        [
+          "Take a breath and congratulate my friend when I feel ready.",
+          "You can be honest about your feelings and still show kindness."
+        ]
+      ],
+      "mission": "If you feel left out, pause, talk to a trusted grown-up, and choose one kind next step.",
+      "caregiver": "Discuss the difference between acknowledging hurt and acting out of revenge. Emphasize that a child should never leave home alone or imitate Dhruva's austerities."
+    },
+    {
+      "id": "prahlada",
+      "title": "The Boy Who Would Not Give Up His Faith",
+      "value": "Courage & devotion",
+      "subtitle": "A peaceful boy stands by what he believes, even when a mighty king is angry.",
+      "art": 1,
+      "week": 8,
+      "sources": [
+        {
+          "reference": "SB 7.5",
+          "url": "https://vedabase.io/en/library/sb/7/5/"
+        },
+        {
+          "reference": "SB 7.8",
+          "url": "https://vedabase.io/en/library/sb/7/8/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A very different lesson",
+          "young": "Prahlada was the son of King Hiranyakashipu. At school his teachers wanted him to learn how to gain power and defeat enemies. But Prahlada had learned something far more important: loving service to Lord Vishnu. When his father asked what he had learned, Prahlada told him about devotion. The king was furious. His son did not share his hunger for power.",
+          "older": "Prahlada described nine practices of bhakti, including hearing about the Lord, chanting and remembering Him. He did not see people simply as allies or enemies."
+        },
+        {
+          "title": "Quiet courage",
+          "young": "The king tried many times to stop Prahlada from worshipping Vishnu, even putting him in terrible danger. Yet Prahlada remained devoted, and the Lord protected him. At school he shared what he knew with his classmates, who listened with interest. His strength was not in being louder or more powerful than his father. He remained gentle and faithful.",
+          "older": "Prahlada's courage was joined with humility. He understood that strength ultimately comes from the Lord, not from a person's own authority or status."
+        },
+        {
+          "title": "The pillar",
+          "young": "The angry king challenged Prahlada's belief that the Lord was everywhere. He struck a palace pillar. From it appeared Lord Narasimha, in a wondrous form with the features of a lion and a man. The Lord stopped the king's cruelty and saved Prahlada. The boy's devotion had never depended on being the strongest person in the room.",
+          "older": "The account describes the Lord's extraordinary protection of His devotee. In everyday life, courage also means seeking help and moving away from danger; children should never face unsafe situations alone."
+        }
+      ],
+      "prompt": "Friends pressure you to say something unkind about someone. What could you do?",
+      "choices": [
+        [
+          "Say I don't want to join in, then move away.",
+          "A calm refusal can be brave."
+        ],
+        [
+          "Join in so they will like me.",
+          "It is understandable to want friends, but you can choose kindness instead."
+        ],
+        [
+          "Ask a trusted adult for help if I feel pressured or unsafe.",
+          "Asking for help is a form of courage."
+        ]
+      ],
+      "mission": "Choose one safe moment to speak kindly or stand up for someone, with an adult's help if needed.",
+      "caregiver": "Discuss devotional courage without suggesting children must endure abuse or danger. Reinforce telling a safe adult and seeking protection."
+    },
+    {
+      "id": "sudama",
+      "title": "The Gift Wrapped in an Old Cloth",
+      "value": "Friendship & generosity",
+      "subtitle": "A humble gift reveals what makes true friendship precious.",
+      "art": 2,
+      "week": 7,
+      "sources": [
+        {
+          "reference": "SB 10.80",
+          "url": "https://vedabase.io/en/library/sb/10/80/"
+        },
+        {
+          "reference": "SB 10.81",
+          "url": "https://vedabase.io/en/library/sb/10/81/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "An old friend",
+          "young": "Sudama and Krishna had studied together as boys. Years later Sudama lived very simply with his wife, while Krishna lived in a beautiful palace in Dvaraka. When the family had almost nothing to eat, Sudama's wife encouraged him to visit his old friend. She gathered a little flattened rice from their neighbors and tied it in an old cloth. It was the gift Sudama carried.",
+          "older": "Sudama was learned and content with what came to him. Though his wife hoped for help, Sudama's greatest joy was the opportunity to meet the Lord."
+        },
+        {
+          "title": "A welcome no one expected",
+          "young": "When Krishna saw Sudama approaching, He rose and embraced him with great affection. Krishna gave his friend a place to sit and personally washed his feet. Rukmini served him too. The two friends remembered the days they had spent learning together. Sudama felt shy about his tiny bundle of rice, but Krishna knew about it and accepted it with delight.",
+          "older": "The Lord values a loving offering rather than its price. The account shows Krishna honoring a devotee whose clothes and circumstances did not impress the wealthy."
+        },
+        {
+          "title": "The richest friendship",
+          "young": "Sudama left the next morning, happy that he had seen Krishna. He had not asked for riches. As he approached his home, he was surprised to find a wonderful palace instead of his old dwelling. He understood that this was Krishna's mercy. Even with his new circumstances, Sudama remained devoted and unattached to luxury.",
+          "older": "The story is not a promise that devotion will make someone wealthy. Sudama's satisfaction before receiving anything, and his continued devotion afterward, reveal the quality of his love."
+        }
+      ],
+      "prompt": "A friend brings you a handmade gift that cost almost nothing. What matters most?",
+      "choices": [
+        [
+          "Thank them for the care they put into it.",
+          "You noticed their affection, not the price."
+        ],
+        [
+          "Compare it with an expensive gift.",
+          "Comparing prices can make us miss the love behind a gift."
+        ],
+        [
+          "Spend time with them and let them know I value them.",
+          "Friendship grows through care and time together."
+        ]
+      ],
+      "mission": "Show someone appreciation through a kind word or a small handmade gift, without needing to buy anything.",
+      "caregiver": "Ask why Krishna's welcome matters more than Sudama's eventual riches. Avoid linking material wealth to the worth of devotion."
+    },
+    {
+      "id": "bali",
+      "title": "Three Steps and a King's Promise",
+      "value": "Integrity & surrender",
+      "subtitle": "A small visitor asks a mighty king for a very unusual gift.",
+      "art": 3,
+      "week": 6,
+      "sources": [
+        {
+          "reference": "SB 8.19",
+          "url": "https://vedabase.io/en/library/sb/8/19/"
+        },
+        {
+          "reference": "SB 8.20",
+          "url": "https://vedabase.io/en/library/sb/8/20/"
+        },
+        {
+          "reference": "SB 8.22",
+          "url": "https://vedabase.io/en/library/sb/8/22/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "An unexpected request",
+          "young": "King Bali was powerful and generous. During a sacred ceremony a young brahmana named Vamana came to him. He asked for only as much land as He could cover in three steps. Bali agreed. But his spiritual teacher Shukracharya understood that the visitor was Lord Vishnu and warned Bali that fulfilling the promise would cost him everything.",
+          "older": "Bali considered the responsibility of keeping his word carefully. The situation is exceptional: Vamana was the Supreme Lord Himself, not an ordinary stranger asking for possessions."
+        },
+        {
+          "title": "A promise tested",
+          "young": "Bali refused to break his promise merely to keep his wealth. He offered the land to Vamana. Suddenly the little visitor expanded into an immense divine form! The Lord covered the earthly regions and then the heavenly regions with His steps. There was no land left for Bali to give for the third step.",
+          "older": "Bali's decision showed truthfulness even when it came with a heavy cost. He recognized that all he possessed ultimately belonged to the Lord."
+        },
+        {
+          "title": "The third step",
+          "young": "Bali offered his own head for the third step. His devotion and surrender pleased the Lord, who blessed him with a magnificent home in Sutala and promised to protect him there. Bali had lost the power he once held, but he gained the Lord's personal shelter. His story is remembered as an example of wholehearted surrender.",
+          "older": "Keeping a promise is important, but a promise to do something harmful or unsafe should not be kept. Bali's unique scriptural surrender is not an instruction to obey a stranger or give away your belongings."
+        }
+      ],
+      "prompt": "You promised to help tidy up, but a fun game has just started. What could you do?",
+      "choices": [
+        [
+          "Keep my promise, then join the game.",
+          "That builds trust."
+        ],
+        [
+          "Pretend I never promised.",
+          "Forgetting a promise on purpose can hurt trust."
+        ],
+        [
+          "Ask honestly if we can agree on a different time.",
+          "An honest conversation can help when plans change."
+        ]
+      ],
+      "mission": "Keep one safe, small promise today, or explain honestly if you need to change the plan.",
+      "caregiver": "Distinguish ordinary trustworthy commitments from Bali's extraordinary surrender. No child needs to keep a harmful, secret or coercive promise."
+    },
+    {
+      "id": "govardhan",
+      "title": "The Mountain That Became an Umbrella",
+      "value": "Shelter & community",
+      "subtitle": "A storm threatens Vrindavan, and Krishna offers an astonishing shelter.",
+      "art": 4,
+      "week": 4,
+      "sources": [
+        {
+          "reference": "SB 10.24",
+          "url": "https://vedabase.io/en/library/sb/10/24/"
+        },
+        {
+          "reference": "SB 10.25",
+          "url": "https://vedabase.io/en/library/sb/10/25/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A celebration in Vrindavan",
+          "young": "The cowherd community was preparing an offering to Indra, the lord of rain. Young Krishna asked His father Nanda about the preparations and encouraged everyone to honor Govardhan Hill, the cows and the brahmanas instead. The villagers prepared abundant food and worshipped Govardhan. Indra, however, became angry when he heard that they had stopped his ceremony.",
+          "older": "Krishna's guidance redirected the villagers' worship. His pastime also challenged Indra's pride in his important position."
+        },
+        {
+          "title": "The storm",
+          "young": "Indra sent powerful rain clouds over Vrindavan. Heavy rain and fierce winds frightened the people and animals. They turned to Krishna for shelter. Krishna lifted Govardhan Hill with one hand, making a vast protective roof. The villagers brought their families and cows beneath it. They could remain together, protected from the storm.",
+          "older": "In the Bhagavatam, the Lord's lifting of Govardhan is a divine pastime, not a natural event to recreate. His care included the community and its animals."
+        },
+        {
+          "title": "Seven days together",
+          "young": "For seven days Krishna held Govardhan Hill while the people sheltered beneath it. At last Indra saw that his efforts had failed and stopped the storm. Krishna invited the villagers to return safely to their homes, then placed the hill back. They rejoiced in His protection. The community had discovered a shelter greater than its fear.",
+          "older": "The pastime reveals Krishna as the protector of His devotees and reminds us of humility. In a real storm, follow adults and official safety guidance, rather than expecting a miracle."
+        }
+      ],
+      "prompt": "Someone nearby is worried during a school emergency drill. How could you help?",
+      "choices": [
+        [
+          "Stay calm and follow the teacher's safety instructions together.",
+          "Working together and following safe guidance helps everyone."
+        ],
+        [
+          "Run away from the group by myself.",
+          "Staying with trusted adults is safer."
+        ],
+        [
+          "Tell the teacher that my classmate needs support.",
+          "You can help by getting help from the right person."
+        ]
+      ],
+      "mission": "Help care for a shared space, a plant, or a pet with a trusted adult.",
+      "caregiver": "Discuss divine shelter and care for others. Explain that real-world emergencies still require sensible safety actions and trusted adult guidance."
+    }
+  ]
+}

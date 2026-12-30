@@ -1,7 +1,7 @@
 "use strict";
-const VERSION="0.3.0", CACHE="vbe-shell-0.3.0";
-const PREVIOUS="vbe-shell-v3";
-const ASSETS=["./index.html","./styles.css?v=0.3.0","./progress.js?v=0.3.0","./script.js?v=0.3.0","./manifest.webmanifest","./assets/icon.svg","./content/curriculum.json?v=0.3.0","./content/lessons.json?v=0.3.0"];
+const VERSION="0.3.1", CACHE="vbe-shell-0.3.1";
+const PREVIOUS="vbe-shell-0.3.0";
+const ASSETS=["./index.html","./manifest.webmanifest","./assets/icon.svg","./styles.css?v=0.3.1","./progress.js?v=0.3.1","./stories.js?v=0.3.1","./script.js?v=0.3.1","./content/curriculum.json?v=0.3.1","./content/lessons.json?v=0.3.1","./content/stories.json?v=0.3.1","./assets/story-0.webp?v=0.3.1","./assets/story-1.webp?v=0.3.1","./assets/story-2.webp?v=0.3.1","./assets/story-3.webp?v=0.3.1","./assets/story-4.webp?v=0.3.1","./assets/story-5.webp?v=0.3.1"];
 const hex=bytes=>[...new Uint8Array(bytes)].map(b=>b.toString(16).padStart(2,"0")).join("");
 self.addEventListener("install",event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);try{

@@ -20,5 +20,11 @@ assert.equal(curriculum.weeks.filter(w=>w.lesson_id).length,12);
 for(const asset of ["index.html","styles.css","script.js","manifest.webmanifest","assets/icon.svg","content/curriculum.json","content/lessons.json"]) assert.ok(fs.existsSync(path.join(root,asset)),asset);
 new vm.Script(read("script.js"));new vm.Script(read("sw.js"));
 const manifest=JSON.parse(read("manifest.webmanifest"));assert.equal(manifest.start_url,"./");assert.equal(manifest.scope,"./");
-assert.match(read("sw.js"),/content\/lessons\.json/);new vm.Script(read("progress.js")); assert.ok(read("index.html").includes("progress.js?v=0.3.0"));const release=JSON.parse(read("release.json"));assert.equal(release.appVersion,require("../package.json").version);assert.equal(release.schemaVersion,require("../progress.js").SCHEMA);
+assert.match(read("sw.js"),/content\/lessons\.json/);new vm.Script(read("progress.js")); assert.ok(read("index.html").includes("progress.js?v=0.3.1"));const release=JSON.parse(read("release.json"));assert.equal(release.appVersion,require("../package.json").version);assert.equal(release.schemaVersion,require("../progress.js").SCHEMA);
 console.log("PASS: all 52 curriculum weeks, 12 mapped lessons, 24 differentiated tracks, 72 choices, 12 quizzes, source links, required files, JS syntax and PWA scope.");
+
+const storyData=JSON.parse(read("content/stories.json"));
+assert.equal(storyData.stories.length,5);assert.equal(new Set(storyData.stories.map(s=>s.id)).size,5);
+for(const s of storyData.stories){assert.ok(s.title&&s.value&&s.subtitle&&s.prompt&&s.mission&&s.caregiver);assert.equal(s.chapters.length,3);assert.equal(s.choices.length,3);assert.ok(lessons.some(l=>l.week===s.week));for(const c of s.chapters){assert.ok(c.title&&c.young.length>100&&c.older.length>70)}for(const a of s.sources)assert.ok(a.url.startsWith("https://vedabase.io/en/library/sb/"));for(const choice of s.choices)assert.equal(choice.length,2);assert.ok(fs.statSync(path.join(root,"assets/story-"+s.art+".webp")).size>1000)}
+new vm.Script(read("stories.js"));assert.ok(read("index.html").includes('id="story-reader"'));assert.ok(read("index.html").includes('stories.js?v=0.3.1'));assert.equal(release.contentVersion,storyData.version);for(const asset of Object.keys(release.assets))assert.ok(read("sw.js").includes(JSON.stringify(asset)),asset);assert.equal(Object.keys(release.assets).length,16);
+console.log("PASS: 5 stories, 15 chapters, two age layers, 15 optional choices, scripture links and offline assets.");

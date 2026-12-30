@@ -42,3 +42,6 @@ App version 0.3.0 · content version 0.2.0 · database schema 1. New worker inst
 
 ### Build 0.2.1
 Versioned HTML asset and content requests ensure returning clients do not use the previous release's cached JavaScript or curriculum with the new page.
+
+## v0.3.1 — Story world
+Five illustrated three-chapter Srimad Bhagavatam retellings are the default experience. Wisdom Lab retains the 12 original activities and the existing progress schema. Ages 11–13 see an additional interpretive layer; optional modern choices and missions follow the final chapter. Device-local speech synthesis is available only when an English local voice is exposed by the browser. Story reading position is not persisted; no additional child data is collected. See [Story experience](docs/STORY_EXPERIENCE.md).

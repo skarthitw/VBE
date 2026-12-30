@@ -1,3 +1,10 @@
+# v0.3.1 — Story-first pilot (2026-12-30)
+- Added five original illustrated story adventures with 15 chapters, source links, two age layers, optional reflection and at-home missions.
+- Repositioned existing activities as Wisdom Lab; retained progress IDs, schema and backup compatibility.
+- Local-device read-aloud when an English local voice is available; no remote voice calls.
+- Versioned and hashed story assets, story module and JSON for offline release.
+- Human editorial review and real-device accessibility/audio testing pending.
+
 # Changelog
 ## 0.3.0 — Local-first foundation (2026-12-30)
 - Stable activity IDs and migration of opted-in v0.2 localStorage completions into IndexedDB.

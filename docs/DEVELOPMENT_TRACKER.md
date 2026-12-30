@@ -32,3 +32,11 @@ Baseline: 2026-12-30. Status definitions: **Done** = verified artifact or approv
 - Keep children’s progress across application/content release and membership status changes.
 - Do not force subscriptions or payment prompts on children.
 - **Next build: v0.3 local-first foundation** (A06–A09), followed by backend/authentication and admin workflows.
+
+
+## v0.3.1 story-first pilot
+- [x] Five stories / 15 chapters with two age layers, original covers, optional choices and mission, caregiver discussion guides.
+- [x] Retain Wisdom Lab, local garden, backup format and schema.
+- [x] Include story data, code and images in hashed offline release.
+- [ ] Parent/teacher and scripture review, child usability testing, diverse device/audio validation.
+- [ ] Guardian accounts, admin entitlements and subscription management (future; payment handled externally).
