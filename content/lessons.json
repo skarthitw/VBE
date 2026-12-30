@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.6",
   "status": "source_checked_editorial_review_pending",
   "lessons": [
     {
@@ -15,7 +15,8 @@
       },
       "story": {
         "young": "When Arjuna saw his relatives and friends gathered for battle, he was deeply troubled. His body trembled and his mouth became dry. He told Krishna what was happening instead of hiding it. Even a great hero can notice and express difficult feelings.",
-        "older": "Arjuna was a skilled warrior, yet seeing his relatives on both sides of the conflict overwhelmed him. He described his physical reactions to Krishna. Prabhupada explains that these reactions showed his compassionate nature, not simply weakness. Notice how Arjuna spoke honestly about his condition rather than pretending everything was fine. That observation is a first step toward seeking wisdom."
+        "older": "Arjuna was a skilled warrior, yet seeing his relatives on both sides of the conflict overwhelmed him. He described his physical reactions to Krishna. Prabhupada explains that these reactions showed his compassionate nature, not simply weakness. Notice how Arjuna spoke honestly about his condition rather than pretending everything was fine. That observation is a first step toward seeking wisdom.",
+        "discover": "Arjuna felt worried when he saw his relatives before the battle. He told Krishna how he felt. Even a brave person can ask for help."
       },
       "takeaway": "Notice your feelings without judging yourself.",
       "dilemma": {
@@ -64,7 +65,9 @@
         ],
         "correct": 1
       },
-      "caregiver": "Listen without immediately correcting a child's feelings. Ask what they noticed in their body."
+      "caregiver": "Listen without immediately correcting a child's feelings. Ask what they noticed in their body.",
+      "discoverQuestion": "What feeling did Arjuna share with Krishna?",
+      "discoverMission": "Name one feeling and talk to a trusted adult if you want."
     },
     {
       "week": 2,
@@ -79,7 +82,8 @@
       },
       "story": {
         "young": "Krishna teaches Arjuna that the body changes as a person grows from childhood into youth and old age. The soul within remains the same individual. Your height, clothes, marks and appearance may change, but in Krishna's teaching you are an eternal soul.",
-        "older": "Krishna distinguishes the changing body from the continuing individual soul. The verse also teaches that the soul passes into another body at death. This is a spiritual teaching of the Bhagavad-gita, not a claim that a physical experiment proves it. It invites us to look beyond outward labels while still caring for our bodies and the people around us."
+        "older": "Krishna distinguishes the changing body from the continuing individual soul. The verse also teaches that the soul passes into another body at death. This is a spiritual teaching of the Bhagavad-gita, not a claim that a physical experiment proves it. It invites us to look beyond outward labels while still caring for our bodies and the people around us.",
+        "discover": "Krishna teaches that our bodies change as we grow. We are spirit souls who remain the same within."
       },
       "takeaway": "Do not measure your worth by marks or appearance.",
       "dilemma": {
@@ -128,7 +132,9 @@
         ],
         "correct": 1
       },
-      "caregiver": "Discuss body changes respectfully. Avoid comparisons about weight or appearance."
+      "caregiver": "Discuss body changes respectfully. Avoid comparisons about weight or appearance.",
+      "discoverQuestion": "What changes as we grow?",
+      "discoverMission": "Draw yourself now and when you were younger."
     },
     {
       "week": 3,
@@ -143,7 +149,8 @@
       },
       "story": {
         "young": "Arjuna did not know what he should do. Instead of pretending he knew every answer, he turned to Krishna as his teacher. He asked Krishna to guide him toward what was truly best. Admitting that we need guidance can be a strength.",
-        "older": "Arjuna's talents could not settle the deeper question of duty before him. In Bhagavad-gita 2.7 he acknowledges his confusion and accepts Krishna's instruction as a disciple. His example is not that we should stop thinking; it is that real learning starts when we recognize the limits of our understanding and sincerely seek proper guidance."
+        "older": "Arjuna's talents could not settle the deeper question of duty before him. In Bhagavad-gita 2.7 he acknowledges his confusion and accepts Krishna's instruction as a disciple. His example is not that we should stop thinking; it is that real learning starts when we recognize the limits of our understanding and sincerely seek proper guidance.",
+        "discover": "Arjuna was confused, so he asked Krishna to guide him. Asking for help can be wise."
       },
       "takeaway": "Know your strengths and ask for help when needed.",
       "dilemma": {
@@ -192,7 +199,9 @@
         ],
         "correct": 0
       },
-      "caregiver": "Model asking for help yourself. Explain that children may seek help from trusted adults."
+      "caregiver": "Model asking for help yourself. Explain that children may seek help from trusted adults.",
+      "discoverQuestion": "Whom did Arjuna ask for help?",
+      "discoverMission": "Ask a trusted person to help with one tricky task."
     },
     {
       "week": 4,
@@ -207,7 +216,8 @@
       },
       "story": {
         "young": "After hearing Krishna's teachings, Arjuna said his confusion had cleared and he was ready to follow Krishna's guidance. He found a reason to act that was deeper than simply winning. We too can use our abilities to serve Krishna and help others.",
-        "older": "At the conclusion of the Gita, Arjuna credits Krishna's mercy for restoring his understanding and expresses his decision to act on Krishna's instruction. Prabhupada explains the living being's eternal relationship of service with the Supreme Lord. Our everyday application is to ask how our talents can be offered in devotion and used responsibly, rather than making success only about ourselves."
+        "older": "At the conclusion of the Gita, Arjuna credits Krishna's mercy for restoring his understanding and expresses his decision to act on Krishna's instruction. Prabhupada explains the living being's eternal relationship of service with the Supreme Lord. Our everyday application is to ask how our talents can be offered in devotion and used responsibly, rather than making success only about ourselves.",
+        "discover": "After hearing Krishna, Arjuna was ready to follow His guidance. We can use our talents to help others and serve Krishna."
       },
       "takeaway": "Use your abilities in loving service.",
       "dilemma": {
@@ -256,7 +266,9 @@
         ],
         "correct": 1
       },
-      "caregiver": "Invite the child to choose a service they genuinely enjoy; do not impose a performance goal."
+      "caregiver": "Invite the child to choose a service they genuinely enjoy; do not impose a performance goal.",
+      "discoverQuestion": "How can you use a talent to help someone?",
+      "discoverMission": "Use one of your talents to help someone today."
     },
     {
       "week": 5,
@@ -271,7 +283,8 @@
       },
       "story": {
         "young": "Krishna describes qualities of divine character, including truthfulness. Telling the truth can be hard when we fear losing marks or praise. Practising honesty helps our words and actions become trustworthy.",
-        "older": "Krishna's list of divine qualities includes truthfulness along with self-control, gentleness and freedom from anger. Truthfulness is not simply saying whatever comes to mind; the application here is to avoid deception while treating others kindly. You can ask for help rather than hide a mistake, and you can be honest without revealing private information to unsafe people."
+        "older": "Krishna's list of divine qualities includes truthfulness along with self-control, gentleness and freedom from anger. Truthfulness is not simply saying whatever comes to mind; the application here is to avoid deception while treating others kindly. You can ask for help rather than hide a mistake, and you can be honest without revealing private information to unsafe people.",
+        "discover": "Krishna teaches truthfulness. Telling the truth can be hard, but honest words help people trust us."
       },
       "takeaway": "Be honest even when no one is watching.",
       "dilemma": {
@@ -320,7 +333,9 @@
         ],
         "correct": 1
       },
-      "caregiver": "Praise honesty rather than punishing disclosure. Help the child repair a mistake."
+      "caregiver": "Praise honesty rather than punishing disclosure. Help the child repair a mistake.",
+      "discoverQuestion": "Why is telling the truth important?",
+      "discoverMission": "Practise telling the truth about a small mistake."
     },
     {
       "week": 6,
@@ -335,7 +350,8 @@
       },
       "story": {
         "young": "Bali Maharaja had promised to give land to Lord Vamana. He was warned that keeping the promise could cost him greatly. Bali did not want greed to make him break his word. He chose to honour his promise to the Lord.",
-        "older": "Bali had already agreed to give land to Vamana, who is Lord Vishnu. As Prahlada's grandson, he did not want wealth to become a reason for deceiving the recipient. His devotion shows integrity under pressure. Our own promises should be safe and fair: a harmful or secret promise is not something a child must keep. Seek a trusted adult if a promise worries you."
+        "older": "Bali had already agreed to give land to Vamana, who is Lord Vishnu. As Prahlada's grandson, he did not want wealth to become a reason for deceiving the recipient. His devotion shows integrity under pressure. Our own promises should be safe and fair: a harmful or secret promise is not something a child must keep. Seek a trusted adult if a promise worries you.",
+        "discover": "Bali promised to give land to Lord Vamana. He kept his promise to the Lord even when it was difficult."
       },
       "takeaway": "Let your actions match your safe promises.",
       "dilemma": {
@@ -384,7 +400,9 @@
         ],
         "correct": 0
       },
-      "caregiver": "Discuss the difference between a safe commitment and an unsafe secret. Children may always tell trusted adults."
+      "caregiver": "Discuss the difference between a safe commitment and an unsafe secret. Children may always tell trusted adults.",
+      "discoverQuestion": "What did Bali choose to do?",
+      "discoverMission": "Keep one small safe promise today."
     },
     {
       "week": 7,
@@ -399,7 +417,8 @@
       },
       "story": {
         "young": "Krishna remembered a time when He and Sudama were students. When their teacher Sandipani Muni realized that they were in trouble, he went out to look for them and found them. The teacher cared for his students when they needed help.",
-        "older": "In Krishna's recollection of His school days with Sudama, their spiritual teacher recognized that the students were in distress and searched for them after sunrise. The passage shows dependable care from an adult. In everyday life, trust grows when people keep safe agreements, communicate changes and help others responsibly. It is also wise to tell a trusted adult when someone needs help."
+        "older": "In Krishna's recollection of His school days with Sudama, their spiritual teacher recognized that the students were in distress and searched for them after sunrise. The passage shows dependable care from an adult. In everyday life, trust grows when people keep safe agreements, communicate changes and help others responsibly. It is also wise to tell a trusted adult when someone needs help.",
+        "discover": "Krishna and Sudama remembered how their teacher came to help them when they were in trouble. Their teacher cared for them."
       },
       "takeaway": "Be dependable, and seek help from responsible adults.",
       "dilemma": {
@@ -448,7 +467,9 @@
         ],
         "correct": 0
       },
-      "caregiver": "Discuss trusted adults at home and school and how to contact them safely."
+      "caregiver": "Discuss trusted adults at home and school and how to contact them safely.",
+      "discoverQuestion": "How did their teacher show care?",
+      "discoverMission": "Help someone with a small agreed task."
     },
     {
       "week": 8,
@@ -463,7 +484,8 @@
       },
       "story": {
         "young": "Prahlada was asked by his father about what he had learned. Prahlada described nine ways of serving Lord Vishnu, such as hearing, chanting, remembering and praying. He shared what he believed was truly valuable, even when his father did not agree.",
-        "older": "Prahlada's father asked about his learning, and Prahlada answered by explaining devotional service to Lord Vishnu. His answer came from deep spiritual conviction, not a desire to win an argument. Speaking truth with courage can include being gentle and seeking protection. Children need not confront a threatening person; they can tell a trusted adult privately."
+        "older": "Prahlada's father asked about his learning, and Prahlada answered by explaining devotional service to Lord Vishnu. His answer came from deep spiritual conviction, not a desire to win an argument. Speaking truth with courage can include being gentle and seeking protection. Children need not confront a threatening person; they can tell a trusted adult privately.",
+        "discover": "Prahlada told his father about serving Vishnu through hearing, chanting, remembering and prayer. He was brave and gentle."
       },
       "takeaway": "Speak truth gently and safely.",
       "dilemma": {
@@ -512,7 +534,9 @@
         ],
         "correct": 0
       },
-      "caregiver": "Reassure the child that seeking help and staying safe are forms of courage."
+      "caregiver": "Reassure the child that seeking help and staying safe are forms of courage.",
+      "discoverQuestion": "What did Prahlada love to learn about?",
+      "discoverMission": "Practise saying no kindly with a trusted adult."
     },
     {
       "week": 9,
@@ -533,7 +557,8 @@
       },
       "story": {
         "young": "Dhruva was hurt by harsh words in the palace. He went to his mother Suniti, crying and trembling with anger. She lifted him onto her lap and listened as others explained what had happened. It was important that he had a caring adult with him.",
-        "older": "Dhruva's reaction to Suruci's harsh words included anger and tears; the next verse describes Suniti comforting him and hearing what had happened. We are not copying Dhruva's later forest austerities. We can learn to recognize hurt, name the feeling, and seek a safe adult rather than act impulsively."
+        "older": "Dhruva's reaction to Suruci's harsh words included anger and tears; the next verse describes Suniti comforting him and hearing what had happened. We are not copying Dhruva's later forest austerities. We can learn to recognize hurt, name the feeling, and seek a safe adult rather than act impulsively.",
+        "discover": "Dhruva felt hurt and angry. His mother Suniti comforted him and encouraged him to seek the Lord."
       },
       "takeaway": "A feeling is real; you can choose your response.",
       "dilemma": {
@@ -582,7 +607,9 @@
         ],
         "correct": 0
       },
-      "caregiver": "Validate the feeling without endorsing harmful actions. If the issue is bullying, help the child get support."
+      "caregiver": "Validate the feeling without endorsing harmful actions. If the issue is bullying, help the child get support.",
+      "discoverQuestion": "Who comforted Dhruva when he was upset?",
+      "discoverMission": "Name a feeling and choose one safe action."
     },
     {
       "week": 10,
@@ -597,7 +624,8 @@
       },
       "story": {
         "young": "Krishna teaches that steady spiritual practice develops gradually. We do not have to become perfect in one day. Taking small steps with determination can help us turn our attention toward Krishna.",
-        "older": "The verse concerns spiritual concentration and gradual withdrawal from distracting sense activities, supported by intelligence and determination. Prabhupada connects this state to Krishna consciousness. For learning a skill at school or practising remembrance, the analogy is to make small, repeated efforts instead of expecting instant mastery."
+        "older": "The verse concerns spiritual concentration and gradual withdrawal from distracting sense activities, supported by intelligence and determination. Prabhupada connects this state to Krishna consciousness. For learning a skill at school or practising remembrance, the analogy is to make small, repeated efforts instead of expecting instant mastery.",
+        "discover": "Krishna teaches steady practice. We can take small steps instead of expecting to be perfect at once."
       },
       "takeaway": "Patience means making steady efforts.",
       "dilemma": {
@@ -646,7 +674,9 @@
         ],
         "correct": 1
       },
-      "caregiver": "Celebrate consistency, not a perfect result; avoid making practice punitive."
+      "caregiver": "Celebrate consistency, not a perfect result; avoid making practice punitive.",
+      "discoverQuestion": "Why are small steps helpful?",
+      "discoverMission": "Practise one safe skill for a short time."
     },
     {
       "week": 11,
@@ -667,7 +697,8 @@
       },
       "story": {
         "young": "Krishna explains that when we get attached to something and our desires are frustrated, anger can arise. Anger can cloud our judgment. We can learn to notice the moment before we act, pause, and choose a kinder response.",
-        "older": "In these verses Krishna describes a progression from dwelling on objects of the senses through attachment and desire to anger, and then to confusion and loss of discernment. The practical exercise is to interrupt an impulsive response. Anger is not a reason to shame yourself; if harm happens, seek help and repair what you can."
+        "older": "In these verses Krishna describes a progression from dwelling on objects of the senses through attachment and desire to anger, and then to confusion and loss of discernment. The practical exercise is to interrupt an impulsive response. Anger is not a reason to shame yourself; if harm happens, seek help and repair what you can.",
+        "discover": "Krishna teaches that frustrated desires can lead to anger. We can pause and choose a kinder response."
       },
       "takeaway": "Pause before acting when angry.",
       "dilemma": {
@@ -716,7 +747,9 @@
         ],
         "correct": 0
       },
-      "caregiver": "Set a calm example. Help children distinguish manageable irritation from situations requiring adult help."
+      "caregiver": "Set a calm example. Help children distinguish manageable irritation from situations requiring adult help.",
+      "discoverQuestion": "What can you do when you feel angry?",
+      "discoverMission": "Practise pausing before replying in a safe situation."
     },
     {
       "week": 12,
@@ -731,7 +764,8 @@
       },
       "story": {
         "young": "King Ambarisha used his mind to remember Krishna, his words to speak about the Lord, his hands to clean the temple, and his ears to hear about Krishna. He shows how we can actively use our abilities for devotion.",
-        "older": "The verses describe Ambarisha directing the senses toward Krishna rather than simply leaving them idle. He used his mind, speech, hands and hearing in devotional service, along with other activities described in the passage. Self-control can therefore be understood as choosing a meaningful activity. This is not about suppressing ordinary needs or judging ourselves for illness, fatigue or distraction."
+        "older": "The verses describe Ambarisha directing the senses toward Krishna rather than simply leaving them idle. He used his mind, speech, hands and hearing in devotional service, along with other activities described in the passage. Self-control can therefore be understood as choosing a meaningful activity. This is not about suppressing ordinary needs or judging ourselves for illness, fatigue or distraction.",
+        "discover": "King Ambarisha remembered Krishna, spoke about Him, listened to His glories and served with his hands."
       },
       "takeaway": "Choose what you do with your attention.",
       "dilemma": {
@@ -780,7 +814,9 @@
         ],
         "correct": 0
       },
-      "caregiver": "Agree on realistic device breaks together and offer a pleasant offline alternative."
+      "caregiver": "Agree on realistic device breaks together and offer a pleasant offline alternative.",
+      "discoverQuestion": "How did Ambarisha use his abilities?",
+      "discoverMission": "Listen to a devotional story or speak kindly."
     }
   ]
 }

@@ -39,3 +39,7 @@
 ## 0.3.5
 - Refocused Story World for ages 10–13 with ten stronger story titles, 30 reflection questions, a Decision Lab with 40 responses, and ten safe real-life missions.
 - Retained existing IDs, chapter images, scripture references, track keys, offline integrity and local-only progress schema.
+
+## 0.3.6
+- Restored ages 8–13 through Discover (8–9), Reflect (10–11), and Transform (12–13).
+- Added 30 short retellings and questions, 10 simpler dilemmas and missions, and 12 simplified Wisdom Lab lessons. Preserved existing source references, illustrations, IDs, bookmark keys, and icon URLs.

@@ -1,7 +1,7 @@
 {
   "name": "Little Heroes \u2013 Big Values",
   "short_name": "Little Heroes",
-  "description": "Stories, wise decisions and real-life missions for ages 10\u201313",
+  "description": "Stories, wise decisions and real-life missions for ages 8\u201313",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

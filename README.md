@@ -1,6 +1,6 @@
 # Little Heroes – Big Values — v0.3.0
 
-Progressive Web App for value-based education (ages 10–13). **Know → Feel → Choose → Practise → Become.**
+Progressive Web App for value-based education (ages 8–13). **Know → Feel → Choose → Practise → Become.**
 
 ## Try the pilot
 `npm run dev` starts a dependency-free localhost server at http://localhost:8080/VBE/. `npm run test` validates content and progress operations; `npm run build` creates `dist/`; `npm run preview` serves the build; `npm run release` regenerates the integrity manifest and builds for review. Use `PORT=8081` to change the port. GitHub Pages continues to deploy the static root. A release must be reviewed, committed and tagged before publication.
@@ -60,3 +60,6 @@ The Story World now includes Gajendra, Ambarisha, Krishna and the fruit seller, 
 All ten story IDs and 30 chapter positions, illustrations and scripture evidence remain stable. Story titles now connect each personality with a relevant life challenge. Every chapter includes an optional critical-thinking question; the 10–11 and 12–13 labels reuse the existing young/older track identifiers for progress and backup compatibility. Decision Lab offers ten fictional dilemmas, four consequence-based responses each, discussion prompts and practical optional missions. No decision, reflection or mission completion is stored. Human scripture educator review and supervised child usability testing remain pending.
 
 New Prahlada-inspired icon in SVG and 192/512px PNG sizes, including maskable manifest entry. Local English narration prefers a known Indian English female-named voice and reads at 0.80× normal rate. Device voice availability varies; choose another installed local English voice when needed. No remote voice service or audio recordings are bundled.
+
+## v0.3.6 — Ages 8–13, three learning levels
+Discover (8–9): shorter faithful versions of all 30 chapters, simpler questions, ten fictional dilemmas with three choices each and ten safe missions, plus shorter versions of all twelve Wisdom Lab lessons. Reflect (10–11) retains full story text and original decision cases. Transform (12–13) retains the deeper scriptural reading layer. The existing young/older stored keys and all activity IDs are unchanged; Discover uses the young key plus an optional level marker, so older app builds can still read completed activities. Icon assets and playback preferences remain unchanged.

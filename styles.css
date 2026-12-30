@@ -24,3 +24,6 @@
 .decision-content .feedback p{margin:.35rem 0 0}
 
 #voice-label{font-size:.82rem;display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}#voice-label[hidden]{display:none}#story-voice{max-width:16rem;min-height:44px;font:inherit;border:1px solid #a6b5a5;border-radius:8px;padding:.3rem;background:white;color:#214a3a}#voice-note{font-size:.8rem;flex-basis:100%}
+
+/* Three age levels: keep the header usable on narrow screens. */
+.top-actions{flex-wrap:wrap;justify-content:flex-end;min-width:0}#age{max-width:100%;min-width:0;font-size:.85rem}@media(max-width:420px){header{flex-wrap:wrap;gap:.5rem}.top-actions{flex:1;justify-content:flex-start}}

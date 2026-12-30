@@ -60,3 +60,6 @@ Baseline: 2026-12-30. Status definitions: **Done** = verified artifact or approv
 
 ### v0.3.5 — Ages 10–13 curriculum
 Revised titles, reflection prompts, Decision Lab and missions. Existing chapter order and storage schema retained. Educator and supervised child usability review remain pending.
+
+### v0.3.6 — Three learning levels
+Restored 8–13 range, added Discover track and compatible preference marker. Reflect and Transform retain prior content. Human editorial and supervised child usability review remain pending.
