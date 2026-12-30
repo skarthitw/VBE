@@ -10,3 +10,17 @@
 .swipe-hint{display:none;color:#58705b;font-size:.83rem;text-align:center;margin:.7rem 0 0}@media(pointer:coarse){.swipe-hint{display:block}}
 
 .illustration-caption{font-size:.84rem;line-height:1.5;color:#52654d;padding:.65rem .85rem;background:#f5f2e7;border-top:1px solid #ded5bd}
+
+/* Ages 10–13: calm reading, meaningful reflection and decision-based learning. */
+.story-pillar{font-size:.78rem;font-weight:700;color:#426451}
+.chapter-question,.life-mission{margin:1.1rem 0;padding:1rem 1.2rem;border-radius:12px;background:#edf3e9;border-left:4px solid #3f7758}
+.chapter-question p,.life-mission p{margin:.5rem 0}
+.life-mission{background:#fff6df;border-left-color:#b8802c}
+.life-mission h4{margin:0;color:#65461b}
+.decision-content{margin-bottom:1rem}
+.decision-kicker{font-size:.85rem;font-weight:750;color:#426451}
+.decision-case{margin-top:1rem}
+#decision-select{display:block;width:min(100%,44rem);margin:.5rem 0 1rem;min-height:44px;font:inherit;padding:.55rem;border-radius:8px;background:white;color:#214a3a;border:1px solid #a6b5a5}
+.decision-content .feedback p{margin:.35rem 0 0}
+
+#voice-label{font-size:.82rem;display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}#voice-label[hidden]{display:none}#story-voice{max-width:16rem;min-height:44px;font:inherit;border:1px solid #a6b5a5;border-radius:8px;padding:.3rem;background:white;color:#214a3a}#voice-note{font-size:.8rem;flex-basis:100%}

@@ -57,3 +57,6 @@ Baseline: 2026-12-30. Status definitions: **Done** = verified artifact or approv
 - [ ] Human devotional/editorial review, real-device accessibility and sustained offline tests.
 - [ ] Next content milestone: 15 stories / 45 chapters; longer-term goal 52 weekly stories.
 - [ ] Backend guardian/authenticated admin entitlement management remains planned; external payment decision unchanged.
+
+### v0.3.5 — Ages 10–13 curriculum
+Revised titles, reflection prompts, Decision Lab and missions. Existing chapter order and storage schema retained. Educator and supervised child usability review remain pending.

@@ -1,6 +1,6 @@
 # Little Heroes – Big Values — v0.3.0
 
-Progressive Web App for value-based education (ages 8–13). **Know → Feel → Choose → Practise → Become.**
+Progressive Web App for value-based education (ages 10–13). **Know → Feel → Choose → Practise → Become.**
 
 ## Try the pilot
 `npm run dev` starts a dependency-free localhost server at http://localhost:8080/VBE/. `npm run test` validates content and progress operations; `npm run build` creates `dist/`; `npm run preview` serves the build; `npm run release` regenerates the integrity manifest and builds for review. Use `PORT=8081` to change the port. GitHub Pages continues to deploy the static root. A release must be reviewed, committed and tagged before publication.
@@ -55,3 +55,8 @@ Review the [illustration audit](docs/ILLUSTRATION_AUDIT.md) for each of the 15 s
 ## v0.3.4 — 10 stories / 30 chapters
 
 The Story World now includes Gajendra, Ambarisha, Krishna and the fruit seller, Mother Yashoda and Krishna, and Jada Bharata, alongside the five original stories. Each has three original scene illustrations, a cover, scripture links, younger/older reading layers, optional reflection choices, a small safe mission and adult guidance. The [illustration audit](docs/ILLUSTRATION_AUDIT.md) documents new imagery and visual interpretations. The manifest builds its story assets from the content catalogue. All existing stories, reading IDs and Wisdom Lab progress remain compatible. No accounts, paid tiers or remote storage have been implemented yet.
+
+## v0.3.5 — Ages 10–13 curriculum
+All ten story IDs and 30 chapter positions, illustrations and scripture evidence remain stable. Story titles now connect each personality with a relevant life challenge. Every chapter includes an optional critical-thinking question; the 10–11 and 12–13 labels reuse the existing young/older track identifiers for progress and backup compatibility. Decision Lab offers ten fictional dilemmas, four consequence-based responses each, discussion prompts and practical optional missions. No decision, reflection or mission completion is stored. Human scripture educator review and supervised child usability testing remain pending.
+
+New Prahlada-inspired icon in SVG and 192/512px PNG sizes, including maskable manifest entry. Local English narration prefers a known Indian English female-named voice and reads at 0.80× normal rate. Device voice availability varies; choose another installed local English voice when needed. No remote voice service or audio recordings are bundled.

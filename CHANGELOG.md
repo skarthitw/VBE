@@ -35,3 +35,7 @@
 
 ## 0.2.1
 - Corrected mismatched cached script and lesson assets; 12 source-linked pilot adventures.
+
+## 0.3.5
+- Refocused Story World for ages 10–13 with ten stronger story titles, 30 reflection questions, a Decision Lab with 40 responses, and ten safe real-life missions.
+- Retained existing IDs, chapter images, scripture references, track keys, offline integrity and local-only progress schema.

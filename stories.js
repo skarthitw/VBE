@@ -1,21 +1,60 @@
 "use strict";
 // Story positions are opt-in local bookmarks; choices are never retained.
 const storyState={stories:[],current:null,chapter:0,positions:[],remember:false};
-const chapterArt=c=>"./"+c.image+"?v=0.3.4";
+const chapterArt=c=>"./"+c.image+"?v=0.3.5";
 const bookmarkFor=id=>storyState.positions.find(b=>b.id===id);
-const storyArt=s=>"./assets/story-"+s.art+".webp?v=0.3.4";
+const storyArt=s=>"./assets/story-"+s.art+".webp?v=0.3.5";
 function storyReferences(s){const p=node("p",undefined,"source");p.append("Scripture sources: ");s.sources.forEach((source,i)=>{if(i)p.append(" · ");p.append(sourceLink(source))});p.append(". Original child-friendly retelling, not a quotation. Artwork is an artistic interpretation.");return p}
-function renderStories(){$("#story-total").textContent=storyState.stories.length+" illustrated adventures from the Srimad Bhagavatam.";const grid=$("#story-grid");grid.replaceChildren();for(const s of storyState.stories){const card=btn("",()=>openStory(s.id),"story-card");const image=node("img");image.src=storyArt(s);image.alt="";image.width=591;image.height=443;image.loading="lazy";const body=node("span",undefined,"story-card-body");body.append(node("small",s.value+" · "+s.chapters.length+" chapters"),node("strong",s.title),node("span",s.subtitle,"story-description"),node("span",bookmarkFor(s.id)?"Continue · Chapter "+(bookmarkFor(s.id).chapter+1)+" →":"Read story →","story-link"));card.append(image,body);grid.append(card)}const recent=storyState.positions[0],resume=$("#resume-story");resume.hidden=!recent;$("#start").textContent=recent?"Continue reading →":"Read a story →";if(recent){const story=storyState.stories.find(s=>s.id===recent.id);resume.textContent="Continue reading: "+story.title+" · Chapter "+(recent.chapter+1)}$("#clear-reading").disabled=!storyState.positions.length}
+function renderStories(){$("#story-total").textContent=storyState.stories.length+" illustrated adventures from the Srimad Bhagavatam.";const grid=$("#story-grid");grid.replaceChildren();for(const s of storyState.stories){const card=btn("",()=>openStory(s.id),"story-card");const image=node("img");image.src=storyArt(s);image.alt="";image.width=591;image.height=443;image.loading="lazy";const body=node("span",undefined,"story-card-body");body.append(node("small",s.value+" · "+s.chapters.length+" chapters"),node("strong",s.title),node("span",s.subtitle,"story-description"),node("span",s.pillar,"story-pillar"),node("span",bookmarkFor(s.id)?"Continue · Chapter "+(bookmarkFor(s.id).chapter+1)+" →":"Read story →","story-link"));card.append(image,body);grid.append(card)}const recent=storyState.positions[0],resume=$("#resume-story");resume.hidden=!recent;$("#start").textContent=recent?"Continue reading →":"Read a story →";if(recent){const story=storyState.stories.find(s=>s.id===recent.id);resume.textContent="Continue reading: "+story.title+" · Chapter "+(recent.chapter+1)}$("#clear-reading").disabled=!storyState.positions.length}
 function openStory(id,startOver=false){const s=storyState.stories.find(x=>x.id===id);if(!s)return;storyState.current=s;storyState.chapter=startOver?0:(bookmarkFor(id)?.chapter??0);$("#story-value").textContent=s.value;$("#story-title").textContent=s.title;$("#story-subtitle").textContent=s.subtitle;$("#story-sources").replaceChildren(storyReferences(s));recordReadingPlace();renderStoryChapter();showPanel("story-reader");focusStoryChapter()}
-function localVoice(){if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window))return null;return speechSynthesis.getVoices().find(v=>v.localService===true&&/^en[-_]/i.test(v.lang))||null}
+// SpeechSynthesis exposes names and locale, not gender. Prefer known Indian English
+// women's voice names, but never claim a gender inferred only from a locale.
+const indianEnglish=v=>/^en[-_]in$/i.test(v.lang);
+const knownIndianFemale=v=>indianEnglish(v)&&/female|woman|heera|neerja|priya|raveena|aditi|lekha|ananya|isha|kavya/i.test(v.name);
+function localVoices(){if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window))return [];return speechSynthesis.getVoices().filter(v=>v.localService===true&&/^en(?:[-_]|$)/i.test(v.lang)).sort((a,b)=>Number(knownIndianFemale(b))-Number(knownIndianFemale(a))||Number(indianEnglish(b))-Number(indianEnglish(a)))}
+function localVoice(){const voices=localVoices();return voices.find(v=>v.voiceURI===$("#story-voice").value)||voices[0]||null}
 let currentStorySpeech=null;
 function stopStorySpeech(){if(currentStorySpeech&&"speechSynthesis" in window)speechSynthesis.cancel();currentStorySpeech=null;const button=document.querySelector("#story-audio");if(button)button.textContent="Listen to chapter"}
-function updateStoryAudio(){const button=$("#story-audio");button.hidden=storyState.chapter>=((storyState.current?.chapters.length)||0)||!localVoice();}
-function speakStory(){if(currentStorySpeech){stopStorySpeech();return}const s=storyState.current,c=s?.chapters[storyState.chapter],v=localVoice();if(!c||!v)return;const utterance=new SpeechSynthesisUtterance(c.title+". "+c.young+(state.track==="older"?" "+c.older:""));utterance.voice=v;utterance.lang=v.lang;utterance.rate=.91;utterance.onend=utterance.onerror=()=>{if(currentStorySpeech===utterance){currentStorySpeech=null;$("#story-audio").textContent="Listen to chapter"}};currentStorySpeech=utterance;$("#story-audio").textContent="Stop listening";speechSynthesis.speak(utterance)}
+function updateStoryAudio(){
+ const button=$("#story-audio"),select=$("#story-voice"),label=$("#voice-label"),note=$("#voice-note"),voices=localVoices(),old=select.value,active=storyState.chapter<(storyState.current?.chapters.length||0);
+ select.replaceChildren();
+ for(const v of voices){const option=node("option",v.name+" ("+v.lang+")");option.value=v.voiceURI;select.append(option)}
+ if(voices.some(v=>v.voiceURI===old))select.value=old;
+ const v=localVoice();button.hidden=!active||!v;label.hidden=!active||!v;
+ note.textContent=!active?"":!v?"No offline English narration voice is available on this device.":knownIndianFemale(v)?"Indian English voice selected · slow narration":indianEnglish(v)?"Indian English voice selected · voice gender depends on your device.":"Indian English voice unavailable or not selected. Choose an installed voice above.";
+}
+function speakStory(){if(currentStorySpeech){stopStorySpeech();return}const s=storyState.current,c=s?.chapters[storyState.chapter],v=localVoice();if(!c||!v)return;const utterance=new SpeechSynthesisUtterance(c.title+". "+c.young+(state.track==="older"?" "+c.older:""));utterance.voice=v;utterance.lang=v.lang;utterance.rate=.80;utterance.pitch=1;utterance.onend=utterance.onerror=()=>{if(currentStorySpeech===utterance){currentStorySpeech=null;$("#story-audio").textContent="Listen to chapter"}};currentStorySpeech=utterance;$("#story-audio").textContent="Stop listening";speechSynthesis.speak(utterance)}
 function renderStoryChapter(){stopStorySpeech();const s=storyState.current;if(!s)return;const i=storyState.chapter,c=s.chapters[i],page=$("#chapter-body");const references=storyReferences(s);if(c?.imageEvidence?.length){const ep=node("p",undefined,"source");ep.append("Illustration check: ");c.imageEvidence.forEach((ref,j)=>{if(j)ep.append(" · ");ep.append(sourceLink(ref))});$("#story-sources").replaceChildren(references,ep)}else $("#story-sources").replaceChildren(references);$("#chapter-count").textContent=c?"Chapter "+(i+1)+" of "+s.chapters.length:"Story complete";const tabs=$("#chapter-tabs");tabs.replaceChildren();s.chapters.forEach((chapter,j)=>{const b=btn(String(j+1),()=>{goToStoryChapter(j)});b.setAttribute("aria-label","Chapter "+(j+1)+": "+chapter.title);if(i===j)b.setAttribute("aria-current","step");tabs.append(b)});page.replaceChildren();const heading=node("h3",c?c.title:"What stays with you?");heading.tabIndex=-1;page.append(heading);
-if(c){const figure=node("figure",undefined,"chapter-illustration"),image=node("img");image.src=chapterArt(c);image.alt=c.imageAlt;image.loading="eager";image.decoding="async";image.width=c.imageWidth;image.height=c.imageHeight;figure.append(image,btn("View full illustration",()=>openIllustration(c),"illustration-open"));if(c.imageNote)figure.append(node("figcaption",c.imageNote,"illustration-caption"));page.append(figure,node("p",c.young,"story-narrative"));if(state.track==="older"){const depth=node("aside",undefined,"story-depth");depth.append(node("strong","Look a little deeper"),node("p",c.older));page.append(depth)}}
-else{page.append(node("p","You have reached the end of the story. You can return to the story world now, or explore an optional everyday choice."));const optional=node("details",undefined,"story-reflection");optional.append(node("summary","Imagine yourself in this situation"),node("p","Fictional everyday situation: "+s.prompt));const choices=node("div",undefined,"choices"),feedback=node("p",undefined,"feedback");feedback.hidden=true;feedback.setAttribute("role","status");for(const [label,response] of s.choices){const b=btn(label,()=>{choices.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));feedback.hidden=false;feedback.textContent=response});b.setAttribute("aria-pressed","false");choices.append(b)}optional.append(choices,feedback,node("h4","A small real-life mission"),node("p",s.mission),node("p","Try it only if you want to and it is safe. No reporting needed."),btn("Explore the related Wisdom Lab activity",()=>openLesson(s.week),"secondary"));page.append(optional)}
+if(c){const figure=node("figure",undefined,"chapter-illustration"),image=node("img");image.src=chapterArt(c);image.alt=c.imageAlt;image.loading="eager";image.decoding="async";image.width=c.imageWidth;image.height=c.imageHeight;figure.append(image,btn("View full illustration",()=>openIllustration(c),"illustration-open"));if(c.imageNote)figure.append(node("figcaption",c.imageNote,"illustration-caption"));page.append(figure,node("p",c.young,"story-narrative"));if(state.track==="older"){const depth=node("aside",undefined,"story-depth");depth.append(node("strong","Look a little deeper"),node("p",c.older));page.append(depth)}const question=node("aside",undefined,"chapter-question");question.append(node("strong","Pause and reflect"),node("p",c.question));page.append(question)}
+else{page.append(node("p","The story is complete. Explore an optional dilemma and a practical mission, or return to Story World."),buildDecisionCase(s),btn("Explore the related Wisdom Lab activity",()=>openLesson(s.week),"secondary"))}
 $("#story-restart").hidden=i===0;$("#story-prev").disabled=i===0;$("#story-next").textContent=!c?"Back to story world":i===s.chapters.length-1?"Finish story →":"Next chapter →";updateStoryAudio()}
+// Modern fictional applications are separate from the scriptural retellings.
+function buildDecisionCase(s){
+ const section=node("section",undefined,"decision-content");
+ section.append(node("p",s.pillar+" · "+s.value,"decision-kicker"),node("h3","What would you do?"),node("p","Fictional everyday situation: "+s.prompt));
+ const choices=node("div",undefined,"choices"),feedback=node("div",undefined,"feedback");
+ feedback.setAttribute("role","status");feedback.textContent="Choose any response to explore its consequences.";
+ for(const [label,response] of s.choices){const b=btn(label,()=>{choices.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));feedback.replaceChildren(node("strong","Consider the consequence"),node("p",response))});b.setAttribute("aria-pressed","false");choices.append(b)}
+ const reflection=node("aside",undefined,"chapter-question");
+ reflection.append(node("strong","Think one step further"),node("p",s.reflection));
+ const mission=node("section",undefined,"life-mission");
+ mission.append(node("h4","Your real-life mission"),node("p",s.mission),node("p","Optional, offline and safe. Ask a trusted adult for help if needed. No reporting or scoring.","muted"));
+ section.append(choices,feedback,reflection,mission);
+ return section;
+}
+function renderDecisionLab(){
+ const select=$("#decision-select"), current=select.value;
+ select.replaceChildren();
+ for(const s of storyState.stories){const option=node("option",s.title+" — "+s.value);option.value=s.id;select.append(option)}
+ if(storyState.stories.some(s=>s.id===current))select.value=current;
+ renderSelectedDecision();
+}
+function renderSelectedDecision(){
+ const s=storyState.stories.find(x=>x.id===$("#decision-select").value);
+ if(!s)return;
+ const title=node("h3",s.title);const read=btn("Read the related story",()=>openStory(s.id),"secondary");
+ $("#decision-case").replaceChildren(title,buildDecisionCase(s),read,storyReferences(s));
+}
 function focusStoryChapter(){$("#chapter-body h3")?.focus({preventScroll:true})}
 function readingStatus(message){$("#reading-status").textContent=message}
 function loadReadingPlaces(){try{const stored=VBEBookmarks.read(localStorage.getItem(VBEBookmarks.KEY),storyState.stories);storyState.remember=stored.enabled;storyState.positions=stored.positions}catch{readingStatus("Device storage unavailable. Reading places will stay in this session.");$("#remember-reading").disabled=true}$("#remember-reading").checked=storyState.remember}
@@ -25,11 +64,13 @@ function goToStoryChapter(chapter){const s=storyState.current;if(!s||chapter<0||
 function nextStoryChapter(){const s=storyState.current;if(!s)return;if(storyState.chapter===s.chapters.length){showPanel("stories");$("#story-grid button")?.focus({preventScroll:true});return}goToStoryChapter(storyState.chapter+1)}
 function openIllustration(c){const dialog=$("#illustration-dialog");if(typeof dialog.showModal!=="function")return;$("#illustration-title").textContent=c.title;const image=$("#illustration-full");image.src=chapterArt(c);image.alt=c.imageAlt;dialog.showModal();$("#close-illustration").focus()}
 function wireStories(){
+ $("#decision-select").addEventListener("change",renderSelectedDecision);
  $("#story-back").addEventListener("click",()=>{showPanel("stories");$("#story-grid button")?.focus({preventScroll:true})});
  $("#story-next").addEventListener("click",nextStoryChapter);
  $("#story-prev").addEventListener("click",()=>goToStoryChapter(storyState.chapter-1));
  $("#story-restart").addEventListener("click",()=>goToStoryChapter(0));
  $("#story-audio").addEventListener("click",speakStory);
+ $("#story-voice").addEventListener("change",()=>{stopStorySpeech();updateStoryAudio()});
  $("#resume-story").addEventListener("click",()=>{const recent=storyState.positions[0];if(recent)openStory(recent.id)});
  $("#remember-reading").addEventListener("change",e=>{storyState.remember=e.target.checked;if(saveReadingPlaces())readingStatus(storyState.remember?"Reading places remembered on this device.":"Remembered reading places removed; current session stays available.")});
  $("#clear-reading").addEventListener("click",()=>{storyState.positions=[];if(saveReadingPlaces())readingStatus("Reading places cleared.");renderStories()});
