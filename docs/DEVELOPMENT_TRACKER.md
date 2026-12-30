@@ -1,0 +1,34 @@
+# VBE development and release tracker
+
+Baseline: 2026-12-30. Status definitions: **Done** = verified artifact or approved design decision; **Planned** = not implemented; **In review** = awaiting human review/verification.
+
+| ID | Milestone | Deliverable | Status | Acceptance gate |
+|---|---|---|---|---|
+| A01 | 0.2.1 | 12 lessons, source-linked, two age tracks, garden and parent guidance | Done (pilot) | Published on GitHub Pages, sample browser path verified |
+| A02 | 0.2.1 | Qualified educator review of pilot lessons | In review | Review each scriptural link, retelling, dilemma and mission |
+| A03 | 0.2.1 | Complete offline/mobile/accessibility matrix | Planned | Real device and offline reload tests, keyboard and screen-reader review |
+| A04 | Design | Four-portal architecture | Done (design) | [Architecture](PLATFORM_ARCHITECTURE.md) |
+| A05 | Design | External payment + admin-managed subscription decision | Done (design) | [Admin entitlement workflow](ADMIN_ENTITLEMENTS.md); no checkout or payment integration |
+| A06 | 0.3 | Versioned IndexedDB store, stable IDs and legacy localStorage migration | Planned | Preserve all existing lesson completions; test schema migration and safe failure |
+| A07 | 0.3 | Local backup/import/reset with validation | Planned | Round-trip progress; invalid/incompatible import fails without data loss |
+| A08 | 0.3 | Update manager, independent app/content/schema versions | Planned | New version waiting notification; no mid-lesson update, no unrelated cache deletion |
+| A09 | 0.3 | Development terminal commands and GitHub CI validation | Planned | npm scripts, reproducible build, validation before deploy, release tags and changelog |
+| A10 | 0.4 | Backend selection, privacy and security plan | Planned | Confirm backend service, privacy review, threat model, costs and guardian flow |
+| A11 | 0.4 | Guardian authentication and child profiles | Planned | Authenticated/scoped data, guardian management, minimal data and account recovery |
+| A12 | 0.4 | Optional guardian-approved progress synchronization | Planned | Conflict strategy, consent and delete/export controls; offline learning still works |
+| A13 | 0.5 | Admin role MVP, accounts, centres and role scopes | Planned | Test cross-account denial, administrative MFA and audit log |
+| A14 | 0.5 | Content Studio and source review gates | Planned | Draft/review/approval/withdrawal and protected publishing |
+| A15 | 0.6 | Plan catalogue, external-membership activation/renewal/expiry/revocation | Planned | Server-enforced date/seat/feature grants; external payment only |
+| A16 | 0.6 | Protected premium content and bounded offline entitlements | Planned | Direct-link denial, expiry, revocation on reconnect, offline grace limits |
+| A17 | 0.7 | Family and academy profile/seat assignment | Planned | Scoped centres, teacher assignment, quota/concurrency tests |
+| A18 | 0.7 | Admin support and access-only reports | Planned | No amount, payment details, receipt or gateway integration |
+| A19 | 0.8 | New chapters, original illustrations, audio and games | Planned | Editorial clearance, asset rights, captions/transcripts, tests |
+| A20 | 0.9 | Security, privacy, accessibility and supervised beta | Planned | Independent review, incident/rollback drills, consent and deletion workflows |
+| A21 | 1.0 | Production launch | Planned | All required security, editorial and pilot acceptance gates cleared |
+
+## Version gates
+- No real child accounts or production premium content until authentication, privacy review and authorization are verified.
+- No access grant or role data in the public repository; use only test fixtures without personal data.
+- Keep children’s progress across application/content release and membership status changes.
+- Do not force subscriptions or payment prompts on children.
+- **Next build: v0.3 local-first foundation** (A06–A09), followed by backend/authentication and admin workflows.

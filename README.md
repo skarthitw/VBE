@@ -24,6 +24,11 @@ The first 12 lessons link to passages consulted on Vedabase. The retellings are 
 
 No accounts, advertising, public communication, analytics or collection of children's free-text reflections. Optional progress stores only lesson numbers in this browser. The host may have normal website access logs.
 
+## Platform design (approved direction, not implemented yet)
+- [Platform Master Architecture](docs/PLATFORM_ARCHITECTURE.md) — Kids, Parent, Academy and Admin portals, local-first data, protected premium content, release architecture.
+- [Admin-managed Entitlements](docs/ADMIN_ENTITLEMENTS.md) — manual activation, renewal, expiry, sponsorship and access-only audit. Payments and receipts stay outside VBE; no payment gateway or checkout.
+- [Development Tracker](docs/DEVELOPMENT_TRACKER.md) — phased milestones and acceptance gates.
+
 ## Next
 Review first 12 lessons and caregiver guidance. Add original illustrations, narration/transcripts, true mini-games, more lesson-specific reflection, and expand the remaining curriculum in reviewed batches.
 
