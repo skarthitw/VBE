@@ -1,3 +1,9 @@
+# v0.3.2 — Illustrated chapter reader (2026-12-30)
+- 15 original chapter illustrations (five 3-scene sets), accessible alt descriptions and large image viewer.
+- Touch swipe navigation; explicit next/previous and chapter controls remain.
+- Local-only, opt-in reading places with Continue Reading, start over and clear controls; no stored choices or account data.
+- Chapter assets included in integrity-checked offline release; Wisdom Lab progress and schema unchanged.
+
 # v0.3.1 — Story-first pilot (2026-12-30)
 - Added five original illustrated story adventures with 15 chapters, source links, two age layers, optional reflection and at-home missions.
 - Repositioned existing activities as Wisdom Lab; retained progress IDs, schema and backup compatibility.

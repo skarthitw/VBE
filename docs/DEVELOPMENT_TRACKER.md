@@ -40,3 +40,8 @@ Baseline: 2026-12-30. Status definitions: **Done** = verified artifact or approv
 - [x] Include story data, code and images in hashed offline release.
 - [ ] Parent/teacher and scripture review, child usability testing, diverse device/audio validation.
 - [ ] Guardian accounts, admin entitlements and subscription management (future; payment handled externally).
+
+## v0.3.2 immersive storybook
+- [x] 15 distinct chapter scenes, full-size modal, alt text, WebP optimization and hashed shell assets.
+- [x] Mobile swipe, chapter controls and optional local save of reading places; independent of Wisdom Lab data model.
+- [ ] Human review of imagery and narration, diverse device swipe/offline/audio UX, guardian accounts and admin-managed subscription entitlements.

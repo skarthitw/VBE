@@ -45,3 +45,6 @@ Versioned HTML asset and content requests ensure returning clients do not use th
 
 ## v0.3.1 — Story world
 Five illustrated three-chapter Srimad Bhagavatam retellings are the default experience. Wisdom Lab retains the 12 original activities and the existing progress schema. Ages 11–13 see an additional interpretive layer; optional modern choices and missions follow the final chapter. Device-local speech synthesis is available only when an English local voice is exposed by the browser. Story reading position is not persisted; no additional child data is collected. See [Story experience](docs/STORY_EXPERIENCE.md).
+
+## v0.3.2 — Immersive storybook
+Each of the 15 chapters has its own original WebP illustration, alt text and large image dialog. Swipe horizontally over chapter content on touch devices, or use chapter buttons. Continue Reading remembers the last open chapter per story in the session; opt in separately to keep reading places locally across reloads. Story positions are not part of Wisdom Lab backup and are never sent to a server. All chapter art is included in the verified offline shell.

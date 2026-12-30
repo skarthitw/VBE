@@ -1,5 +1,5 @@
 {
-  "version": "0.3.1",
+  "version": "0.3.2",
   "stories": [
     {
       "id": "dhruva",
@@ -22,17 +22,23 @@
         {
           "title": "A place on Father's lap",
           "young": "Five-year-old Dhruva lived in a royal palace. One day he saw his brother sitting on their father's lap and tried to climb up too. But his stepmother Suruci spoke harshly to him, and his father did not defend him. Dhruva was deeply hurt. He rushed to his mother Suniti, crying and angry. Suniti comforted him. Rather than encourage revenge, she guided him to seek the shelter of the Supreme Lord.",
-          "older": "Dhruva's pain was real. Suniti helped him turn a painful experience toward devotional service instead of wishing suffering on someone else."
+          "older": "Dhruva's pain was real. Suniti helped him turn a painful experience toward devotional service instead of wishing suffering on someone else.",
+          "image": "assets/chapter-dhruva-1.webp",
+          "imageAlt": "Queen Suniti comforts young Dhruva in the palace."
         },
         {
           "title": "A guide in the forest",
           "young": "Dhruva left for the forest, determined to find the Lord. The sage Narada met him and tested his resolve. Seeing how determined the boy was, Narada kindly gave him instructions for worship and meditation. Dhruva followed them with extraordinary concentration. His desire to meet the Lord grew stronger. Would all his efforts bring him what he had been seeking?",
-          "older": "Narada taught Dhruva the mantra om namo bhagavate vasudevaya and a form of worship. His guidance transformed determination into a spiritual practice. Dhruva's unusual austerities are not activities for children to imitate."
+          "older": "Narada taught Dhruva the mantra om namo bhagavate vasudevaya and a form of worship. His guidance transformed determination into a spiritual practice. Dhruva's unusual austerities are not activities for children to imitate.",
+          "image": "assets/chapter-dhruva-2.webp",
+          "imageAlt": "Dhruva listens to sage Narada in a forest."
         },
         {
           "title": "A treasure beyond a throne",
           "young": "The Lord appeared before Dhruva. The boy was overwhelmed with devotion, and the Lord helped him offer prayers. Dhruva received the Lord's blessings and returned home. Yet he now regretted that he had originally sought a position of power instead of loving service. Meeting the Lord had awakened a much greater treasure in his heart.",
-          "older": "Dhruva's transformation shows the difference between seeking God to fulfill an ambition and discovering devotion itself. The Lord's association changed what Dhruva considered valuable."
+          "older": "Dhruva's transformation shows the difference between seeking God to fulfill an ambition and discovering devotion itself. The Lord's association changed what Dhruva considered valuable.",
+          "image": "assets/chapter-dhruva-3.webp",
+          "imageAlt": "Lord Vishnu blesses Dhruva in the forest."
         }
       ],
       "prompt": "A friend is chosen for something you wanted. How could you respond to the disappointment?",
@@ -74,17 +80,23 @@
         {
           "title": "A very different lesson",
           "young": "Prahlada was the son of King Hiranyakashipu. At school his teachers wanted him to learn how to gain power and defeat enemies. But Prahlada had learned something far more important: loving service to Lord Vishnu. When his father asked what he had learned, Prahlada told him about devotion. The king was furious. His son did not share his hunger for power.",
-          "older": "Prahlada described nine practices of bhakti, including hearing about the Lord, chanting and remembering Him. He did not see people simply as allies or enemies."
+          "older": "Prahlada described nine practices of bhakti, including hearing about the Lord, chanting and remembering Him. He did not see people simply as allies or enemies.",
+          "image": "assets/chapter-prahlada-1.webp",
+          "imageAlt": "Young Prahlada sits among his classmates at school."
         },
         {
           "title": "Quiet courage",
           "young": "The king tried many times to stop Prahlada from worshipping Vishnu, even putting him in terrible danger. Yet Prahlada remained devoted, and the Lord protected him. At school he shared what he knew with his classmates, who listened with interest. His strength was not in being louder or more powerful than his father. He remained gentle and faithful.",
-          "older": "Prahlada's courage was joined with humility. He understood that strength ultimately comes from the Lord, not from a person's own authority or status."
+          "older": "Prahlada's courage was joined with humility. He understood that strength ultimately comes from the Lord, not from a person's own authority or status.",
+          "image": "assets/chapter-prahlada-2.webp",
+          "imageAlt": "Prahlada stands peacefully before the king in the palace."
         },
         {
           "title": "The pillar",
           "young": "The angry king challenged Prahlada's belief that the Lord was everywhere. He struck a palace pillar. From it appeared Lord Narasimha, in a wondrous form with the features of a lion and a man. The Lord stopped the king's cruelty and saved Prahlada. The boy's devotion had never depended on being the strongest person in the room.",
-          "older": "The account describes the Lord's extraordinary protection of His devotee. In everyday life, courage also means seeking help and moving away from danger; children should never face unsafe situations alone."
+          "older": "The account describes the Lord's extraordinary protection of His devotee. In everyday life, courage also means seeking help and moving away from danger; children should never face unsafe situations alone.",
+          "image": "assets/chapter-prahlada-3.webp",
+          "imageAlt": "Lord Narasimha appears near the palace pillar as Prahlada prays."
         }
       ],
       "prompt": "Friends pressure you to say something unkind about someone. What could you do?",
@@ -126,17 +138,24 @@
         {
           "title": "An old friend",
           "young": "Sudama and Krishna had studied together as boys. Years later Sudama lived very simply with his wife, while Krishna lived in a beautiful palace in Dvaraka. When the family had almost nothing to eat, Sudama's wife encouraged him to visit his old friend. She gathered a little flattened rice from their neighbors and tied it in an old cloth. It was the gift Sudama carried.",
-          "older": "Sudama was learned and content with what came to him. Though his wife hoped for help, Sudama's greatest joy was the opportunity to meet the Lord."
+          "older": "Sudama was learned and content with what came to him. Though his wife hoped for help, Sudama's greatest joy was the opportunity to meet the Lord.",
+          "image": "assets/chapter-sudama-1.webp",
+          "imageAlt": "Sudama receives a small bundle of flattened rice from his wife."
         },
         {
           "title": "A welcome no one expected",
           "young": "When Krishna saw Sudama approaching, He rose and embraced him with great affection. Krishna gave his friend a place to sit and personally washed his feet. Rukmini served him too. The two friends remembered the days they had spent learning together. Sudama felt shy about his tiny bundle of rice, but Krishna knew about it and accepted it with delight.",
-          "older": "The Lord values a loving offering rather than its price. The account shows Krishna honoring a devotee whose clothes and circumstances did not impress the wealthy."
+          "older": "The Lord values a loving offering rather than its price. The account shows Krishna honoring a devotee whose clothes and circumstances did not impress the wealthy.",
+          "image": "assets/chapter-sudama-2.webp",
+          "imageAlt": "Krishna lovingly welcomes His old friend Sudama at the palace."
         },
         {
           "title": "The richest friendship",
           "young": "Sudama left the next morning, happy that he had seen Krishna. He had not asked for riches. As he approached his home, he was surprised to find a wonderful palace instead of his old dwelling. He understood that this was Krishna's mercy. Even with his new circumstances, Sudama remained devoted and unattached to luxury.",
-          "older": "The story is not a promise that devotion will make someone wealthy. Sudama's satisfaction before receiving anything, and his continued devotion afterward, reveal the quality of his love."
+          "older": "The story is not a promise that devotion will make someone wealthy. Sudama's satisfaction before receiving anything, and his continued devotion afterward, reveal the quality of his love.",
+          "image": "assets/chapter-sudama-3.webp",
+          "imageAlt": "Sudama and his wife offer thanks, with Krishna shown symbolically.",
+          "imageNote": "Symbolic illustration of Krishna's mercy. Krishna is not described as physically present at Sudama's home in this chapter."
         }
       ],
       "prompt": "A friend brings you a handmade gift that cost almost nothing. What matters most?",
@@ -182,17 +201,23 @@
         {
           "title": "An unexpected request",
           "young": "King Bali was powerful and generous. During a sacred ceremony a young brahmana named Vamana came to him. He asked for only as much land as He could cover in three steps. Bali agreed. But his spiritual teacher Shukracharya understood that the visitor was Lord Vishnu and warned Bali that fulfilling the promise would cost him everything.",
-          "older": "Bali considered the responsibility of keeping his word carefully. The situation is exceptional: Vamana was the Supreme Lord Himself, not an ordinary stranger asking for possessions."
+          "older": "Bali considered the responsibility of keeping his word carefully. The situation is exceptional: Vamana was the Supreme Lord Himself, not an ordinary stranger asking for possessions.",
+          "image": "assets/chapter-bali-1.webp",
+          "imageAlt": "Vamana approaches King Bali during a sacred ceremony."
         },
         {
           "title": "A promise tested",
           "young": "Bali refused to break his promise merely to keep his wealth. He offered the land to Vamana. Suddenly the little visitor expanded into an immense divine form! The Lord covered the earthly regions and then the heavenly regions with His steps. There was no land left for Bali to give for the third step.",
-          "older": "Bali's decision showed truthfulness even when it came with a heavy cost. He recognized that all he possessed ultimately belonged to the Lord."
+          "older": "Bali's decision showed truthfulness even when it came with a heavy cost. He recognized that all he possessed ultimately belonged to the Lord.",
+          "image": "assets/chapter-bali-2.webp",
+          "imageAlt": "Bali offers water to Vamana as the Lord reveals His vast form."
         },
         {
           "title": "The third step",
           "young": "Bali offered his own head for the third step. His devotion and surrender pleased the Lord, who blessed him with a magnificent home in Sutala and promised to protect him there. Bali had lost the power he once held, but he gained the Lord's personal shelter. His story is remembered as an example of wholehearted surrender.",
-          "older": "Keeping a promise is important, but a promise to do something harmful or unsafe should not be kept. Bali's unique scriptural surrender is not an instruction to obey a stranger or give away your belongings."
+          "older": "Keeping a promise is important, but a promise to do something harmful or unsafe should not be kept. Bali's unique scriptural surrender is not an instruction to obey a stranger or give away your belongings.",
+          "image": "assets/chapter-bali-3.webp",
+          "imageAlt": "Bali bows before the Lord in surrender."
         }
       ],
       "prompt": "You promised to help tidy up, but a fun game has just started. What could you do?",
@@ -234,17 +259,23 @@
         {
           "title": "A celebration in Vrindavan",
           "young": "The cowherd community was preparing an offering to Indra, the lord of rain. Young Krishna asked His father Nanda about the preparations and encouraged everyone to honor Govardhan Hill, the cows and the brahmanas instead. The villagers prepared abundant food and worshipped Govardhan. Indra, however, became angry when he heard that they had stopped his ceremony.",
-          "older": "Krishna's guidance redirected the villagers' worship. His pastime also challenged Indra's pride in his important position."
+          "older": "Krishna's guidance redirected the villagers' worship. His pastime also challenged Indra's pride in his important position.",
+          "image": "assets/chapter-govardhan-1.webp",
+          "imageAlt": "Krishna and the villagers honor Govardhan Hill with offerings."
         },
         {
           "title": "The storm",
           "young": "Indra sent powerful rain clouds over Vrindavan. Heavy rain and fierce winds frightened the people and animals. They turned to Krishna for shelter. Krishna lifted Govardhan Hill with one hand, making a vast protective roof. The villagers brought their families and cows beneath it. They could remain together, protected from the storm.",
-          "older": "In the Bhagavatam, the Lord's lifting of Govardhan is a divine pastime, not a natural event to recreate. His care included the community and its animals."
+          "older": "In the Bhagavatam, the Lord's lifting of Govardhan is a divine pastime, not a natural event to recreate. His care included the community and its animals.",
+          "image": "assets/chapter-govardhan-2.webp",
+          "imageAlt": "Krishna lifts Govardhan Hill, sheltering the villagers and cows from the storm."
         },
         {
           "title": "Seven days together",
           "young": "For seven days Krishna held Govardhan Hill while the people sheltered beneath it. At last Indra saw that his efforts had failed and stopped the storm. Krishna invited the villagers to return safely to their homes, then placed the hill back. They rejoiced in His protection. The community had discovered a shelter greater than its fear.",
-          "older": "The pastime reveals Krishna as the protector of His devotees and reminds us of humility. In a real storm, follow adults and official safety guidance, rather than expecting a miracle."
+          "older": "The pastime reveals Krishna as the protector of His devotees and reminds us of humility. In a real storm, follow adults and official safety guidance, rather than expecting a miracle.",
+          "image": "assets/chapter-govardhan-3.webp",
+          "imageAlt": "Krishna and the villagers rejoice after the storm passes."
         }
       ],
       "prompt": "Someone nearby is worried during a school emergency drill. How could you help?",
