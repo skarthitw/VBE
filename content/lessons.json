@@ -1,0 +1,786 @@
+{
+  "version": "0.2.0",
+  "status": "source_checked_editorial_review_pending",
+  "lessons": [
+    {
+      "week": 1,
+      "value": "Self-awareness",
+      "world": "Know Yourself",
+      "title": "Notice What Happens Inside",
+      "icon": "🪷",
+      "source": {
+        "reference": "BG 1.28",
+        "url": "https://vedabase.io/en/library/bg/1/28/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "When Arjuna saw his relatives and friends gathered for battle, he was deeply troubled. His body trembled and his mouth became dry. He told Krishna what was happening instead of hiding it. Even a great hero can notice and express difficult feelings.",
+        "older": "Arjuna was a skilled warrior, yet seeing his relatives on both sides of the conflict overwhelmed him. He described his physical reactions to Krishna. Prabhupada explains that these reactions showed his compassionate nature, not simply weakness. Notice how Arjuna spoke honestly about his condition rather than pretending everything was fine. That observation is a first step toward seeking wisdom."
+      },
+      "takeaway": "Notice your feelings without judging yourself.",
+      "dilemma": {
+        "young": {
+          "prompt": "Before a school performance, your stomach feels tight and your hands shake. What could you do?",
+          "choices": [
+            {
+              "text": "Pretend I feel nothing.",
+              "feedback": "Ignoring a feeling may make it harder to ask for help."
+            },
+            {
+              "text": "Notice the feeling and tell a trusted adult.",
+              "feedback": "Good idea. You can be brave and nervous at the same time."
+            },
+            {
+              "text": "Say I am bad at everything.",
+              "feedback": "A nervous feeling does not decide your abilities."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "A teammate seems angry before a competition, but may be worried. What is a respectful response?",
+          "choices": [
+            {
+              "text": "Tell everyone they are angry.",
+              "feedback": "Do not decide for someone what they feel."
+            },
+            {
+              "text": "Ask privately if they are okay; let them decide what to share.",
+              "feedback": "A private, gentle check respects their choice."
+            },
+            {
+              "text": "Ignore them as punishment.",
+              "feedback": "They may need kindness, not punishment."
+            }
+          ]
+        }
+      },
+      "mission": "Name one feeling and one safe action you could take. You can keep it private.",
+      "quiz": {
+        "question": "What did Arjuna tell Krishna?",
+        "options": [
+          "He never felt troubled.",
+          "He described his trembling and dry mouth.",
+          "He blamed every person around him."
+        ],
+        "correct": 1
+      },
+      "caregiver": "Listen without immediately correcting a child's feelings. Ask what they noticed in their body."
+    },
+    {
+      "week": 2,
+      "value": "Identity",
+      "world": "Know Yourself",
+      "title": "More Than My Reflection",
+      "icon": "🌱",
+      "source": {
+        "reference": "BG 2.13",
+        "url": "https://vedabase.io/en/library/bg/2/13/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "Krishna teaches Arjuna that the body changes as a person grows from childhood into youth and old age. The soul within remains the same individual. Your height, clothes, marks and appearance may change, but in Krishna's teaching you are an eternal soul.",
+        "older": "Krishna distinguishes the changing body from the continuing individual soul. The verse also teaches that the soul passes into another body at death. This is a spiritual teaching of the Bhagavad-gita, not a claim that a physical experiment proves it. It invites us to look beyond outward labels while still caring for our bodies and the people around us."
+      },
+      "takeaway": "Do not measure your worth by marks or appearance.",
+      "dilemma": {
+        "young": {
+          "prompt": "A friend says only the best-looking children matter. What is a thoughtful reply?",
+          "choices": [
+            {
+              "text": "Everyone deserves kindness, whatever they look like.",
+              "feedback": "Yes. A person's appearance does not determine their dignity."
+            },
+            {
+              "text": "Agree so the friend likes me.",
+              "feedback": "That can hurt people who are being judged."
+            },
+            {
+              "text": "Insult the friend.",
+              "feedback": "You can disagree without insulting someone."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "A school prize changes how others treat someone. How could you respond?",
+          "choices": [
+            {
+              "text": "Only talk to prize winners.",
+              "feedback": "Awards do not define worth."
+            },
+            {
+              "text": "Congratulate them and treat everyone with dignity.",
+              "feedback": "Celebrate effort without judging a person's value."
+            },
+            {
+              "text": "Tell them winning means nothing.",
+              "feedback": "You can be kind and still appreciate achievement."
+            }
+          ]
+        }
+      },
+      "mission": "Draw two pictures of yourself at different ages. Discuss what changed and what Krishna teaches about the soul.",
+      "quiz": {
+        "question": "According to Krishna, what continues as the body grows and changes?",
+        "options": [
+          "The clothes.",
+          "The individual soul.",
+          "The same height."
+        ],
+        "correct": 1
+      },
+      "caregiver": "Discuss body changes respectfully. Avoid comparisons about weight or appearance."
+    },
+    {
+      "week": 3,
+      "value": "Strengths and limitations",
+      "world": "Know Yourself",
+      "title": "The Courage to Ask",
+      "icon": "🧭",
+      "source": {
+        "reference": "BG 2.7",
+        "url": "https://vedabase.io/en/library/bg/2/7/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "Arjuna did not know what he should do. Instead of pretending he knew every answer, he turned to Krishna as his teacher. He asked Krishna to guide him toward what was truly best. Admitting that we need guidance can be a strength.",
+        "older": "Arjuna's talents could not settle the deeper question of duty before him. In Bhagavad-gita 2.7 he acknowledges his confusion and accepts Krishna's instruction as a disciple. His example is not that we should stop thinking; it is that real learning starts when we recognize the limits of our understanding and sincerely seek proper guidance."
+      },
+      "takeaway": "Know your strengths and ask for help when needed.",
+      "dilemma": {
+        "young": {
+          "prompt": "You can draw well, but a maths problem is confusing. What could you do?",
+          "choices": [
+            {
+              "text": "Hide the problem.",
+              "feedback": "Hiding it will not help you learn."
+            },
+            {
+              "text": "Ask a teacher for a hint and try again.",
+              "feedback": "That combines help with your own effort."
+            },
+            {
+              "text": "Tell myself I am hopeless.",
+              "feedback": "One difficult task does not define you."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "Your group expects you to solve everything, but one part is beyond your skill. What now?",
+          "choices": [
+            {
+              "text": "Skim the answer and pretend I understand.",
+              "feedback": "Pretending can create more confusion."
+            },
+            {
+              "text": "Explain the gap and ask for help while doing my share.",
+              "feedback": "That is honest, collaborative learning."
+            },
+            {
+              "text": "Leave the whole project to someone else.",
+              "feedback": "You can seek help and also contribute what you can."
+            }
+          ]
+        }
+      },
+      "mission": "Try something challenging for five minutes. If you get stuck, ask a trusted person one specific question.",
+      "quiz": {
+        "question": "Whom did Arjuna ask to guide him?",
+        "options": [
+          "Krishna.",
+          "A stranger.",
+          "Nobody."
+        ],
+        "correct": 0
+      },
+      "caregiver": "Model asking for help yourself. Explain that children may seek help from trusted adults."
+    },
+    {
+      "week": 4,
+      "value": "Purpose",
+      "world": "Know Yourself",
+      "title": "A Purpose Beyond Winning",
+      "icon": "☀️",
+      "source": {
+        "reference": "BG 18.73",
+        "url": "https://vedabase.io/en/library/bg/18/73/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "After hearing Krishna's teachings, Arjuna said his confusion had cleared and he was ready to follow Krishna's guidance. He found a reason to act that was deeper than simply winning. We too can use our abilities to serve Krishna and help others.",
+        "older": "At the conclusion of the Gita, Arjuna credits Krishna's mercy for restoring his understanding and expresses his decision to act on Krishna's instruction. Prabhupada explains the living being's eternal relationship of service with the Supreme Lord. Our everyday application is to ask how our talents can be offered in devotion and used responsibly, rather than making success only about ourselves."
+      },
+      "takeaway": "Use your abilities in loving service.",
+      "dilemma": {
+        "young": {
+          "prompt": "You are good at music. How could you use that ability to help others?",
+          "choices": [
+            {
+              "text": "Only play if I get a prize.",
+              "feedback": "Prizes can be nice, but service can have value without them."
+            },
+            {
+              "text": "Invite friends to sing together, with permission.",
+              "feedback": "Sharing your talent can bring others joy."
+            },
+            {
+              "text": "Tell everyone they are less talented.",
+              "feedback": "Skill is an opportunity to help, not a reason to look down on people."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "You excel at a subject. A classmate struggles. What could you do?",
+          "choices": [
+            {
+              "text": "Make jokes about the classmate.",
+              "feedback": "That harms confidence."
+            },
+            {
+              "text": "Offer to explain a small concept, if they want help.",
+              "feedback": "That shares your talent respectfully."
+            },
+            {
+              "text": "Do their entire homework.",
+              "feedback": "Helping someone learn is different from doing their work."
+            }
+          ]
+        }
+      },
+      "mission": "Pick one talent and one small way to use it for someone at home, school or a devotional activity.",
+      "quiz": {
+        "question": "What did Arjuna decide after hearing Krishna?",
+        "options": [
+          "To ignore all guidance.",
+          "To follow Krishna's instruction.",
+          "To give up learning."
+        ],
+        "correct": 1
+      },
+      "caregiver": "Invite the child to choose a service they genuinely enjoy; do not impose a performance goal."
+    },
+    {
+      "week": 5,
+      "value": "Honesty",
+      "world": "Power of Truth",
+      "title": "The Secret Answer",
+      "icon": "📝",
+      "source": {
+        "reference": "BG 16.1–3",
+        "url": "https://vedabase.io/en/library/bg/16/1-3/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "Krishna describes qualities of divine character, including truthfulness. Telling the truth can be hard when we fear losing marks or praise. Practising honesty helps our words and actions become trustworthy.",
+        "older": "Krishna's list of divine qualities includes truthfulness along with self-control, gentleness and freedom from anger. Truthfulness is not simply saying whatever comes to mind; the application here is to avoid deception while treating others kindly. You can ask for help rather than hide a mistake, and you can be honest without revealing private information to unsafe people."
+      },
+      "takeaway": "Be honest even when no one is watching.",
+      "dilemma": {
+        "young": {
+          "prompt": "During a test, a friend offers to show you an answer. What could you do?",
+          "choices": [
+            {
+              "text": "Copy it secretly.",
+              "feedback": "A copied answer will not show what you learned."
+            },
+            {
+              "text": "Politely refuse and do my best.",
+              "feedback": "That protects honesty and gives your teacher useful information."
+            },
+            {
+              "text": "Ask for a study session after the test and answer independently now.",
+              "feedback": "That is also a thoughtful way to learn."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "A group partner has copied someone else's project. What is the most constructive choice?",
+          "choices": [
+            {
+              "text": "Hide it so the group wins.",
+              "feedback": "Concealing it can damage trust."
+            },
+            {
+              "text": "Explain the problem kindly and suggest rewriting or asking the teacher.",
+              "feedback": "You can preserve honesty while supporting your partner."
+            },
+            {
+              "text": "Post a public accusation.",
+              "feedback": "Public accusations can make repair harder; seek help privately."
+            }
+          ]
+        }
+      },
+      "mission": "When a small mistake happens, practise admitting it kindly to a safe adult or friend.",
+      "quiz": {
+        "question": "Which quality does Krishna include among divine qualities?",
+        "options": [
+          "Cheating.",
+          "Truthfulness.",
+          "Boasting."
+        ],
+        "correct": 1
+      },
+      "caregiver": "Praise honesty rather than punishing disclosure. Help the child repair a mistake."
+    },
+    {
+      "week": 6,
+      "value": "Integrity",
+      "world": "Power of Truth",
+      "title": "The Promise That Mattered",
+      "icon": "🤝",
+      "source": {
+        "reference": "SB 8.20.3",
+        "url": "https://vedabase.io/en/library/sb/8/20/3/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "Bali Maharaja had promised to give land to Lord Vamana. He was warned that keeping the promise could cost him greatly. Bali did not want greed to make him break his word. He chose to honour his promise to the Lord.",
+        "older": "Bali had already agreed to give land to Vamana, who is Lord Vishnu. As Prahlada's grandson, he did not want wealth to become a reason for deceiving the recipient. His devotion shows integrity under pressure. Our own promises should be safe and fair: a harmful or secret promise is not something a child must keep. Seek a trusted adult if a promise worries you."
+      },
+      "takeaway": "Let your actions match your safe promises.",
+      "dilemma": {
+        "young": {
+          "prompt": "You promised to return a friend's book today, but you want to keep reading. What could you do?",
+          "choices": [
+            {
+              "text": "Keep it without asking.",
+              "feedback": "That ignores the agreement."
+            },
+            {
+              "text": "Return it, or ask respectfully for more time.",
+              "feedback": "That honours your friend and is fair."
+            },
+            {
+              "text": "Say I lost it even though I have it.",
+              "feedback": "A lie would make the situation worse."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "You promised to help with an assignment but a fun opportunity comes up. What can you do?",
+          "choices": [
+            {
+              "text": "Disappear from the group chat.",
+              "feedback": "Others may depend on your share."
+            },
+            {
+              "text": "Keep the commitment or explain early and negotiate a fair change.",
+              "feedback": "Integrity includes honest communication when plans change."
+            },
+            {
+              "text": "Make a false excuse.",
+              "feedback": "A false excuse can hurt trust."
+            }
+          ]
+        }
+      },
+      "mission": "Keep one small, safe promise today. If something changes, explain it and agree on a new plan.",
+      "quiz": {
+        "question": "What did Bali refuse to do because of greed?",
+        "options": [
+          "Break his promise.",
+          "Ask permission.",
+          "Listen."
+        ],
+        "correct": 0
+      },
+      "caregiver": "Discuss the difference between a safe commitment and an unsafe secret. Children may always tell trusted adults."
+    },
+    {
+      "week": 7,
+      "value": "Trustworthiness",
+      "world": "Power of Truth",
+      "title": "Someone You Can Count On",
+      "icon": "🌦️",
+      "source": {
+        "reference": "SB 10.80.39",
+        "url": "https://vedabase.io/en/library/sb/10/80/39/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "Krishna remembered a time when He and Sudama were students. When their teacher Sandipani Muni realized that they were in trouble, he went out to look for them and found them. The teacher cared for his students when they needed help.",
+        "older": "In Krishna's recollection of His school days with Sudama, their spiritual teacher recognized that the students were in distress and searched for them after sunrise. The passage shows dependable care from an adult. In everyday life, trust grows when people keep safe agreements, communicate changes and help others responsibly. It is also wise to tell a trusted adult when someone needs help."
+      },
+      "takeaway": "Be dependable, and seek help from responsible adults.",
+      "dilemma": {
+        "young": {
+          "prompt": "A friend forgets their lunch and feels upset. What could you do?",
+          "choices": [
+            {
+              "text": "Laugh at them.",
+              "feedback": "That could make them feel worse."
+            },
+            {
+              "text": "Help them tell the teacher; share if allowed.",
+              "feedback": "You can offer practical support safely."
+            },
+            {
+              "text": "Leave school to buy food without permission.",
+              "feedback": "Stay safe and ask a responsible adult."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "Your team depends on a task you cannot finish by the deadline. What is dependable?",
+          "choices": [
+            {
+              "text": "Tell the team early, share your progress, and ask to revise the plan.",
+              "feedback": "Early communication lets everyone plan."
+            },
+            {
+              "text": "Wait until the deadline passes.",
+              "feedback": "Delay can make the problem harder to solve."
+            },
+            {
+              "text": "Blame a teammate.",
+              "feedback": "Blame will not complete the task."
+            }
+          ]
+        }
+      },
+      "mission": "Complete an agreed small task, or tell the person early if you need help.",
+      "quiz": {
+        "question": "Who searched for Krishna and Sudama?",
+        "options": [
+          "Sandipani Muni.",
+          "Bali Maharaja.",
+          "Arjuna."
+        ],
+        "correct": 0
+      },
+      "caregiver": "Discuss trusted adults at home and school and how to contact them safely."
+    },
+    {
+      "week": 8,
+      "value": "Courage to tell the truth",
+      "world": "Power of Truth",
+      "title": "Speak With a Brave Heart",
+      "icon": "🦚",
+      "source": {
+        "reference": "SB 7.5.23–24",
+        "url": "https://vedabase.io/en/library/sb/7/5/23-24/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "Prahlada was asked by his father about what he had learned. Prahlada described nine ways of serving Lord Vishnu, such as hearing, chanting, remembering and praying. He shared what he believed was truly valuable, even when his father did not agree.",
+        "older": "Prahlada's father asked about his learning, and Prahlada answered by explaining devotional service to Lord Vishnu. His answer came from deep spiritual conviction, not a desire to win an argument. Speaking truth with courage can include being gentle and seeking protection. Children need not confront a threatening person; they can tell a trusted adult privately."
+      },
+      "takeaway": "Speak truth gently and safely.",
+      "dilemma": {
+        "young": {
+          "prompt": "Friends want you to blame an innocent child for a prank. What could you do?",
+          "choices": [
+            {
+              "text": "Join in so I am accepted.",
+              "feedback": "That would hurt the innocent child."
+            },
+            {
+              "text": "Refuse and talk privately to a trusted adult.",
+              "feedback": "That protects truth and safety."
+            },
+            {
+              "text": "Start a fight to prove I am right.",
+              "feedback": "You do not need to fight to be truthful."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "A popular friend makes a cruel joke about another student. What is a safe courageous choice?",
+          "choices": [
+            {
+              "text": "Laugh so I fit in.",
+              "feedback": "Laughing may encourage hurtful behaviour."
+            },
+            {
+              "text": "Say I don't support the joke if safe, or speak privately to a trusted adult.",
+              "feedback": "You can stand up for someone without placing yourself in danger."
+            },
+            {
+              "text": "Threaten the friend.",
+              "feedback": "A threat can escalate the situation."
+            }
+          ]
+        }
+      },
+      "mission": "Practise a calm sentence: I don't feel comfortable with that. Use it only in a safe situation.",
+      "quiz": {
+        "question": "What did Prahlada describe?",
+        "options": [
+          "Nine ways of devotional service.",
+          "Ways to win arguments.",
+          "How to become rich."
+        ],
+        "correct": 0
+      },
+      "caregiver": "Reassure the child that seeking help and staying safe are forms of courage."
+    },
+    {
+      "week": 9,
+      "value": "Recognizing emotions",
+      "world": "Master Your Mind",
+      "title": "When Feelings Get Big",
+      "icon": "💛",
+      "source": {
+        "reference": "SB 4.8.14–15",
+        "url": "https://vedabase.io/en/library/sb/4/8/15/",
+        "status": "source_checked_editorial_review_pending",
+        "additional": [
+          {
+            "reference": "SB 4.8.14",
+            "url": "https://vedabase.io/en/library/sb/4/8/14/"
+          }
+        ]
+      },
+      "story": {
+        "young": "Dhruva was hurt by harsh words in the palace. He went to his mother Suniti, crying and trembling with anger. She lifted him onto her lap and listened as others explained what had happened. It was important that he had a caring adult with him.",
+        "older": "Dhruva's reaction to Suruci's harsh words included anger and tears; the next verse describes Suniti comforting him and hearing what had happened. We are not copying Dhruva's later forest austerities. We can learn to recognize hurt, name the feeling, and seek a safe adult rather than act impulsively."
+      },
+      "takeaway": "A feeling is real; you can choose your response.",
+      "dilemma": {
+        "young": {
+          "prompt": "A classmate says something hurtful and you feel like shouting. What could you try?",
+          "choices": [
+            {
+              "text": "Pause and tell a trusted adult what happened.",
+              "feedback": "That can help you feel supported and choose safely."
+            },
+            {
+              "text": "Shout something cruel back.",
+              "feedback": "That might make the situation worse."
+            },
+            {
+              "text": "Pretend the hurt does not matter.",
+              "feedback": "Your feelings matter; you can ask for help."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "You are embarrassed after receiving criticism and feel angry. What might help?",
+          "choices": [
+            {
+              "text": "Reply immediately with insults.",
+              "feedback": "A quick insult can worsen the conflict."
+            },
+            {
+              "text": "Notice embarrassment and anger, take a pause, and discuss it calmly.",
+              "feedback": "Naming feelings can make room for a thoughtful response."
+            },
+            {
+              "text": "Decide the criticism proves I am worthless.",
+              "feedback": "Criticism does not determine your worth."
+            }
+          ]
+        }
+      },
+      "mission": "Name a feeling, notice where you sense it, and choose one safe action. No need to enter it in the app.",
+      "quiz": {
+        "question": "Who comforted Dhruva when he was upset?",
+        "options": [
+          "His mother Suniti.",
+          "Arjuna.",
+          "Bali Maharaja."
+        ],
+        "correct": 0
+      },
+      "caregiver": "Validate the feeling without endorsing harmful actions. If the issue is bullying, help the child get support."
+    },
+    {
+      "week": 10,
+      "value": "Patience",
+      "world": "Master Your Mind",
+      "title": "One Step at a Time",
+      "icon": "🐢",
+      "source": {
+        "reference": "BG 6.25",
+        "url": "https://vedabase.io/en/library/bg/6/25/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "Krishna teaches that steady spiritual practice develops gradually. We do not have to become perfect in one day. Taking small steps with determination can help us turn our attention toward Krishna.",
+        "older": "The verse concerns spiritual concentration and gradual withdrawal from distracting sense activities, supported by intelligence and determination. Prabhupada connects this state to Krishna consciousness. For learning a skill at school or practising remembrance, the analogy is to make small, repeated efforts instead of expecting instant mastery."
+      },
+      "takeaway": "Patience means making steady efforts.",
+      "dilemma": {
+        "young": {
+          "prompt": "You are learning a new song and the first few tries sound wrong. What would help?",
+          "choices": [
+            {
+              "text": "Give up immediately.",
+              "feedback": "Learning usually takes several tries."
+            },
+            {
+              "text": "Practise a small part, then take a break.",
+              "feedback": "A manageable step helps you improve."
+            },
+            {
+              "text": "Compare myself with the best singer.",
+              "feedback": "Comparison can distract from your own growth."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "A difficult skill is taking longer than expected. Which plan supports patient progress?",
+          "choices": [
+            {
+              "text": "Set a manageable goal, practise regularly, and seek feedback.",
+              "feedback": "Gradual effort and rest help make practice sustainable."
+            },
+            {
+              "text": "Practise until I am exhausted every time.",
+              "feedback": "Exhaustion is not a measure of dedication."
+            },
+            {
+              "text": "Quit because others learn faster.",
+              "feedback": "People learn at different rates."
+            }
+          ]
+        }
+      },
+      "mission": "Spend a short time practising one small skill or listening attentively to a mantra, then take a break.",
+      "quiz": {
+        "question": "How does Krishna describe progress in this verse?",
+        "options": [
+          "All at once.",
+          "Gradually, with determination.",
+          "Without any effort."
+        ],
+        "correct": 1
+      },
+      "caregiver": "Celebrate consistency, not a perfect result; avoid making practice punitive."
+    },
+    {
+      "week": 11,
+      "value": "Managing anger",
+      "world": "Master Your Mind",
+      "title": "The Pause Button",
+      "icon": "🍃",
+      "source": {
+        "reference": "BG 2.62–63",
+        "url": "https://vedabase.io/en/library/bg/2/62/",
+        "status": "source_checked_editorial_review_pending",
+        "additional": [
+          {
+            "reference": "BG 2.63",
+            "url": "https://vedabase.io/en/library/bg/2/63/"
+          }
+        ]
+      },
+      "story": {
+        "young": "Krishna explains that when we get attached to something and our desires are frustrated, anger can arise. Anger can cloud our judgment. We can learn to notice the moment before we act, pause, and choose a kinder response.",
+        "older": "In these verses Krishna describes a progression from dwelling on objects of the senses through attachment and desire to anger, and then to confusion and loss of discernment. The practical exercise is to interrupt an impulsive response. Anger is not a reason to shame yourself; if harm happens, seek help and repair what you can."
+      },
+      "takeaway": "Pause before acting when angry.",
+      "dilemma": {
+        "young": {
+          "prompt": "Someone takes your turn in a game. What might help you respond?",
+          "choices": [
+            {
+              "text": "Push them out of the way.",
+              "feedback": "That could hurt someone."
+            },
+            {
+              "text": "Pause, then calmly explain the turn rule or ask an adult.",
+              "feedback": "You can stand up for fairness without harming anyone."
+            },
+            {
+              "text": "Break the game.",
+              "feedback": "That would make it difficult for everyone to enjoy playing."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "A message makes you feel furious. What could you do before responding?",
+          "choices": [
+            {
+              "text": "Forward a screenshot to embarrass them.",
+              "feedback": "Sharing for revenge can make harm spread."
+            },
+            {
+              "text": "Pause, consider the meaning, and seek help if it is threatening.",
+              "feedback": "A pause protects your ability to choose; threats need adult help."
+            },
+            {
+              "text": "Send the strongest insult I can.",
+              "feedback": "That may escalate the conflict."
+            }
+          ]
+        }
+      },
+      "mission": "Practise pausing for a few seconds before replying to an annoying but safe situation. If there is danger, get help immediately.",
+      "quiz": {
+        "question": "Which part of Krishna's teaching follows desire or frustration?",
+        "options": [
+          "Anger can arise.",
+          "Every problem disappears.",
+          "We stop needing guidance."
+        ],
+        "correct": 0
+      },
+      "caregiver": "Set a calm example. Help children distinguish manageable irritation from situations requiring adult help."
+    },
+    {
+      "week": 12,
+      "value": "Self-control",
+      "world": "Master Your Mind",
+      "title": "Put Your Senses to Good Use",
+      "icon": "🌼",
+      "source": {
+        "reference": "SB 9.4.18–20",
+        "url": "https://vedabase.io/en/library/sb/9/4/18-20/",
+        "status": "source_checked_editorial_review_pending"
+      },
+      "story": {
+        "young": "King Ambarisha used his mind to remember Krishna, his words to speak about the Lord, his hands to clean the temple, and his ears to hear about Krishna. He shows how we can actively use our abilities for devotion.",
+        "older": "The verses describe Ambarisha directing the senses toward Krishna rather than simply leaving them idle. He used his mind, speech, hands and hearing in devotional service, along with other activities described in the passage. Self-control can therefore be understood as choosing a meaningful activity. This is not about suppressing ordinary needs or judging ourselves for illness, fatigue or distraction."
+      },
+      "takeaway": "Choose what you do with your attention.",
+      "dilemma": {
+        "young": {
+          "prompt": "You have been playing on a device and it is time for a planned break. What can you do?",
+          "choices": [
+            {
+              "text": "Hide the device and keep playing.",
+              "feedback": "That can make the agreed limit harder to keep."
+            },
+            {
+              "text": "Stop and choose a favourite offline activity.",
+              "feedback": "A meaningful alternative makes the choice easier."
+            },
+            {
+              "text": "Say I must never enjoy games again.",
+              "feedback": "Balanced choices are more helpful than harsh rules."
+            }
+          ]
+        },
+        "older": {
+          "prompt": "Notifications interrupt your homework and devotional reading. What is a balanced plan?",
+          "choices": [
+            {
+              "text": "Hide all distractions forever.",
+              "feedback": "A permanent extreme rule is not necessary."
+            },
+            {
+              "text": "Set a short focus period and an agreed break; put notifications aside.",
+              "feedback": "A positive routine directs attention toward what matters."
+            },
+            {
+              "text": "Give up the homework.",
+              "feedback": "You can choose a manageable start."
+            }
+          ]
+        }
+      },
+      "mission": "Choose one sense to use in a positive way: listen to a devotional story, speak kindly, or help tidy a shared space.",
+      "quiz": {
+        "question": "How did Ambarisha use his hands?",
+        "options": [
+          "To clean the Lord's temple.",
+          "To collect trophies.",
+          "To avoid every activity."
+        ],
+        "correct": 0
+      },
+      "caregiver": "Agree on realistic device breaks together and offer a pleasant offline alternative."
+    }
+  ]
+}

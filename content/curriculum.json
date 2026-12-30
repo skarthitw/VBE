@@ -1,6 +1,6 @@
 {
   "title": "Little Heroes – Big Values",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
   "pedagogy": [
     "Know",
@@ -25,108 +25,120 @@
       "month": 1,
       "world": "Know Yourself",
       "value": "Self-awareness",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "BG 1.28",
+      "activity_status": "prototype_ready",
+      "lesson_id": 1
     },
     {
       "week": 2,
       "month": 1,
       "world": "Know Yourself",
       "value": "Identity",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "BG 2.13",
+      "activity_status": "prototype_ready",
+      "lesson_id": 2
     },
     {
       "week": 3,
       "month": 1,
       "world": "Know Yourself",
       "value": "Strengths and limitations",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "BG 2.7",
+      "activity_status": "prototype_ready",
+      "lesson_id": 3
     },
     {
       "week": 4,
       "month": 1,
       "world": "Know Yourself",
       "value": "Purpose",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "BG 18.73",
+      "activity_status": "prototype_ready",
+      "lesson_id": 4
     },
     {
       "week": 5,
       "month": 2,
       "world": "Power of Truth",
       "value": "Honesty",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "BG 16.1–3",
+      "activity_status": "prototype_ready",
+      "lesson_id": 5
     },
     {
       "week": 6,
       "month": 2,
       "world": "Power of Truth",
       "value": "Integrity",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "SB 8.20.3",
+      "activity_status": "prototype_ready",
+      "lesson_id": 6
     },
     {
       "week": 7,
       "month": 2,
       "world": "Power of Truth",
       "value": "Trustworthiness",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "SB 10.80.39",
+      "activity_status": "prototype_ready",
+      "lesson_id": 7
     },
     {
       "week": 8,
       "month": 2,
       "world": "Power of Truth",
       "value": "Courage to tell the truth",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "SB 7.5.23–24",
+      "activity_status": "prototype_ready",
+      "lesson_id": 8
     },
     {
       "week": 9,
       "month": 3,
       "world": "Master Your Mind",
       "value": "Recognizing emotions",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "SB 4.8.14–15",
+      "activity_status": "prototype_ready",
+      "lesson_id": 9
     },
     {
       "week": 10,
       "month": 3,
       "world": "Master Your Mind",
       "value": "Patience",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "BG 6.25",
+      "activity_status": "prototype_ready",
+      "lesson_id": 10
     },
     {
       "week": 11,
       "month": 3,
       "world": "Master Your Mind",
       "value": "Managing anger",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "BG 2.62–63",
+      "activity_status": "prototype_ready",
+      "lesson_id": 11
     },
     {
       "week": 12,
       "month": 3,
       "world": "Master Your Mind",
       "value": "Self-control",
-      "story_status": "research_required",
-      "scripture_reference": null,
-      "activity_status": "planned"
+      "story_status": "source_checked_editorial_review_pending",
+      "scripture_reference": "SB 9.4.18–20",
+      "activity_status": "prototype_ready",
+      "lesson_id": 12
     },
     {
       "week": 13,

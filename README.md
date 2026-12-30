@@ -1,27 +1,31 @@
-# Little Heroes – Big Values
+# Little Heroes – Big Values — v0.2.0
 
-Progressive Web App for ages 8–13, built around **Know → Feel → Choose → Practise → Become**.
+Progressive Web App for value-based education (ages 8–13). **Know → Feel → Choose → Practise → Become.**
 
-## Start
-Open `index.html` in a browser to explore the prototype. For service worker and installation support, serve the repository with HTTPS (GitHub Pages) or localhost.
+## Try the pilot
+Serve the root with HTTPS or localhost (for example, `python -m http.server 8000`). Do not open the HTML directly through a file URL. If GitHub Pages is enabled for main / root, the project will be published at https://skarthitw.github.io/VBE/.
 
-## Scope
-- Two tracks: 8–10 and 11–13 (the differentiated experiences are planned; selector is a prototype)
-- 12 worlds, 52 weekly values (see `content/curriculum.json`)
-- Starter interactive moral dilemma: honesty during an exam
-- Story, Mind, Mission and Garden navigation placeholders
-- No registration or collection of children's personal information
+## Available now
+- 12 playable lessons in curriculum order, spanning three worlds; 52-week curriculum preview.
+- Two age tracks, with different source-grounded retellings and everyday dilemmas.
+- Five steps: Discover, Think, Choose, Remember, Mission. Feedback for each choice; no moral scores.
+- Local-only, optional progress and resettable Character Garden.
+- Parent/teacher discussion suggestions and Vedabase links.
+- Manifest and offline shell; installation depends on browser support.
 
-## Editorial standards
-No unverified scripture quotations. Scripture citations, narratives, and suggested applications require editorial verification before publication. See `docs/EDITORIAL.md` and `docs/MASTER_BLUEPRINT.md`.
+## Editorial status
+The first 12 lessons link to passages consulted on Vedabase. The retellings are paraphrases, not quotations. Child-facing pilot content awaits review by a qualified scripture educator and supervised child usability testing. The remaining 40 weeks are planned, not playable. Illustrated scene art and recorded narration are not yet included; emoji are temporary visual cues.
 
-## Deployment
-GitHub Pages can publish the root of `main` from Settings → Pages → Deploy from a branch. The app resolves URLs relative to its project path (`/VBE/`). Installation capabilities vary by browser/device. The SVG starter icon may need PNG icons for broader browser support.
+## Files
+- `content/lessons.json`: structured lesson content.
+- `content/curriculum.json`: annual plan and lesson status.
+- `docs/MASTER_BLUEPRINT.md` and `docs/EDITORIAL.md`: product and editorial standards.
+- `docs/PILOT_REVIEW.md`: source matrix and review/beta checklist.
 
-## Roadmap
-1. Review the 52-week curriculum and child-safety design.
-2. Create, source-check and approve first 12 lessons and illustrations.
-3. Expand interactive stories and reflection activities; test age tracks with children and caregivers.
-4. Accessibility, offline tests, and optional guardian/teacher experience.
+No accounts, advertising, public communication, analytics or collection of children's free-text reflections. Optional progress stores only lesson numbers in this browser. The host may have normal website access logs.
 
-**Current state:** first prototype and draft curriculum — not 52 finished lessons.
+## Next
+Review first 12 lessons and caregiver guidance. Add original illustrations, narration/transcripts, true mini-games, more lesson-specific reflection, and expand the remaining curriculum in reviewed batches.
+
+## Validation
+Run `node tests/validate.cjs` to check the curriculum, lesson schema, source links, age variants, quiz structure, JavaScript syntax and core PWA assets. A full browser/offline install test and educator review remain required.
