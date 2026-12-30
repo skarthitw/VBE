@@ -9,10 +9,10 @@ Baseline: 2026-12-30. Status definitions: **Done** = verified artifact or approv
 | A03 | 0.2.1 | Complete offline/mobile/accessibility matrix | Planned | Real device and offline reload tests, keyboard and screen-reader review |
 | A04 | Design | Four-portal architecture | Done (design) | [Architecture](PLATFORM_ARCHITECTURE.md) |
 | A05 | Design | External payment + admin-managed subscription decision | Done (design) | [Admin entitlement workflow](ADMIN_ENTITLEMENTS.md); no checkout or payment integration |
-| A06 | 0.3 | Versioned IndexedDB store, stable IDs and legacy localStorage migration | Planned | Preserve all existing lesson completions; test schema migration and safe failure |
-| A07 | 0.3 | Local backup/import/reset with validation | Planned | Round-trip progress; invalid/incompatible import fails without data loss |
-| A08 | 0.3 | Update manager, independent app/content/schema versions | Planned | New version waiting notification; no mid-lesson update, no unrelated cache deletion |
-| A09 | 0.3 | Development terminal commands and GitHub CI validation | Planned | npm scripts, reproducible build, validation before deploy, release tags and changelog |
+| A06 | 0.3 | Versioned IndexedDB store, stable IDs and legacy localStorage migration | In review (implemented; device validation pending) | Preserve all existing lesson completions; test schema migration and safe failure |
+| A07 | 0.3 | Local backup/import/reset with validation | In review (implemented) | Round-trip progress; invalid/incompatible import fails without data loss |
+| A08 | 0.3 | Update manager, independent app/content/schema versions | In review (implemented) | New version waiting notification; no mid-lesson update, no unrelated cache deletion |
+| A09 | 0.3 | Development terminal commands and GitHub CI validation | In review (local command suite implemented; CI/tag pending verification) | npm scripts, reproducible build, validation before deploy, release tags and changelog |
 | A10 | 0.4 | Backend selection, privacy and security plan | Planned | Confirm backend service, privacy review, threat model, costs and guardian flow |
 | A11 | 0.4 | Guardian authentication and child profiles | Planned | Authenticated/scoped data, guardian management, minimal data and account recovery |
 | A12 | 0.4 | Optional guardian-approved progress synchronization | Planned | Conflict strategy, consent and delete/export controls; offline learning still works |

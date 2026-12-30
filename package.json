@@ -1,0 +1,15 @@
+{
+  "name": "vbe-little-heroes",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Local-first VBE PWA",
+  "scripts": {
+    "dev": "node scripts/serve.cjs",
+    "validate": "node tests/validate.cjs && node scripts/release.cjs --check",
+    "test": "npm run validate && node tests/progress.cjs",
+    "build": "npm test && node scripts/build.cjs",
+    "preview": "node scripts/serve.cjs dist",
+    "release:prepare": "node scripts/release.cjs",
+    "release": "npm run release:prepare && npm run build"
+  }
+}

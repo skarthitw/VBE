@@ -20,5 +20,5 @@ assert.equal(curriculum.weeks.filter(w=>w.lesson_id).length,12);
 for(const asset of ["index.html","styles.css","script.js","manifest.webmanifest","assets/icon.svg","content/curriculum.json","content/lessons.json"]) assert.ok(fs.existsSync(path.join(root,asset)),asset);
 new vm.Script(read("script.js"));new vm.Script(read("sw.js"));
 const manifest=JSON.parse(read("manifest.webmanifest"));assert.equal(manifest.start_url,"./");assert.equal(manifest.scope,"./");
-assert.match(read("sw.js"),/content\/lessons\.json/);
+assert.match(read("sw.js"),/content\/lessons\.json/);new vm.Script(read("progress.js")); assert.ok(read("index.html").includes("progress.js?v=0.3.0"));const release=JSON.parse(read("release.json"));assert.equal(release.appVersion,require("../package.json").version);assert.equal(release.schemaVersion,require("../progress.js").SCHEMA);
 console.log("PASS: all 52 curriculum weeks, 12 mapped lessons, 24 differentiated tracks, 72 choices, 12 quizzes, source links, required files, JS syntax and PWA scope.");

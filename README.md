@@ -1,15 +1,17 @@
-# Little Heroes – Big Values — v0.2.1
+# Little Heroes – Big Values — v0.3.0
 
 Progressive Web App for value-based education (ages 8–13). **Know → Feel → Choose → Practise → Become.**
 
 ## Try the pilot
+`npm run dev` starts a dependency-free localhost server at http://localhost:8080/VBE/. `npm run test` validates content and progress operations; `npm run build` creates `dist/`; `npm run preview` serves the build; `npm run release` regenerates the integrity manifest and builds for review. Use `PORT=8081` to change the port. GitHub Pages continues to deploy the static root. A release must be reviewed, committed and tagged before publication.
+
 Serve the root with HTTPS or localhost (for example, `python -m http.server 8000`). Do not open the HTML directly through a file URL. If GitHub Pages is enabled for main / root, the project will be published at https://skarthitw.github.io/VBE/.
 
 ## Available now
 - 12 playable lessons in curriculum order, spanning three worlds; 52-week curriculum preview.
 - Two age tracks, with different source-grounded retellings and everyday dilemmas.
 - Five steps: Discover, Think, Choose, Remember, Mission. Feedback for each choice; no moral scores.
-- Local-only, optional progress and resettable Character Garden.
+- Optional IndexedDB progress, legacy migration, resettable Character Garden, and JSON backup/merge restore.
 - Parent/teacher discussion suggestions and Vedabase links.
 - Manifest and offline shell; installation depends on browser support.
 
@@ -22,7 +24,7 @@ The first 12 lessons link to passages consulted on Vedabase. The retellings are 
 - `docs/MASTER_BLUEPRINT.md` and `docs/EDITORIAL.md`: product and editorial standards.
 - `docs/PILOT_REVIEW.md`: source matrix and review/beta checklist.
 
-No accounts, advertising, public communication, analytics or collection of children's free-text reflections. Optional progress stores only lesson numbers in this browser. The host may have normal website access logs.
+No accounts, advertising, public communication, analytics or collection of children's free-text reflections. Optional progress stores only stable explored-adventure IDs and age band in this browser. The host may have normal website access logs.
 
 ## Platform design (approved direction, not implemented yet)
 - [Platform Master Architecture](docs/PLATFORM_ARCHITECTURE.md) — Kids, Parent, Academy and Admin portals, local-first data, protected premium content, release architecture.
@@ -33,7 +35,10 @@ No accounts, advertising, public communication, analytics or collection of child
 Review first 12 lessons and caregiver guidance. Add original illustrations, narration/transcripts, true mini-games, more lesson-specific reflection, and expand the remaining curriculum in reviewed batches.
 
 ## Validation
-Run `node tests/validate.cjs` to check the curriculum, lesson schema, source links, age variants, quiz structure, JavaScript syntax and core PWA assets. A full browser/offline install test and educator review remain required.
+Run `npm test` to check content, JavaScript syntax, release integrity and backup/migration logic. Transaction tests use a mock adapter; real browser, offline, multi-tab, mobile and educator checks remain required.
+
+## Release and storage
+App version 0.3.0 · content version 0.2.0 · database schema 1. New worker installations validate asset SHA-256 hashes before caching, and a waiting release can be applied outside an active lesson. The service worker does not delete unrelated caches. Update checks need connectivity. Cache cleanup does not delete IndexedDB. Local backups are merged, not destructive. Existing v0.2 opt-in progress is migrated only after a successful database transaction. Multiple tabs may operate on independent in-memory snapshots; concurrent editing is not yet synchronized. Close other tabs when restoring or clearing progress.
 
 ### Build 0.2.1
 Versioned HTML asset and content requests ensure returning clients do not use the previous release's cached JavaScript or curriculum with the new page.

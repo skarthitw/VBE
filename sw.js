@@ -1,5 +1,26 @@
-const CACHE="vbe-shell-v3";
-const FILES=["./","./index.html","./styles.css?v=0.2.1","./script.js?v=0.2.1","./manifest.webmanifest","./assets/icon.svg","./content/curriculum.json?v=0.2.1","./content/lessons.json?v=0.2.1"];
-self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(file=>new Request(file,{cache:"reload"})))).then(()=>self.skipWaiting())));
-self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("vbe-shell-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET"||u.origin!==self.location.origin||!u.pathname.startsWith(new URL(self.registration.scope).pathname))return;if(e.request.mode==="navigate"){e.respondWith(fetch(e.request).catch(()=>caches.match("./index.html")));return;}e.respondWith(caches.match(e.request).then(hit=>hit||fetch(e.request)))});
+"use strict";
+const VERSION="0.3.0", CACHE="vbe-shell-0.3.0";
+const PREVIOUS="vbe-shell-v3";
+const ASSETS=["./index.html","./styles.css?v=0.3.0","./progress.js?v=0.3.0","./script.js?v=0.3.0","./manifest.webmanifest","./assets/icon.svg","./content/curriculum.json?v=0.3.0","./content/lessons.json?v=0.3.0"];
+const hex=bytes=>[...new Uint8Array(bytes)].map(b=>b.toString(16).padStart(2,"0")).join("");
+self.addEventListener("install",event=>event.waitUntil((async()=>{
+ const cache=await caches.open(CACHE);try{
+ const response=await fetch("./release.json",{cache:"reload"});if(!response.ok)throw Error("Release manifest unavailable");
+ const manifest=await response.clone().json();if(manifest.appVersion!==VERSION||!manifest.assets)throw Error("Release version mismatch");
+ for(const asset of ASSETS){const expected=manifest.assets[asset];if(!/^[a-f0-9]{64}$/.test(expected||""))throw Error("Asset hash missing");const request=new Request(asset,{cache:"reload"});const result=await fetch(request);if(!result.ok)throw Error("Asset unavailable");const digest=hex(await crypto.subtle.digest("SHA-256",await result.clone().arrayBuffer()));if(digest!==expected)throw Error("Asset integrity mismatch");await cache.put(request,result)}
+ await cache.put("./release.json",response);
+ }catch(error){await caches.delete(CACHE);throw error}
+ // Deliberately wait when there is an older active worker. First installation activates normally.
+})()));
+self.addEventListener("message",event=>{if(event.data?.type==="ACTIVATE_UPDATE")event.waitUntil(self.skipWaiting())});
+self.addEventListener("activate",event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith("vbe-shell-")&&key!==CACHE&&key!==PREVIOUS)await caches.delete(key);await self.clients.claim()})()));
+self.addEventListener("fetch",event=>{const req=event.request,url=new URL(req.url),scope=new URL(self.registration.scope);if(req.method!=="GET"||url.origin!==scope.origin||!url.pathname.startsWith(scope.pathname))return;
+ // Network-only release check so a stale cached manifest cannot advertise a false version.
+ if(url.pathname===new URL("./release.json",scope).pathname&&url.searchParams.has("check"))return;
+ event.respondWith((async()=>{const current=await caches.open(CACHE);
+ if(req.mode==="navigate"&&(url.pathname===scope.pathname||url.pathname===new URL("./index.html",scope).pathname))return(await current.match("./index.html"))||fetch(req);
+ const hit=await current.match(req);if(hit)return hit;
+ if((await caches.keys()).includes(PREVIOUS)){const old=await (await caches.open(PREVIOUS)).match(req);if(old)return old}
+ return fetch(req);
+ })())
+});

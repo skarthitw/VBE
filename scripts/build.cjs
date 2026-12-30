@@ -1,0 +1,3 @@
+const fs=require("node:fs"),path=require("node:path");const root=path.resolve(__dirname,".."),dist=path.join(root,"dist");const release=require("../release.json");
+const publicFiles=[...new Set(Object.keys(release.assets).map(p=>p.replace(/^\.\//,"").split("?")[0]).concat(["release.json","sw.js",".nojekyll"]))];
+fs.rmSync(dist,{recursive:true,force:true});for(const f of publicFiles){const target=path.join(dist,f);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(path.join(root,f),target)}console.log("Built dist/ with "+publicFiles.length+" static files; no private data included.");

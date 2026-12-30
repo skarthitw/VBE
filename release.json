@@ -1,0 +1,17 @@
+{
+  "appVersion": "0.3.0",
+  "contentVersion": "0.2.0",
+  "curriculumVersion": "0.2.0",
+  "schemaVersion": 1,
+  "assets": {
+    "./index.html": "0f6b3b79cd2c41f0b4288a5d11375e9552cbc1610e4d67757bc3276d47ae00b8",
+    "./styles.css?v=0.3.0": "a18cc0977708e42fe4d9149c2d4ef7df1fe06a449d86fe11990b8c5d6d46c795",
+    "./progress.js?v=0.3.0": "14df1bdd110981af8daaa3e135f85d74c21d2b98ce98278e956005e53291f56a",
+    "./script.js?v=0.3.0": "4073c0175a335cceccc2657dccf722d1e337fd4ca5e4abe8b95f64f7f48a41b7",
+    "./manifest.webmanifest": "3f4ec36570aadeb7a98e8a9cd8c181c19aef764281f897599b074c24fa15b606",
+    "./assets/icon.svg": "38b3c4d9cd75960f7b3d3ef749a129effd0db6730ba1160e865290b7f40e924c",
+    "./content/curriculum.json?v=0.3.0": "fe958ea3132b2e4ab20aed20d98fca62a9061cd72eacc887e71f6b0cc616ecd7",
+    "./content/lessons.json?v=0.3.0": "14fe0852b52e360bf2b4162a8c1d70da9e1bbb3b51bb6a9da620f7409752cc66"
+  },
+  "mode": "pilot"
+}

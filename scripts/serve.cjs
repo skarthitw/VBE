@@ -1,0 +1,5 @@
+"use strict";
+const http=require("node:http"),fs=require("node:fs"),path=require("node:path");const root=path.resolve(__dirname,"..",process.argv[2]||".");const port=Number(process.env.PORT||8080);
+const publicFiles=new Set(["index.html","styles.css","script.js","progress.js","sw.js","release.json","manifest.webmanifest","assets/icon.svg","content/curriculum.json","content/lessons.json"]);
+const mime={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".json":"application/json; charset=utf-8",".webmanifest":"application/manifest+json; charset=utf-8",".svg":"image/svg+xml"};
+http.createServer((req,res)=>{const url=new URL(req.url,"http://localhost");let file=url.pathname.replace(/^\/VBE\//,"/").slice(1)||"index.html";if(!publicFiles.has(file)){res.writeHead(404);res.end("Not found");return}try{const bytes=fs.readFileSync(path.join(root,file));res.writeHead(200,{"Content-Type":mime[path.extname(file)]||"application/octet-stream","Cache-Control":"no-store"});res.end(bytes)}catch{res.writeHead(404);res.end("Not found")}}).listen(port,"127.0.0.1",()=>console.log("VBE: http://localhost:"+port+"/VBE/"));

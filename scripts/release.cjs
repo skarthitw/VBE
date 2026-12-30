@@ -1,0 +1,12 @@
+"use strict";
+const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto");
+const root=path.resolve(__dirname,".."),pkg=require("../package.json");
+const content=JSON.parse(fs.readFileSync(path.join(root,"content/lessons.json"),"utf8"));
+const curriculum=JSON.parse(fs.readFileSync(path.join(root,"content/curriculum.json"),"utf8"));
+const v=pkg.version,versioned=["styles.css","progress.js","script.js","content/curriculum.json","content/lessons.json"];
+const files=["index.html",...versioned.slice(0,3),"manifest.webmanifest","assets/icon.svg",...versioned.slice(3)];
+const assets=Object.fromEntries(files.map(file=>["./"+file+(versioned.includes(file)?"?v="+v:""),crypto.createHash("sha256").update(fs.readFileSync(path.join(root,file))).digest("hex")]));
+const manifest={appVersion:v,contentVersion:content.version,curriculumVersion:curriculum.version,schemaVersion:require("../progress.js").SCHEMA,assets,mode:"pilot"};
+const output=JSON.stringify(manifest,null,2)+"\n",target=path.join(root,"release.json");
+if(process.argv.includes("--check")){if(fs.readFileSync(target,"utf8")!==output)throw Error("release.json does not match source files; run npm run release:prepare");console.log("PASS: release manifest versions and SHA-256 asset integrity");}
+else{fs.writeFileSync(target,output);console.log("Prepared release "+v+" manifest; review, commit and tag through GitHub.");}
