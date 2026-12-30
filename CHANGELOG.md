@@ -1,3 +1,9 @@
+# v0.3.4 — Story World expansion (2026-12-30)
+- Add five three-chapter adventures: Gajendra, Ambarisha, Krishna and the fruit seller, Yashoda (Damodara), and Jada Bharata.
+- 10 stories, 30 illustrated chapters, 10 covers; source-specific visual checks and safe modern reflection choices.
+- Derive release assets from story content, retain hashes, prior offline cache and stable existing reading positions.
+- Existing 12 Wisdom Lab lessons and database schema unchanged. Human devotee/educator review remains pending.
+
 # v0.3.3 — Illustration fidelity audit (2026-12-30)
 - Corrected Govardhan storm: Krishna's elevated left little finger. Replaced corresponding cover and clarified narration and alt text.
 - Reviewed all 15 chapter illustrations and five covers against source episodes; replaced or refined inaccurate deity attributes and event depictions.

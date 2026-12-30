@@ -50,3 +50,10 @@ Baseline: 2026-12-30. Status definitions: **Done** = verified artifact or approv
 - [x] Review all 15 chapter scenes and five story covers, with chapter-level evidence and documented visual corrections.
 - [x] Verify Govardhan left little finger in chapter and cover; retain same data schema and local reading positions.
 - [ ] Qualified devotee/educator review of artistic details and age-appropriate interpretation before formal instructional publication.
+
+## v0.3.4 — Story World expansion
+- [x] Add five new adventures and 15 illustrated chapters, verified scene references and caregiver notes; preserve original five stories.
+- [x] Maintain local bookmark compatibility, 12 Wisdom Lab lessons and release integrity gate.
+- [ ] Human devotional/editorial review, real-device accessibility and sustained offline tests.
+- [ ] Next content milestone: 15 stories / 45 chapters; longer-term goal 52 weekly stories.
+- [ ] Backend guardian/authenticated admin entitlement management remains planned; external payment decision unchanged.

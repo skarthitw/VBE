@@ -1,6 +1,6 @@
 {
   "name": "vbe-little-heroes",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "private": true,
   "description": "Local-first VBE PWA",
   "scripts": {

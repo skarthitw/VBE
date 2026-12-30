@@ -1,5 +1,5 @@
 {
-  "version": "0.3.3",
+  "version": "0.3.4",
   "stories": [
     {
       "id": "dhruva",
@@ -445,6 +445,461 @@
       ],
       "mission": "Help care for a shared space, a plant, or a pet with a trusted adult.",
       "caregiver": "Discuss divine shelter and care for others. Explain that real-world emergencies still require sensible safety actions and trusted adult guidance."
+    },
+    {
+      "id": "gajendra",
+      "title": "The Elephant Who Called for Help",
+      "value": "Faith & taking shelter",
+      "subtitle": "The strongest elephant in the forest discovers a strength beyond his own.",
+      "art": 6,
+      "week": 3,
+      "sources": [
+        {
+          "reference": "SB 8.2",
+          "url": "https://vedabase.io/en/library/sb/8/2/"
+        },
+        {
+          "reference": "SB 8.3",
+          "url": "https://vedabase.io/en/library/sb/8/3/"
+        },
+        {
+          "reference": "SB 8.4",
+          "url": "https://vedabase.io/en/library/sb/8/4/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A day at the lake",
+          "young": "Gajendra was a mighty elephant who led his herd through the forests of Mount Trikuta. One day they found a fragrant lake full of lotus flowers. As the elephants cooled themselves in the water, a crocodile seized Gajendra by the leg. He was startled and tried to pull himself away. His companions wanted to help, but even their strength could not free him.",
+          "older": "Gajendra had great physical power, but this crisis revealed its limits. Knowing when we need help is not a sign of weakness.",
+          "image": "assets/chapter-gajendra-1.webp",
+          "imageAlt": "Gajendra and his herd at a lotus-filled lake.",
+          "imageEvidence": [
+            {
+              "reference": "SB 8.2.19–27",
+              "url": "https://vedabase.io/en/library/sb/8/2/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 384,
+          "imageNote": "The elephant king’s ornaments are an artistic convention; the scene shows the herd before the crocodile attack."
+        },
+        {
+          "title": "A prayer from the heart",
+          "young": "The struggle continued, and Gajendra grew exhausted. Unable to free himself, he remembered a prayer he had learned in an earlier life as King Indradyumna. He called upon the Supreme Lord for shelter. He was no longer relying upon his strength alone. Even in his difficult situation, his heart turned toward the Lord. As the Lord approached, Gajendra lifted a lotus flower in his trunk.",
+          "older": "The Bhagavatam describes Gajendra remembering spiritual knowledge from a previous life. His prayer expressed surrender to the Supreme Lord beyond material power.",
+          "image": "assets/chapter-gajendra-2.webp",
+          "imageAlt": "Gajendra raises a lotus in his trunk as the crocodile holds his leg, and his herd waits on the shore.",
+          "imageEvidence": [
+            {
+              "reference": "SB 8.3.1",
+              "url": "https://vedabase.io/en/library/sb/8/3/1/"
+            },
+            {
+              "reference": "SB 8.3.32",
+              "url": "https://vedabase.io/en/library/sb/8/3/32/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 387,
+          "imageNote": "The illustration brings the prayer and lotus offering together; the lotus was raised when Gajendra saw the approaching Lord."
+        },
+        {
+          "title": "The answer to his prayer",
+          "young": "Lord Hari came swiftly on Garuda, His divine bird carrier. Gajendra offered the lotus with all the devotion he could gather. The Lord rescued him from the crocodile, and the heavenly beings celebrated. Gajendra received an extraordinary blessing: freedom from his elephant body and the opportunity to be with the Lord. Even the crocodile was delivered from its cursed condition.",
+          "older": "The story reveals that spiritual shelter is deeper than physical strength. It does not mean every danger will disappear immediately; in real emergencies, seek safe adult help and emergency assistance.",
+          "image": "assets/chapter-gajendra-3.webp",
+          "imageAlt": "Lord Hari arrives on Garuda as Gajendra offers a lotus flower.",
+          "imageEvidence": [
+            {
+              "reference": "SB 8.3.31–33",
+              "url": "https://vedabase.io/en/library/sb/8/3/"
+            },
+            {
+              "reference": "SB 8.4.1",
+              "url": "https://vedabase.io/en/library/sb/8/4/1/"
+            },
+            {
+              "reference": "SB 8.4.6",
+              "url": "https://vedabase.io/en/library/sb/8/4/6/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 405,
+          "imageNote": "Child-friendly interpretation of the Lord arriving on Garuda, with decorative elephant ornaments; the rescue itself is not shown."
+        }
+      ],
+      "prompt": "You are struggling with a school task and cannot solve it alone. What might help?",
+      "choices": [
+        [
+          "Keep struggling silently because asking is embarrassing.",
+          "It is natural to feel embarrassed, but asking for help is sensible."
+        ],
+        [
+          "Ask a teacher or trusted adult for guidance.",
+          "You can learn and still take responsibility for the task."
+        ],
+        [
+          "Try calmly, take a break and ask for help if needed.",
+          "Effort and accepting help can work together."
+        ]
+      ],
+      "mission": "Ask a trusted person for help with one safe challenge, and offer a short prayer of gratitude if you wish.",
+      "caregiver": "Discuss prayer and practical help together. Never suggest a child approach wild animals, dangerous water or face emergencies alone."
+    },
+    {
+      "id": "ambarisha",
+      "title": "The King Who Chose Forgiveness",
+      "value": "Forgiveness & humility",
+      "subtitle": "A powerful king surprises a sage who has treated him unfairly.",
+      "art": 7,
+      "week": 11,
+      "sources": [
+        {
+          "reference": "SB 9.4",
+          "url": "https://vedabase.io/en/library/sb/9/4/"
+        },
+        {
+          "reference": "SB 9.5",
+          "url": "https://vedabase.io/en/library/sb/9/5/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A difficult decision",
+          "young": "King Ambarisha loved to serve the Lord. During a sacred observance, the sage Durvasa visited him and was invited to a meal. Durvasa went to the Yamuna River and stayed away for a long time. The king faced a dilemma: his religious observance had a time limit, but he did not want to disrespect his guest. After consulting wise advisers, he took a little water and waited.",
+          "older": "Ambarisha sought advice to balance two responsibilities rather than acting from pride. The ritual details belong to this particular account and are not instructions about eating or drinking for children.",
+          "image": "assets/chapter-ambarisha-1.webp",
+          "imageAlt": "King Ambarisha consults learned advisers and takes a little water while waiting for his guest.",
+          "imageEvidence": [
+            {
+              "reference": "SB 9.4.39–40",
+              "url": "https://vedabase.io/en/library/sb/9/4/39-40/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 388
+        },
+        {
+          "title": "Anger changes everything",
+          "young": "When Durvasa returned and learned what had happened, he was furious. He tried to harm the king using his mystic power. Ambarisha stayed calm. The Lord sent His Sudarshana chakra to protect His devotee, and Durvasa fled from its power. He sought help in many realms until he reached Lord Narayana, who directed him back to the devotee he had offended.",
+          "older": "The Lord explained how dear His devotees are to Him. Durvasa could not repair his offense by escaping from its consequences; he needed to approach Ambarisha himself.",
+          "image": "assets/chapter-ambarisha-2.webp",
+          "imageAlt": "Durvasa flees from the radiant Sudarshana chakra.",
+          "imageEvidence": [
+            {
+              "reference": "SB 9.4.48–51",
+              "url": "https://vedabase.io/en/library/sb/9/4/"
+            },
+            {
+              "reference": "SB 9.4.63",
+              "url": "https://vedabase.io/en/library/sb/9/4/63/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 388
+        },
+        {
+          "title": "A kindness greater than anger",
+          "young": "Durvasa returned and sought the king’s forgiveness. Ambarisha did not rejoice in his guest’s trouble. Instead, he earnestly prayed that Sudarshana would spare him. The danger passed. Durvasa was deeply grateful for the king’s compassion. Ambarisha then welcomed him to a meal, and the sage encouraged the king to eat as well.",
+          "older": "Ambarisha’s compassion did not make the earlier offense acceptable. Forgiveness can coexist with accountability and boundaries; children should always tell a trusted adult if someone harms them.",
+          "image": "assets/chapter-ambarisha-3.webp",
+          "imageAlt": "Durvasa seeks pardon while King Ambarisha prays to Sudarshana for his safety.",
+          "imageEvidence": [
+            {
+              "reference": "SB 9.5.1–4",
+              "url": "https://vedabase.io/en/library/sb/9/5/"
+            },
+            {
+              "reference": "SB 9.5.12–20",
+              "url": "https://vedabase.io/en/library/sb/9/5/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 388
+        }
+      ],
+      "prompt": "Someone says something hurtful, then sincerely apologizes. How might you respond?",
+      "choices": [
+        [
+          "Tell them it hurt and accept their apology when I feel ready.",
+          "Honesty and compassion can go together."
+        ],
+        [
+          "Try to hurt them back.",
+          "Revenge can deepen the hurt instead of repairing it."
+        ],
+        [
+          "Ask a trusted adult for help if the behaviour continues.",
+          "Forgiveness does not mean accepting unsafe behaviour."
+        ]
+      ],
+      "mission": "Practise a sincere apology or a kind response to an apology in an ordinary safe situation.",
+      "caregiver": "Discuss repentance, forgiveness and safety separately. No fasting practice is suggested; do not ask children to endure harm or reconcile with unsafe people."
+    },
+    {
+      "id": "fruit",
+      "title": "The Fruit Basket Full of Love",
+      "value": "Generosity & devotion",
+      "subtitle": "A little handful of grains leads to an unforgettable surprise.",
+      "art": 8,
+      "week": 7,
+      "sources": [
+        {
+          "reference": "SB 10.11.10",
+          "url": "https://vedabase.io/en/library/sb/10/11/10/"
+        },
+        {
+          "reference": "SB 10.11.11",
+          "url": "https://vedabase.io/en/library/sb/10/11/11/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A visitor to the village",
+          "young": "One day a fruit seller came through Vrindavan calling to the villagers. She had brought ripe fruit to sell. Little Krishna heard her call and wanted some fruit. He had seen grown-ups exchange grain for fruit, so He gathered some paddy in His tiny hands and hurried to meet her. The Lord who provides everything was enjoying the simple life of a child.",
+          "older": "The Bhagavatam presents Krishna as the giver of all results, while He lovingly participates in the everyday lives of the people of Vraja.",
+          "image": "assets/chapter-fruit-1.webp",
+          "imageAlt": "An elderly fruit seller visits the village as little Krishna notices her.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.11.10",
+              "url": "https://vedabase.io/en/library/sb/10/11/10/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 388
+        },
+        {
+          "title": "A tiny offering",
+          "young": "As Krishna went toward the fruit seller, most of the little grains slipped through His fingers. The woman received Him with affection. Instead of worrying about how much grain He had brought, she generously filled His two small palms with fruit. What she gave was far more than an ordinary exchange. Her affection made the moment beautiful.",
+          "older": "The fruit seller’s gift was an act of affection. Devotional service is not measured by the market value of an offering or the wealth of the person who gives it.",
+          "image": "assets/chapter-fruit-2.webp",
+          "imageAlt": "Little Krishna approaches the fruit seller with a few grains remaining in His hands.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.11.11",
+              "url": "https://vedabase.io/en/library/sb/10/11/11/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 388
+        },
+        {
+          "title": "The surprising basket",
+          "young": "Something astonishing happened! The woman’s fruit basket filled with precious jewels and gold. Krishna had accepted her affection and blessed her in a wonderful way. The little exchange became a cherished pastime of the Lord. Whenever we hear about it, we can remember how much a simple gift given with love can mean.",
+          "older": "The miracle is not a guarantee of material rewards for giving. The deepest insight is Krishna’s loving reciprocation with a devotee’s sincere offering.",
+          "image": "assets/chapter-fruit-3.webp",
+          "imageAlt": "The fruit seller marvels at the precious jewels in her basket as Krishna holds fruit.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.11.11",
+              "url": "https://vedabase.io/en/library/sb/10/11/11/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 388
+        }
+      ],
+      "prompt": "A new classmate has forgotten their pencil. You have an extra one. What could you do?",
+      "choices": [
+        [
+          "Lend it if I can safely spare it.",
+          "A small act can make someone feel welcome."
+        ],
+        [
+          "Only help if they promise me something in return.",
+          "Generosity need not be a trade for a reward."
+        ],
+        [
+          "Help them ask the teacher for a spare pencil.",
+          "You can help even without giving away your own things."
+        ]
+      ],
+      "mission": "Offer a small act of kindness today without expecting a reward.",
+      "caregiver": "Invite children to notice loving intention rather than material return. Keep practical generosity within safe family or school boundaries."
+    },
+    {
+      "id": "yasoda",
+      "title": "The Love That Bound the Lord",
+      "value": "Love & devotion",
+      "subtitle": "Mother Yashoda discovers that no ordinary rope can measure Krishna.",
+      "art": 9,
+      "week": 12,
+      "sources": [
+        {
+          "reference": "SB 10.9",
+          "url": "https://vedabase.io/en/library/sb/10/9/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A morning in Vrindavan",
+          "young": "Mother Yashoda was making butter and singing about her little Krishna. Krishna came to her and held the churning rod, asking for her attention. She lovingly paused and took Him onto her lap. Then she noticed that milk was about to boil over and hurried to attend to it. Little Krishna was disappointed that His mother had been interrupted.",
+          "older": "Yashoda’s remembrance of Krishna continued even while she worked. The everyday duties of her home became loving devotional service.",
+          "image": "assets/chapter-yasoda-1.webp",
+          "imageAlt": "Mother Yashoda churns yogurt while little Krishna holds the wooden churning rod.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.9.1–5",
+              "url": "https://vedabase.io/en/library/sb/10/9/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 388
+        },
+        {
+          "title": "The butter-loving child",
+          "young": "Krishna broke the yogurt pot and went to another room. Mother Yashoda soon discovered Him sitting on an upside-down wooden grinding mortar, sharing butter with monkeys. When Krishna noticed her, He ran, and she followed until she caught Him. This playful pastime reveals the extraordinary intimacy between the Supreme Lord and His mother.",
+          "older": "The Bhagavatam describes Krishna allowing His mother to act as His loving caretaker. His divine childhood pastimes should not be confused with everyday rules about property or safety.",
+          "image": "assets/chapter-yasoda-2.webp",
+          "imageAlt": "Krishna shares butter with a monkey from an upside-down wooden mortar while Yashoda approaches.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.9.6–10",
+              "url": "https://vedabase.io/en/library/sb/10/9/"
+            },
+            {
+              "reference": "SB 10.9.8",
+              "url": "https://vedabase.io/en/library/sb/10/9/8/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 388
+        },
+        {
+          "title": "Two fingers too short",
+          "young": "Yashoda tried to tie a rope around Krishna, but it was two fingers too short. She added more rope, yet it was still just as short. At last Krishna saw how tired His mother had become and allowed Himself to be bound to the mortar. The Supreme Lord, whom even the greatest powers cannot control, had freely accepted the love of His devotee.",
+          "older": "The wonder of Damodara is that the independent Supreme Lord chooses to be conquered by devotion. His merciful agreement, rather than the length of the rope, brings the pastime to its beautiful conclusion.",
+          "image": "assets/chapter-yasoda-3.webp",
+          "imageAlt": "Mother Yashoda and little Krishna beside the wooden mortar, with a length of rope.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.9.15",
+              "url": "https://vedabase.io/en/library/sb/10/9/15/"
+            },
+            {
+              "reference": "SB 10.9.18–19",
+              "url": "https://vedabase.io/en/library/sb/10/9/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 388,
+          "imageNote": "Gentle interpretive image of Yashoda’s loving effort; the binding itself is not depicted."
+        }
+      ],
+      "prompt": "A grown-up is busy with a safe household task when you want their attention. What could you try?",
+      "choices": [
+        [
+          "Ask politely when we can spend time together.",
+          "A kind request makes your need clear."
+        ],
+        [
+          "Make a mess to get their attention.",
+          "Making a mess may create more work and frustration."
+        ],
+        [
+          "Choose a safe activity while I wait, then ask again.",
+          "Patience and communication can both help."
+        ]
+      ],
+      "mission": "Thank a caregiver for an ordinary act of care, and offer to help with a safe task if you wish.",
+      "caregiver": "Focus on Krishna’s voluntary submission to devotion and Yashoda’s loving remembrance. The divine episode is not an example of physical restraint to imitate or use with children."
+    },
+    {
+      "id": "jada",
+      "title": "The King and the Quiet Sage",
+      "value": "True identity & respect",
+      "subtitle": "A bumpy journey leads a proud king to an unexpected teacher.",
+      "art": 10,
+      "week": 2,
+      "sources": [
+        {
+          "reference": "SB 5.10",
+          "url": "https://vedabase.io/en/library/sb/5/10/"
+        },
+        {
+          "reference": "SB 5.12",
+          "url": "https://vedabase.io/en/library/sb/5/12/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A journey with tiny travellers",
+          "young": "King Rahugana was being carried in a palanquin, a covered seat borne on wooden poles. The carriers needed another man, so they compelled a strong-looking young man named Jada Bharata to join them. But Jada Bharata looked carefully at the path to avoid stepping on ants. This made the palanquin move unevenly. The king was displeased, not knowing why the new carrier was walking so carefully.",
+          "older": "Jada Bharata was a deeply realized devotee who respected living beings, even the tiny ones. The circumstances of forced labor in the story are not acceptable treatment to imitate.",
+          "image": "assets/chapter-jada-1.webp",
+          "imageAlt": "Jada Bharata watches the ground as he carries King Rahugana’s palanquin.",
+          "imageEvidence": [
+            {
+              "reference": "SB 5.10.1",
+              "url": "https://vedabase.io/en/library/sb/5/10/1/"
+            },
+            {
+              "reference": "SB 5.10.2",
+              "url": "https://vedabase.io/en/library/sb/5/10/2/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 437
+        },
+        {
+          "title": "Who am I, really?",
+          "young": "The king rebuked Jada Bharata and treated him as if he were merely a troublesome servant. Jada Bharata calmly replied with surprising wisdom. A body may be strong or weak, and a person may be a king or a worker, but such positions are temporary. Our real identity is the spirit soul. The king listened and began to realize that the quiet man before him knew something he had missed.",
+          "older": "Jada Bharata distinguished the eternal soul from changing bodily conditions and social roles. Recognizing spiritual identity should encourage care for bodies and people, not ignoring their needs.",
+          "image": "assets/chapter-jada-2.webp",
+          "imageAlt": "Jada Bharata calmly explains spiritual understanding to King Rahugana beside the palanquin.",
+          "imageEvidence": [
+            {
+              "reference": "SB 5.10.8",
+              "url": "https://vedabase.io/en/library/sb/5/10/8/"
+            },
+            {
+              "reference": "SB 5.10.10–12",
+              "url": "https://vedabase.io/en/library/sb/5/10/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 374
+        },
+        {
+          "title": "A king becomes a student",
+          "young": "Rahugana stepped down from his palanquin and respectfully bowed to Jada Bharata. He recognized that he had insulted a saintly person and asked for forgiveness. The king sincerely wanted to learn the deeper meaning of his words. A journey that began with complaints became an opportunity for spiritual understanding. Greatness was revealed not by a crown, but by the willingness to learn.",
+          "older": "The king’s change illustrates humility before genuine spiritual knowledge. A role, title or appearance does not tell us everything about another person or their spiritual worth.",
+          "image": "assets/chapter-jada-3.webp",
+          "imageAlt": "King Rahugana bows respectfully to Jada Bharata and listens to his guidance.",
+          "imageEvidence": [
+            {
+              "reference": "SB 5.10.15",
+              "url": "https://vedabase.io/en/library/sb/5/10/15/"
+            },
+            {
+              "reference": "SB 5.12",
+              "url": "https://vedabase.io/en/library/sb/5/12/"
+            }
+          ],
+          "imageWidth": 1182,
+          "imageHeight": 361,
+          "imageNote": "The king’s humble kneeling gesture represents his request for pardon; the verse describes him bowing at Jada Bharata’s feet."
+        }
+      ],
+      "prompt": "A classmate is quiet and wears old clothes, but has an interesting idea. What could you do?",
+      "choices": [
+        [
+          "Listen carefully to their idea.",
+          "Everyone deserves respect regardless of appearance."
+        ],
+        [
+          "Ignore them because they do not look important.",
+          "Appearances tell us very little about someone’s understanding."
+        ],
+        [
+          "Invite them to share their idea with the group if they want to.",
+          "A respectful invitation helps everyone participate."
+        ]
+      ],
+      "mission": "Listen attentively to someone you do not usually speak with, in a safe school or family setting.",
+      "caregiver": "Discuss spiritual identity, respect for all living beings, humility and fair treatment. Distinguish tolerance from accepting coercion or bullying."
     }
   ]
 }

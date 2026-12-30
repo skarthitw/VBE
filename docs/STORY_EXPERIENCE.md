@@ -19,3 +19,7 @@ Editorial note: Sudama chapter 3 portrays Krishna symbolically; the caption expl
 
 ## v0.3.3 — illustration review
 The prior v0.3.2 notes about the extra conch and symbolic Sudama scene are historical and superseded by v0.3.3 replacements. See [Illustration fidelity audit](ILLUSTRATION_AUDIT.md) for all 15 chapter scenes, 5 covers, source references, deliberate child-friendly visual simplifications, and the release gate. Human educator review remains pending.
+
+## v0.3.4 — Five further story adventures
+
+Ten three-chapter stories and thirty chapter illustrations are now available; the new five have individual scene sources, age layers, optional choices, missions, and caregiver guidance. Cover art is cropped from reviewed chapter scenes. The scene audit documents the interpretation of the Gajendra offering, Yashoda’s rope scene and Rahugana’s bow, and all other new scenes. Existing local-only reading and Wisdom Lab settings are unchanged.

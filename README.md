@@ -51,3 +51,7 @@ Each of the 15 chapters has its own original WebP illustration, alt text and lar
 
 ## v0.3.3 — Scripture and illustration review
 Review the [illustration audit](docs/ILLUSTRATION_AUDIT.md) for each of the 15 scenes and story covers. Chapter-specific source links appear below the reader; artistic simplifications and open editorial considerations are documented. Corrected chapter and cover assets are integrity-checked and cached with the same update policy.
+
+## v0.3.4 — 10 stories / 30 chapters
+
+The Story World now includes Gajendra, Ambarisha, Krishna and the fruit seller, Mother Yashoda and Krishna, and Jada Bharata, alongside the five original stories. Each has three original scene illustrations, a cover, scripture links, younger/older reading layers, optional reflection choices, a small safe mission and adult guidance. The [illustration audit](docs/ILLUSTRATION_AUDIT.md) documents new imagery and visual interpretations. The manifest builds its story assets from the content catalogue. All existing stories, reading IDs and Wisdom Lab progress remain compatible. No accounts, paid tiers or remote storage have been implemented yet.

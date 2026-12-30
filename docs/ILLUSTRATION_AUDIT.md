@@ -44,3 +44,29 @@ Method: compare the original and replacement images with the cited episode; veri
 - Final qualified human devotee/educator editorial review is still required. Automated tests verify source metadata, filenames and hashes, not the theological correctness of pixels.
 
 Result: 6 chapter replacements, 9 chapter scenes retained, 2 story cover replacements, 3 story covers retained. The general landscape hero illustration is not a narrative scene and is unchanged. All original story positions, Wisdom Lab progress and account roadmap remain intact.
+
+## v0.3.4 — Expansion review (new 15 chapters and five covers)
+
+The original audited 15 chapter images and five covers are unchanged. The following checks concern the new original art only. Reviewed each generated sheet and each cropped WebP chapter and cover. All links are to the source episode, whose wording is not reproduced. Art is interpretive; conventional garments, ornamentation, landscapes and divine scale are not claimed as literal descriptions.
+
+| Chapter | Scene check | Scripture |
+|---|---|---|
+| Gajendra 1 | Herd at lotus lake before danger; decorative elephant crown and cloth are artistic conventions. | [8.2.19–27](https://vedabase.io/en/library/sb/8/2/) |
+| Gajendra 2 | Crocodile holds a leg; no blood; raised lotus represents the end of the prayer when the Lord is sighted. Timing caption added. | [8.3.1](https://vedabase.io/en/library/sb/8/3/1/), [8.3.32](https://vedabase.io/en/library/sb/8/3/32/) |
+| Gajendra 3 | Hari arrives on Garuda; exactly four arms, chakra, conch, mace and reaching open palm; one lotus in elephant’s trunk. Non-graphic arrival rather than the rescue action. | [8.3.31–33](https://vedabase.io/en/library/sb/8/3/), [8.4.6](https://vedabase.io/en/library/sb/8/4/6/) |
+| Ambarisha 1 | King takes a little water with learned advisers, untouched meal nearby. | [9.4.39–40](https://vedabase.io/en/library/sb/9/4/39-40/) |
+| Ambarisha 2 | Frightened Durvasa flees from divine Sudarshana; no depiction of harm. | [9.4.48–51](https://vedabase.io/en/library/sb/9/4/) |
+| Ambarisha 3 | Durvasa kneels near the king, Ambarisha prays for his welfare. Stylized luminous discus; no harm. | [9.5.1–4, 12–20](https://vedabase.io/en/library/sb/9/5/) |
+| Fruit seller 1 | Elderly woman calls out with woven fruit basket; Krishna hears her. | [10.11.10](https://vedabase.io/en/library/sb/10/11/10/) |
+| Fruit seller 2 | Few grains in Krishna’s two little hands, fallen grain visible below; consistent vendor and basket. | [10.11.11](https://vedabase.io/en/library/sb/10/11/11/) |
+| Fruit seller 3 | Fruit in Krishna’s hands and gold/jewels in the vendor’s basket. | [10.11.11](https://vedabase.io/en/library/sb/10/11/11/) |
+| Yashoda 1 | Yellow sari, wooden churning rod, Krishna holds the rod. | [10.9.1–5](https://vedabase.io/en/library/sb/10/9/) |
+| Yashoda 2 | Krishna on upturned wooden mortar sharing butter with monkeys; hanging pot, Yashoda approaches behind. | [10.9.8](https://vedabase.io/en/library/sb/10/9/8/) |
+| Yashoda 3 | Loving mother, Krishna, rope and mortar; intentionally does not portray physical restraint. Caption distinguishes interpretation and actual episode. | [10.9.15–19](https://vedabase.io/en/library/sb/10/9/) |
+| Jada Bharata 1 | Palanquin carriers, riverbank, king seated and Jada Bharata watching ants on path. | [5.10.1–2](https://vedabase.io/en/library/sb/5/10/2/) |
+| Jada Bharata 2 | Calm teacher addresses the king beside the palanquin; period dress interpretive. | [5.10.8–12](https://vedabase.io/en/library/sb/5/10/) |
+| Jada Bharata 3 | King kneels respectfully before Jada Bharata. Kneeling represents bowing at his feet; caption notes variation. | [5.10.15](https://vedabase.io/en/library/sb/5/10/15/) |
+
+New cover crops use checked chapter art: Gajendra 3, Ambarisha 1, Fruit seller 2, Yashoda 3, Jada Bharata 3. These omit some background and peripheral details but introduce no new narrative scenes. No previous imagery was modified. Total: 30 illustrated chapters, 10 covers, plus the generic hero landscape.
+
+Each new story includes two reading layers, optional fictional choices, a voluntary safe mission, caregiver guidance, and links to the same Vedabase chapters or verses. The young reader layer is an original retelling; specific ritual details are descriptive, not instructions to fast, imitate restraints, or endure danger. Human devotee/educator review remains pending, and visual interpretations should be revised if a reviewer finds a mismatch.
