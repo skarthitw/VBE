@@ -1,4 +1,4 @@
-# Little Heroes – Big Values — v0.2.0
+# Little Heroes – Big Values — v0.2.1
 
 Progressive Web App for value-based education (ages 8–13). **Know → Feel → Choose → Practise → Become.**
 
@@ -29,3 +29,6 @@ Review first 12 lessons and caregiver guidance. Add original illustrations, narr
 
 ## Validation
 Run `node tests/validate.cjs` to check the curriculum, lesson schema, source links, age variants, quiz structure, JavaScript syntax and core PWA assets. A full browser/offline install test and educator review remain required.
+
+### Build 0.2.1
+Versioned HTML asset and content requests ensure returning clients do not use the previous release's cached JavaScript or curriculum with the new page.
