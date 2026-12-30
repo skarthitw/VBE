@@ -1,3 +1,9 @@
+# v0.3.3 — Illustration fidelity audit (2026-12-30)
+- Corrected Govardhan storm: Krishna's elevated left little finger. Replaced corresponding cover and clarified narration and alt text.
+- Reviewed all 15 chapter illustrations and five covers against source episodes; replaced or refined inaccurate deity attributes and event depictions.
+- Added chapter-specific illustration evidence links and a documented editorial audit in Grown-ups.
+- No change to Wisdom Lab, reading places, local data format or payment/account plans.
+
 # v0.3.2 — Illustrated chapter reader (2026-12-30)
 - 15 original chapter illustrations (five 3-scene sets), accessible alt descriptions and large image viewer.
 - Touch swipe navigation; explicit next/previous and chapter controls remain.

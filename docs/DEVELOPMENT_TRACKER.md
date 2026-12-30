@@ -45,3 +45,8 @@ Baseline: 2026-12-30. Status definitions: **Done** = verified artifact or approv
 - [x] 15 distinct chapter scenes, full-size modal, alt text, WebP optimization and hashed shell assets.
 - [x] Mobile swipe, chapter controls and optional local save of reading places; independent of Wisdom Lab data model.
 - [ ] Human review of imagery and narration, diverse device swipe/offline/audio UX, guardian accounts and admin-managed subscription entitlements.
+
+## v0.3.3 — Visual fidelity review
+- [x] Review all 15 chapter scenes and five story covers, with chapter-level evidence and documented visual corrections.
+- [x] Verify Govardhan left little finger in chapter and cover; retain same data schema and local reading positions.
+- [ ] Qualified devotee/educator review of artistic details and age-appropriate interpretation before formal instructional publication.

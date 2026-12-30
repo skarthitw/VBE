@@ -48,3 +48,6 @@ Five illustrated three-chapter Srimad Bhagavatam retellings are the default expe
 
 ## v0.3.2 — Immersive storybook
 Each of the 15 chapters has its own original WebP illustration, alt text and large image dialog. Swipe horizontally over chapter content on touch devices, or use chapter buttons. Continue Reading remembers the last open chapter per story in the session; opt in separately to keep reading places locally across reloads. Story positions are not part of Wisdom Lab backup and are never sent to a server. All chapter art is included in the verified offline shell.
+
+## v0.3.3 — Scripture and illustration review
+Review the [illustration audit](docs/ILLUSTRATION_AUDIT.md) for each of the 15 scenes and story covers. Chapter-specific source links appear below the reader; artistic simplifications and open editorial considerations are documented. Corrected chapter and cover assets are integrity-checked and cached with the same update policy.
