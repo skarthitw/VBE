@@ -1,0 +1,492 @@
+{
+  "title": "Little Heroes – Big Values",
+  "version": "0.1.0",
+  "status": "draft",
+  "pedagogy": [
+    "Know",
+    "Feel",
+    "Choose",
+    "Practise",
+    "Become"
+  ],
+  "tracks": [
+    {
+      "age": "8-10",
+      "mode": "short narrated stories and concrete choices"
+    },
+    {
+      "age": "11-13",
+      "mode": "deeper dilemmas, reflection and discussion"
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "month": 1,
+      "world": "Know Yourself",
+      "value": "Self-awareness",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 2,
+      "month": 1,
+      "world": "Know Yourself",
+      "value": "Identity",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 3,
+      "month": 1,
+      "world": "Know Yourself",
+      "value": "Strengths and limitations",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 4,
+      "month": 1,
+      "world": "Know Yourself",
+      "value": "Purpose",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 5,
+      "month": 2,
+      "world": "Power of Truth",
+      "value": "Honesty",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 6,
+      "month": 2,
+      "world": "Power of Truth",
+      "value": "Integrity",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 7,
+      "month": 2,
+      "world": "Power of Truth",
+      "value": "Trustworthiness",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 8,
+      "month": 2,
+      "world": "Power of Truth",
+      "value": "Courage to tell the truth",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 9,
+      "month": 3,
+      "world": "Master Your Mind",
+      "value": "Recognizing emotions",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 10,
+      "month": 3,
+      "world": "Master Your Mind",
+      "value": "Patience",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 11,
+      "month": 3,
+      "world": "Master Your Mind",
+      "value": "Managing anger",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 12,
+      "month": 3,
+      "world": "Master Your Mind",
+      "value": "Self-control",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 13,
+      "month": 3,
+      "world": "Master Your Mind",
+      "value": "Responding to disappointment",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 14,
+      "month": 4,
+      "world": "Brave Hearts",
+      "value": "Courage",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 15,
+      "month": 4,
+      "world": "Brave Hearts",
+      "value": "Perseverance",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 16,
+      "month": 4,
+      "world": "Brave Hearts",
+      "value": "Resilience",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 17,
+      "month": 4,
+      "world": "Brave Hearts",
+      "value": "Faith",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 18,
+      "month": 5,
+      "world": "Power of Love",
+      "value": "Kindness",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 19,
+      "month": 5,
+      "world": "Power of Love",
+      "value": "Compassion",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 20,
+      "month": 5,
+      "world": "Power of Love",
+      "value": "Empathy",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 21,
+      "month": 5,
+      "world": "Power of Love",
+      "value": "Forgiveness",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 22,
+      "month": 6,
+      "world": "Golden Habits",
+      "value": "Cleanliness",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 23,
+      "month": 6,
+      "world": "Golden Habits",
+      "value": "Punctuality",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 24,
+      "month": 6,
+      "world": "Golden Habits",
+      "value": "Discipline",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 25,
+      "month": 6,
+      "world": "Golden Habits",
+      "value": "Responsibility",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 26,
+      "month": 6,
+      "world": "Golden Habits",
+      "value": "Healthy digital habits",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 27,
+      "month": 7,
+      "world": "Wonderful Relationships",
+      "value": "Respect",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 28,
+      "month": 7,
+      "world": "Wonderful Relationships",
+      "value": "Listening",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 29,
+      "month": 7,
+      "world": "Wonderful Relationships",
+      "value": "Friendship",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 30,
+      "month": 7,
+      "world": "Wonderful Relationships",
+      "value": "Teamwork",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 31,
+      "month": 8,
+      "world": "Spiritual Discovery",
+      "value": "The soul",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 32,
+      "month": 8,
+      "world": "Spiritual Discovery",
+      "value": "Prayer",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 33,
+      "month": 8,
+      "world": "Spiritual Discovery",
+      "value": "Remembrance",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 34,
+      "month": 8,
+      "world": "Spiritual Discovery",
+      "value": "Devotional service",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 35,
+      "month": 9,
+      "world": "Art of Learning",
+      "value": "Curiosity",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 36,
+      "month": 9,
+      "world": "Art of Learning",
+      "value": "Humility",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 37,
+      "month": 9,
+      "world": "Art of Learning",
+      "value": "Concentration",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 38,
+      "month": 9,
+      "world": "Art of Learning",
+      "value": "Learning from mistakes",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 39,
+      "month": 9,
+      "world": "Art of Learning",
+      "value": "Asking for guidance",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 40,
+      "month": 10,
+      "world": "Joy of Giving",
+      "value": "Gratitude",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 41,
+      "month": 10,
+      "world": "Joy of Giving",
+      "value": "Generosity",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 42,
+      "month": 10,
+      "world": "Joy of Giving",
+      "value": "Service",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 43,
+      "month": 10,
+      "world": "Joy of Giving",
+      "value": "Sharing",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 44,
+      "month": 11,
+      "world": "Wise Choices",
+      "value": "Discernment",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 45,
+      "month": 11,
+      "world": "Wise Choices",
+      "value": "Moderation",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 46,
+      "month": 11,
+      "world": "Wise Choices",
+      "value": "Contentment",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 47,
+      "month": 11,
+      "world": "Wise Choices",
+      "value": "Accountability",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 48,
+      "month": 12,
+      "world": "Little Leaders",
+      "value": "Initiative",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 49,
+      "month": 12,
+      "world": "Little Leaders",
+      "value": "Fairness",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 50,
+      "month": 12,
+      "world": "Little Leaders",
+      "value": "Cooperation",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 51,
+      "month": 12,
+      "world": "Little Leaders",
+      "value": "Leading by example",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    },
+    {
+      "week": 52,
+      "month": 12,
+      "world": "Little Leaders",
+      "value": "Celebrating growth",
+      "story_status": "research_required",
+      "scripture_reference": null,
+      "activity_status": "planned"
+    }
+  ]
+}

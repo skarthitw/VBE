@@ -1,0 +1,18 @@
+{
+  "name": "Little Heroes – Big Values",
+  "short_name": "Little Heroes",
+  "description": "A playful values-learning adventure for ages 8–13",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff9ec",
+  "theme_color": "#214a3a",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
