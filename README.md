@@ -82,3 +82,7 @@ Added Rantideva, Nārada, Kāliya, the brāhmaṇas’ wives and Parīkṣit (15
 ## v0.4.1 — Small-size icon refinement
 
 Retains the approved full-size welcome mascot and story-completion artwork without changes. Introduces a dedicated high-contrast, face-first icon for Android launchers, maskable icons, favicon, and the slightly larger in-app header. New icon filenames and versioned manifest URLs allow Chrome to detect the change without changing app identity. All 15 stories, content version 0.4.0, progress schema, and bookmarks remain unchanged. Android launcher refresh still depends on Chrome/OS.
+
+## v0.4.2 — Face-only gold-framed icon
+
+Dedicated face-only portrait with warm-gold framing for compact launcher icons, favicon and in-app brand icon, following the approved close-cropped reference. New icon filenames and versioned manifest URLs; Android may apply its own mask. The full welcome mascot, all 15 stories, 45 chapters, content version 0.4.0 and progress schema remain unchanged.
