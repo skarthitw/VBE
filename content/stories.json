@@ -1,5 +1,5 @@
 {
-  "version": "0.3.7",
+  "version": "0.3.8",
   "stories": [
     {
       "id": "dhruva",
@@ -36,7 +36,12 @@
           "question": "What might Dhruva have wanted most when he felt rejected?",
           "discover": "Dhruva wanted to sit on his father's lap, but his stepmother spoke harshly. He felt hurt and cried. His mother Suniti comforted him and encouraged him to seek the Lord.",
           "discoverQuestion": "Who helped Dhruva when he felt hurt?",
-          "transformQuestion": "How did Suniti redirect Dhruva's pain without encouraging revenge?"
+          "transformQuestion": "How did Suniti redirect Dhruva's pain without encouraging revenge?",
+          "immersive": {
+            "story": "Little Dhruva was only five years old. He lived in the palace of his father, King Uttanapada. One day he saw his brother Uttama sitting on their father's lap. Dhruva wanted to sit beside him, so he tried to climb up too.\n\nHis stepmother, Queen Suruci, stopped him with cruel words. She told him that he had not been born from her and therefore could not claim the same place. His father remained silent. Imagine how painful that silence must have been for a small child.\n\nDhruva hurried to his mother, Suniti, crying and breathing heavily. She lifted him onto her lap and heard what had happened. She too was distressed. Yet she did not teach him to hate Suruci or take revenge on his brother.\n\nInstead, Suniti pointed him toward the Supreme Lord. She explained that the Lord's shelter was the best place to turn when he was suffering. Her advice was not to hurt someone back, but to seek the Lord.\n\nDhruva had arrived in tears. Now he had a direction for his life that went beyond the palace. How could a five-year-old find the Supreme Lord?",
+            "reflect": "The important turning point is Suniti's guidance. She did not dismiss Dhruva's hurt. She helped him find a constructive direction without feeding his anger. Dhruva was still motivated by a desire for a position greater than what the palace offered, but his mother directed that strong desire toward devotional practice. His story begins with a difficulty that becomes the starting point of a much greater spiritual journey.",
+            "transform": "Notice the difference between recognizing an injustice and letting resentment become the purpose of one's life. Suniti's response opens a path toward shelter rather than retaliation. Dhruva is not yet free of material ambition; the transformation develops through the Lord's association. For us, seeking a trusted adult's help during mistreatment and turning our hearts toward Krishna can go together. Devotion does not require denying pain or accepting unsafe treatment."
+          }
         },
         {
           "title": "A guide in the forest",
@@ -55,7 +60,12 @@
           "question": "How did Narada help Dhruva direct his determination?",
           "discover": "Dhruva went into the forest. The wise sage Narada taught him how to worship the Lord. Dhruva followed his guidance with determination.",
           "discoverQuestion": "Who helped Dhruva learn how to worship?",
-          "transformQuestion": "What does Narada's role show about the need for guidance in spiritual practice?"
+          "transformQuestion": "What does Narada's role show about the need for guidance in spiritual practice?",
+          "immersive": {
+            "story": "Dhruva left the palace and went toward the forest to seek the Supreme Lord. The great sage Narada met him. Narada knew that a young boy would find such a journey very difficult. He first spoke to Dhruva about accepting life's difficulties and tested how determined he really was.\n\nDhruva had been deeply affected by Suruci's words. He still wanted to attain an extraordinary position. Narada understood that the boy was not ready to set aside his determination, and he gave him loving guidance instead.\n\nThe sage instructed Dhruva to go to Madhuvana, a sacred place near the Yamuna River. He explained how to remember the Lord and taught him a sacred mantra. Dhruva accepted his spiritual teacher's instructions.\n\nIn the forest, the boy practised with extraordinary concentration. His meditation was directed toward the beautiful form of the Supreme Lord. As his devotion deepened, his awareness of the world around him became less important than his remembrance of the Lord.\n\nWhat a remarkable change! The boy who had been crying in a palace was now following a great devotee's guidance. Would his search bring him face to face with the Lord?",
+            "reflect": "Narada did more than encourage Dhruva to try harder. He offered a spiritual path and taught him to focus on the Lord rather than the injury he had received. Dhruva's determination gained direction through guidance. A sincere student can benefit from advice even when the original reason for seeking help is imperfect. The unusual austerities in this pastime are not practices for children to imitate.",
+            "transform": "In this episode, spiritual guidance is not the same as promising that every personal ambition will be fulfilled. Narada accepts Dhruva where he is, while directing him toward the Lord. This helps us understand why bhakti involves hearing from teachers, learning sound principles and practising steadily. Our own age-appropriate devotional practice can be simple: hearing scripture, remembering Krishna, and chanting with the support of trusted caregivers."
+          }
         },
         {
           "title": "A treasure beyond a throne",
@@ -78,7 +88,12 @@
           "question": "What changed in Dhruva’s understanding of treasure?",
           "discover": "The Lord appeared before Dhruva and blessed him. Dhruva realized that loving the Lord was a greater treasure than becoming powerful.",
           "discoverQuestion": "What treasure did Dhruva discover?",
-          "transformQuestion": "How does meeting the Lord change the meaning of success?"
+          "transformQuestion": "How does meeting the Lord change the meaning of success?",
+          "immersive": {
+            "story": "Dhruva had been thinking of the Lord's form within his heart during meditation. Then something unexpected happened. The form he had been seeing within suddenly disappeared.\n\nWhen Dhruva opened his eyes, the Supreme Lord was standing before him! The little boy was filled with devotion. The Lord had come personally to meet His devotee.\n\nDhruva wanted to offer prayers, but he did not know how to express what was in his heart. The Lord touched him with His conch, and Dhruva received the ability to offer beautiful prayers.\n\nThe Lord blessed Dhruva and told him to return home. Yet Dhruva's experience had changed him in a way that went far beyond receiving a blessing.\n\nAt the beginning of his journey, he had wanted a great royal position. Now, after meeting the Lord, he understood that he had been seeking something much smaller than the treasure he had actually found. He felt regret for having approached the Lord with material ambition.\n\nDhruva returned from the forest with the Lord's mercy. The child who had once longed for a place on his father's lap had discovered a far greater shelter in loving the Supreme Lord.",
+            "reflect": "Dhruva's inner change is the heart of the pastime. The desire for recognition first gave him a reason to seek the Lord, but the encounter with the Lord changed his understanding of what was precious. He did not simply receive what he wanted and remain unchanged. His devotion became more important than the position that had originally seemed so necessary to him.",
+            "transform": "Dhruva's experience illustrates how contact with the Lord can transform the very object of our desire. A material goal is usually judged by whether we obtain the outcome; bhakti directs attention toward the relationship with Krishna. We can apply this insight by noticing when comparison and approval drive our efforts, and gradually learning to act from service. His extraordinary reward should not be read as a promise of worldly success to everyone who prays."
+          }
         }
       ],
       "prompt": "You worked hard for a school leadership role, but your friend is chosen. You feel embarrassed and jealous. Later your friend asks for your help with the first project.",
@@ -191,7 +206,12 @@
           "question": "Why was Prahlada’s faith not dependent on approval?",
           "discover": "Prahlada learned to love and serve Lord Vishnu. His father, King Hiranyakashipu, wanted him to care about power. Prahlada told his father what he had learned about devotion.",
           "discoverQuestion": "Whom did Prahlada love and serve?",
-          "transformQuestion": "Why did Prahlada value service to Vishnu more than the pursuit of power?"
+          "transformQuestion": "Why did Prahlada value service to Vishnu more than the pursuit of power?",
+          "immersive": {
+            "story": "In the palace of a mighty king lived a little boy named Prahlada. His father, Hiranyakashipu, was feared for his power. He wanted his son to grow into a ruler who knew how to defeat enemies and maintain control.\n\nPrahlada was sent to study with the teachers Shanda and Amarka. They tried to teach him the ways of politics and power. But the lesson closest to Prahlada's heart was very different. He loved Lord Vishnu and wanted to remember and serve Him.\n\nWhen the king asked his son about his learning, Prahlada spoke about devotion to the Lord. He explained ways in which a person could serve Vishnu, such as listening to His glories, chanting His names, remembering Him, worshipping Him and offering prayers.\n\nThe king was not pleased. A powerful ruler might have expected his son to admire power above everything else. Prahlada did not share that wish. For him, loving the Lord was more precious than learning how to conquer people.\n\nPrahlada's teachers could instruct him in the subjects of their school. Yet they could not remove the devotion already alive in his heart. His father soon became even more angry. How would the little devotee respond?",
+            "reflect": "Prahlada understood education differently from his father. He did not reject knowledge itself; he recognized a higher purpose for life than gaining wealth and power. His teaching of bhakti included practical remembrance, hearing and service. His equal-hearted outlook stands in contrast to the way politics can divide people into allies and enemies. The story encourages us to consider what makes education truly valuable.",
+            "transform": "Prahlada's conviction was rooted in his relationship with the Lord, rather than opposition for its own sake. His teaching of the nine processes of devotion gives a positive direction to courage: devotion can be expressed through ordinary acts of hearing, remembering and offering service. In our own lives, respecting others' freedom of belief while remaining sincere in our own practice reflects the distinction between firm conviction and hostility."
+          }
         },
         {
           "title": "Quiet courage",
@@ -210,7 +230,12 @@
           "question": "How can a person disagree without becoming unkind?",
           "discover": "The king tried to stop Prahlada from worshipping Vishnu. The Lord protected him. Prahlada stayed gentle and shared his devotion with his classmates.",
           "discoverQuestion": "How did Prahlada show courage and gentleness?",
-          "transformQuestion": "What is the difference between devotion and the desire to win an argument?"
+          "transformQuestion": "What is the difference between devotion and the desire to win an argument?",
+          "immersive": {
+            "story": "Prahlada's devotion made his father increasingly angry. The king tried repeatedly to stop him from worshipping Vishnu. He even placed his own son in terrible danger. But the Lord protected Prahlada, and the boy remained devoted.\n\nPrahlada was not a strong warrior with an army of his own. He was a child. What made him remarkable was that his heart did not turn away from the Lord, even when an extremely powerful person opposed him.\n\nAt school, the other boys had opportunities to spend time with Prahlada. Instead of using those moments to learn how to become powerful, Prahlada shared the spiritual understanding that meant so much to him. His classmates listened. They began to develop their own attachment to the Lord.\n\nWhen the teachers noticed the change, they were alarmed. The news reached Hiranyakashipu, whose anger grew once more. The devotion he had been trying to prevent was now reaching other young hearts.\n\nPrahlada did not need to become cruel in order to remain courageous. He taught by sharing his understanding, not by trying to frighten his classmates. Would the king finally understand what gave this young devotee such strength?",
+            "reflect": "Prahlada's courage had a gentle purpose: love of the Lord and concern for others. He did not define his worth by the approval or fear of people around him. His influence came from the spiritual understanding he shared. The lesson is not that a child should remain in a dangerous situation; seeking protection from a trusted adult is an appropriate expression of courage in everyday life.",
+            "transform": "The story distinguishes inner dependence on the Lord from dependence on social approval. Prahlada's devotional strength does not depend on being popular, influential or physically powerful. His sharing with the other boys also shows that conviction can become compassionate service. The divine protection described in this exceptional account is not a reason to take unnecessary risks today. Spiritual practice and practical safety are compatible."
+          }
         },
         {
           "title": "The pillar",
@@ -234,7 +259,12 @@
           "question": "Why is seeking trusted help a form of courage in everyday life?",
           "discover": "Lord Narasimha appeared from a pillar and protected Prahlada. The king could not stop the Lord's care for His devotee.",
           "discoverQuestion": "Who protected Prahlada?",
-          "transformQuestion": "How does divine protection in this pastime differ from the need for practical safety today?"
+          "transformQuestion": "How does divine protection in this pastime differ from the need for practical safety today?",
+          "immersive": {
+            "story": "Hiranyakashipu could not understand why Prahlada remained devoted to Vishnu. The king challenged his son about the Lord on whom he depended. Prahlada explained that the strength of everyone comes from the Supreme Lord, who is present everywhere.\n\nThe king's attention turned toward a pillar in the palace. If Vishnu was everywhere, could He be present there as well? Hiranyakashipu struck the pillar.\n\nThen an astonishing sound came from it. The Lord appeared in a form no ordinary person could have imagined: Lord Narasimha, with the features of both a lion and a human being.\n\nThe powerful king who had tried to stop his son's devotion was unable to overcome the Lord. Narasimha brought his cruelty to an end and protected Prahlada.\n\nThe boy's faith was not based on having a palace, soldiers or great strength of his own. Throughout his difficulties, he had remembered the Lord. The Lord now revealed Himself in a wondrous way.\n\nPrahlada's story is remembered not because he became more powerful than the king, but because his devotion remained steady. Even when others opposed his love for Vishnu, the Lord had never been absent from his life.",
+            "reflect": "The contrast between the pillar and the Lord's appearance is central to the wonder of the pastime. Hiranyakashipu understood strength in terms of his own power, but Prahlada recognized the Lord as the source of all strength. The account affirms the Lord's extraordinary care for His devotee. We can admire Prahlada's faith without imagining that devotion requires enduring danger without seeking help.",
+            "transform": "Prahlada's answer points to the Supreme Lord's presence beyond the limitations imposed by material circumstances. The narrative is about a specific divine intervention, not a guarantee that a believer will never suffer difficulty. The deeper value of devotion is a relationship that does not depend on the approval of powerful people. In practical life, wise boundaries, adult support and compassionate conviction remain essential."
+          }
         }
       ],
       "prompt": "Your friends post a mocking message about a classmate in a private group chat. They ask you to forward it and say you are boring if you refuse.",
@@ -347,7 +377,12 @@
           "question": "What made Sudama’s gift meaningful despite its small size?",
           "discover": "Sudama and Krishna had studied together as boys. Later Sudama lived very simply. His wife encouraged him to visit Krishna, and he carried a small gift of flattened rice.",
           "discoverQuestion": "What gift did Sudama carry?",
-          "transformQuestion": "What does Sudama's modest gift reveal about the intention behind an offering?"
+          "transformQuestion": "What does Sudama's modest gift reveal about the intention behind an offering?",
+          "immersive": {
+            "story": "Long before Krishna lived in the royal city of Dvaraka, He and His friend Sudama had studied together at the home of their spiritual teacher, Sandipani Muni.\n\nYears passed. Krishna lived in a wonderful palace, while Sudama and his wife had very little. Sudama was learned and devoted to the Lord, and he lived simply with whatever came to him. His wife was worried about the difficulties of their household.\n\nShe encouraged Sudama to visit his old friend. Krishna was known for His kindness, and she hoped that He might offer some help. Sudama was reluctant to ask for material assistance, but the opportunity to see Krishna was precious to him.\n\nWhat could he carry as a gift? His wife gathered a few handfuls of flattened rice from their neighbors and tied the rice in a piece of old cloth. It was a very modest offering, especially for someone going to visit a king.\n\nSudama set out for Dvaraka with his small bundle. He had no costly present to impress the royal household. Yet he was on his way to meet someone with whom he shared a friendship from his school days.\n\nHow would Krishna receive this old friend?",
+            "reflect": "Sudama's circumstances and Krishna's circumstances appeared very different, but the relationship between them was not measured by the value of possessions. Sudama's wife was concerned about their needs, while Sudama was drawn by the chance to see the Lord. The small bundle of rice becomes important because it is offered with affection, not because it could enrich a palace.",
+            "transform": "This episode invites us to distinguish material need from the nature of devotional affection. It is reasonable to seek practical help when needed; the story does not condemn that. Yet Sudama's attachment to Krishna is not reduced to what he can obtain from Him. Offering something modest with sincerity has spiritual meaning independent of its market price. The friendship reveals a different standard of worth from worldly prestige."
+          }
         },
         {
           "title": "A welcome no one expected",
@@ -366,7 +401,12 @@
           "question": "How did Krishna treat His friend despite their different circumstances?",
           "discover": "Krishna welcomed Sudama with a loving embrace and washed his feet. He gladly accepted the little gift. Krishna honored His friend with great love.",
           "discoverQuestion": "How did Krishna welcome His friend?",
-          "transformQuestion": "Why is Krishna's treatment of Sudama a contrast to worldly status?"
+          "transformQuestion": "Why is Krishna's treatment of Sudama a contrast to worldly status?",
+          "immersive": {
+            "story": "When Sudama reached Krishna's palace, he was a visitor dressed in simple clothing. Yet Krishna recognized His old friend.\n\nThe Lord rose from His seat and embraced Sudama with great affection. He welcomed him personally, arranged a comfortable place for him and washed his feet. Rukmini, the goddess of fortune, also served the Lord's guest. What an astonishing welcome for someone who had arrived with only a small bundle of rice!\n\nKrishna and Sudama remembered the days when they had studied together. The majesty of the palace did not prevent Krishna from treating Sudama as His dear friend.\n\nThere was still the question of the gift. Sudama felt shy about offering such a small amount of flattened rice. Yet Krishna knew what he had brought and took the bundle with delight. He enjoyed the offering. Rukmini stopped Him as He was about to take more.\n\nA visitor might have thought that the king of such a wealthy city would value only an expensive gift. Krishna's pleasure showed something entirely different. Sudama's offering was precious because of his affection.\n\nAfter spending time with Krishna, Sudama would soon begin his journey home. What blessing could be greater than such a welcome?",
+            "reflect": "The scene reverses common expectations of wealth and status. Krishna, despite His royal surroundings, personally serves His devotee. Sudama's little offering is not a source of embarrassment to Krishna. Their friendship gives the gift a meaning that cannot be measured in money. When children receive a handmade gift or a thoughtful gesture, they can appreciate the relationship behind it rather than comparing its price.",
+            "transform": "Rukmini's service and Krishna's welcome invite reflection on humility in the presence of genuine devotion. In a worldly hierarchy, the wealthy person may expect others to honor him; Krishna honors His devotee instead. This is not simply a social lesson about equality, but an expression of the Lord's affection. We should therefore be cautious about equating outward success with spiritual worth or treating gifts as a way to purchase approval."
+          }
         },
         {
           "title": "The richest friendship",
@@ -393,7 +433,12 @@
           "question": "Why is Sudama’s devotion more important than receiving wealth?",
           "discover": "Sudama went home happy to have seen Krishna. He found a wonderful home and understood that the Lord had blessed him. He remained devoted.",
           "discoverQuestion": "What mattered most to Sudama?",
-          "transformQuestion": "Why should the prosperity at the end not be treated as a guaranteed result of devotion?"
+          "transformQuestion": "Why should the prosperity at the end not be treated as a guaranteed result of devotion?",
+          "immersive": {
+            "story": "Sudama spent the night in Krishna's palace. The next morning he departed. He had enjoyed the Lord's company, and Krishna had honored him far beyond anything he could have expected.\n\nOn the road home, Sudama remembered his welcome. He had not asked Krishna for riches. Seeing his dear Lord had already made the journey worthwhile.\n\nAs he approached the place where his simple home had stood, he was astonished. Instead of the old dwelling, he saw splendid buildings and lovely surroundings. His wife came to greet him, and Sudama realized that Krishna had arranged a wonderful change in their circumstances.\n\nThe Lord had understood his situation without Sudama needing to demand anything. Yet what mattered most about Sudama was not just that his home had changed. His devotion had remained steady before receiving wealth, and it remained steady afterward.\n\nHe accepted the Lord's mercy without making enjoyment his purpose in life. His friendship with Krishna was more precious than any palace.\n\nImagine the journey in reverse: a man carrying a little rice had gone to visit a king, and he returned with a heart full of remembrance. The greatest treasure of the story is the loving relationship that was present from the very beginning.",
+            "reflect": "Sudama's joy before seeing his new home matters as much as the surprise at the end. He had already considered himself fortunate because Krishna welcomed him. The change in his circumstances reveals the Lord's kindness in this particular pastime, but it is not a rule that every devotee will become wealthy. The true value of devotion is not dependent upon possessing material comforts.",
+            "transform": "The Lord's reciprocation should not be interpreted as an investment transaction: give a little and expect a large reward. Sudama's freedom from material demands makes his affection the central point. The same devotional outlook can guide people in very different financial circumstances. Gratitude and responsible use of resources can coexist with a heart that does not measure Krishna's love only by prosperity."
+          }
         }
       ],
       "prompt": "Your classmates are comparing expensive birthday gifts online. A close friend gives you a thoughtful handmade card instead. Some classmates laugh at it.",
@@ -510,7 +555,12 @@
           "question": "Why did Bali face a difficult decision?",
           "discover": "Lord Vamana came to King Bali during a sacred ceremony. He asked for land equal to three of His steps. Bali promised to give it, even though his teacher warned him.",
           "discoverQuestion": "What did Vamana ask Bali to give?",
-          "transformQuestion": "Why did Bali's teacher's warning create a conflict for him?"
+          "transformQuestion": "Why did Bali's teacher's warning create a conflict for him?",
+          "immersive": {
+            "story": "King Bali was a powerful and generous ruler. During a sacred ceremony, a young brahmana arrived. The visitor was Lord Vamana, who had come in the form of a small student.\n\nBali received Him respectfully and offered to give Him a gift. A ruler with so much wealth could offer valuable possessions or a great amount of land. Vamana, however, requested something that appeared surprisingly small: only enough land for three of His steps.\n\nThree steps! To Bali, such a request seemed insignificant. He was ready to grant it. The visitor did not ask for a palace or a large piece of the kingdom.\n\nBut Bali's spiritual teacher, Shukracharya, recognized that this young brahmana was actually the Supreme Lord Vishnu. He warned Bali that Vamana would take away everything he possessed if the promise was fulfilled.\n\nNow the king faced a decision. It was no longer such a small gift in his eyes. He had given his word, and his teacher had warned him that keeping it would carry an extraordinary cost.\n\nThe mighty ruler who had been ready to be generous was about to learn what generosity and surrender really meant. What would he choose?",
+            "reflect": "The contrast between a seemingly modest request and Shukracharya's warning creates the central tension. Bali had to consider whether his promise had been sincere when he thought it would cost little. In this particular account the recipient is the Supreme Lord Himself. The lesson about sincerity must not be confused with giving property away to strangers or agreeing to requests that are unsafe.",
+            "transform": "Bali's dilemma involves competing responsibilities, not a simple command to fulfill every promise under every circumstance. He considers truthfulness, the temporary nature of worldly authority and the identity of Vamana. His exceptional surrender to the Supreme Lord belongs to the scriptural account. In modern situations, children can honour safe commitments while seeking adult guidance when a request is dangerous or manipulative."
+          }
         },
         {
           "title": "A promise tested",
@@ -538,7 +588,12 @@
           "question": "What made his promise different from an ordinary agreement?",
           "discover": "Bali kept his promise to Vamana. The Lord grew into an immense form and covered the earth and heavens in two steps.",
           "discoverQuestion": "Why did Bali want to keep his promise?",
-          "transformQuestion": "What was Bali willing to give up to honor his promise to the Lord?"
+          "transformQuestion": "What was Bali willing to give up to honor his promise to the Lord?",
+          "immersive": {
+            "story": "After hearing Shukracharya's warning, Bali considered his decision. He understood that keeping his promise might cost him his possessions and his powerful position. Yet he did not want to withdraw his word merely to protect his wealth.\n\nThe king chose to offer the land to Vamana. He received the Lord respectfully and washed His lotus feet. Then the small visitor began to reveal a form of astonishing greatness.\n\nVamana expanded into an immense divine form. What had looked like a young brahmana who could take only a few little steps was actually the Supreme Lord, whose form encompassed the universe.\n\nWith one step the Lord covered the earthly regions, and with another He covered the heavenly regions. The extent of Bali's possessions could not match even the Lord's first two steps.\n\nNow the Lord had yet to take the third step. Bali had promised three, but there was no land remaining for him to give. His earlier decision had become a far greater test than anyone watching the ceremony might have expected.\n\nWhat could a king give when the Lord already covered everything that he considered his own? Bali was about to discover the answer.",
+            "reflect": "Bali's earlier generosity involved possessions he regarded as his own. Vamana's universal form reveals how limited that sense of ownership is. The king's truthful commitment is tested when giving no longer appears easy. For everyday life, this may invite us to consider whether we keep safe commitments only when they are convenient, or whether we can follow through with sincerity and responsibility.",
+            "transform": "The expansion of Vamana reveals the distinction between the temporary ownership of a ruler and the supremacy of the Lord. Bali's surrender is not merely an impressive act of generosity; it confronts the idea that he independently possesses what ultimately belongs to Vishnu. Spiritual understanding can change our relationship with resources, status and responsibility. It need not lead to irresponsible disposal of things entrusted to our care."
+          }
         },
         {
           "title": "The third step",
@@ -557,7 +612,12 @@
           "question": "How can integrity coexist with sensible boundaries?",
           "discover": "Bali offered his head for the third step. The Lord was pleased with his devotion and gave him shelter in Sutala.",
           "discoverQuestion": "How did Lord Vamana bless Bali?",
-          "transformQuestion": "How does the Lord's shelter change what we understand by loss?"
+          "transformQuestion": "How does the Lord's shelter change what we understand by loss?",
+          "immersive": {
+            "story": "Bali had offered the Lord everything he could call his own. Now two steps had covered the regions over which he had claimed authority. There was no land left for the final step.\n\nHe could not offer another piece of his kingdom. Instead, Bali offered his own head as the place for the third step. He was ready to accept the Lord's decision rather than turn away from Him.\n\nBali remembered the example of his grandfather Prahlada, whose devotion to the Lord had remained steadfast even during great difficulties. He too was facing a moment when devotion mattered more than the position he had enjoyed.\n\nThe Supreme Lord was pleased with Bali's sincere surrender. Rather than leave His devotee without shelter, He arranged a splendid dwelling for Bali on the planet Sutala and promised His personal protection there.\n\nBali had once possessed immense power. What appeared to be the loss of his kingdom became an occasion to receive a much more precious blessing: the Lord's shelter.\n\nThe three steps had begun with a question about land. They ended with the devotion of a king. Bali's story is remembered as a remarkable example of giving oneself to the Supreme Lord with sincerity.",
+            "reflect": "Bali's decision shows how devotion may remain even when outward circumstances change. His offering of his head is an exceptional act of surrender to the Lord and not an instruction to imitate. The Lord's response also shows that Bali was not abandoned. His relationship with the Lord became more important than his former power and possessions.",
+            "transform": "In devotional philosophy, surrender to the Supreme Lord differs fundamentally from unconditional obedience to any human authority. Bali's recognition of Vamana and his remembrance of Prahlada give this decision its specific spiritual meaning. The Lord's personal protection is the culmination of the story. A thoughtful modern application is to keep ethical commitments, acknowledge limits and refuse unsafe demands regardless of who makes them."
+          }
         }
       ],
       "prompt": "You agreed to finish your part of a group project tonight. Your friends invite you to an exciting online game at the same time, and the group is relying on you.",
@@ -670,7 +730,12 @@
           "question": "How did Indra’s pride affect the community?",
           "discover": "Krishna asked the people of Vrindavan to honor Govardhan Hill, their cows and the brahmanas. They worshipped the hill. Indra became angry.",
           "discoverQuestion": "Whom did Krishna ask the villagers to honor?",
-          "transformQuestion": "Why is Indra's reaction a warning about pride in one's position?"
+          "transformQuestion": "Why is Indra's reaction a warning about pride in one's position?",
+          "immersive": {
+            "story": "The cowherd men of Vrindavan were busy preparing for an important ceremony. They traditionally made an offering to Indra, the ruler associated with rain. Rain was especially important to a community that cared for cows and depended on the land.\n\nYoung Krishna noticed the preparations and asked His father, Nanda Maharaja, about them. Nanda explained why the villagers wished to honor Indra.\n\nKrishna offered a different direction. He encouraged the people to honor Govardhan Hill, the cows and the brahmanas. Govardhan supported their daily lives, providing a place for the cows to graze and the villagers to live near nature.\n\nThe cowherd community followed Krishna's guidance. They prepared many kinds of food, worshipped Govardhan and went around the hill. It became a wonderful occasion in which Krishna, the people and their beloved cows were all connected with the celebration.\n\nBut far away, Indra learned that the traditional offering to him had been stopped. Instead of remembering his dependence on the Supreme Lord, he became angry. He regarded the villagers' decision as an insult to his importance.\n\nThe celebration in Vrindavan was about to be followed by an unexpected storm.",
+            "reflect": "Krishna's guidance changes the focus of the villagers' worship, while Indra's reaction reveals the dangers of pride in one's position. The ability to perform an important function does not make someone independent of the Lord. The celebration also reminds us of the community's connection to the cows and the hill that sustained them.",
+            "transform": "In this pastime the Lord challenges the assumption that a powerful position makes its holder the ultimate controller. Indra's anger is not caused by genuine care for the villagers but by pride in his being honored. Devotional understanding can therefore reshape leadership: responsibility should inspire service rather than a demand for recognition. The original worship has its own scriptural context; everyday applications should preserve that distinction."
+          }
         },
         {
           "title": "The storm",
@@ -694,7 +759,12 @@
           "question": "What does Krishna’s shelter reveal about His relationship with His devotees?",
           "discover": "Indra sent a fierce storm. Krishna lifted Govardhan Hill on the little finger of His left hand. The people and their cows sheltered beneath it.",
           "discoverQuestion": "How did Krishna protect the villagers and cows?",
-          "transformQuestion": "How does Krishna's care reveal the nature of shelter?"
+          "transformQuestion": "How does Krishna's care reveal the nature of shelter?",
+          "immersive": {
+            "story": "Indra sent powerful clouds over Vrindavan. Heavy rain poured down, fierce winds blew, and the villagers and their animals were frightened. The storm was so severe that they could not simply continue their ordinary activities.\n\nThe people turned toward Krishna for shelter. They had followed His guidance during the celebration, and now they were faced with a danger far greater than their own strength could overcome.\n\nKrishna performed a wonderful pastime. He lifted Govardhan Hill on the little finger of His left hand and held it above the ground. A hill that had stood before the villagers was now a vast shelter.\n\nThe cowherd men, women, children and animals could gather beneath it. Families stayed together and brought their cows to safety. Krishna held the hill with ease, protecting the community beneath His shelter from Indra's storm.\n\nThink of the wonder of the scene: the very hill the villagers had worshipped became their shelter, and young Krishna Himself held it above them.\n\nIndra had sent the storm to demonstrate his own power. Instead, the people of Vrindavan were witnessing a far greater power, expressed through the Lord's loving care for His devotees.",
+            "reflect": "Krishna's protection extends to the whole community, including the animals dear to the cowherd people. This is an extraordinary divine pastime, not an event that children should imitate. The villagers' shared shelter also gives us a practical reminder that supporting one another and following responsible safety guidance matter during real difficulties.",
+            "transform": "Notice how the Lord's power is revealed through protection rather than pride. Indra wants to demonstrate authority; Krishna uses His divine strength to shelter His devotees. This contrast offers a meaningful reflection on the purpose of strength. Faith can encourage courage and responsibility, but in ordinary emergencies we must take appropriate safety precautions and seek assistance rather than rely on a miracle."
+          }
         },
         {
           "title": "Seven days together",
@@ -713,7 +783,12 @@
           "question": "Why should we follow practical safety guidance during a real emergency?",
           "discover": "For seven days Krishna held the hill. When Indra stopped the storm, Krishna lowered the hill and everyone returned safely home.",
           "discoverQuestion": "How long did Krishna hold Govardhan Hill?",
-          "transformQuestion": "What does the community's shared shelter suggest about cooperation during difficulty?"
+          "transformQuestion": "What does the community's shared shelter suggest about cooperation during difficulty?",
+          "immersive": {
+            "story": "For seven days Krishna held Govardhan Hill while the people and cows remained beneath its shelter. The storm continued outside, but the villagers were protected together under the hill.\n\nIndra expected the overwhelming rainfall to defeat the cowherd community. Instead, his clouds were unable to overcome the shelter that Krishna provided. At last he recognized that his efforts had failed. He withdrew the storm.\n\nWhen the danger had passed and the sky was clear, Krishna encouraged the villagers to return safely to their homes. The people came out from beneath Govardhan, bringing their animals and belongings with them. Krishna gently placed the hill back in its place.\n\nThe community was delighted. They had witnessed the extraordinary care of the Lord whom they loved. Through the storm, they had been able to remain together near Krishna.\n\nThe tale began with a celebration and a proud ruler's anger. It ended with the protection of an entire community and the defeat of Indra's mistaken pride.\n\nWhenever devotees remember Govardhan Hill, they can recall Krishna's shelter, His loving care for the people of Vrindavan, and the joy of being together in the Lord's presence.",
+            "reflect": "The seven days reveal the steadiness of Krishna's protection throughout the difficulty. The community did not have to measure its safety by Indra's changing moods. Indra's failure also reminds us that even important positions have limits. Children can learn both gratitude for Krishna's care and the value of togetherness during challenges.",
+            "transform": "Govardhana invites us to reflect on dependency: the source of genuine shelter in this divine narrative is Krishna, rather than the independent power of any material authority. Indra's pride and Krishna's care mark two different ways to understand strength. A devotee's confidence in the Lord can coexist with humility, cooperation and careful action. In a real storm, follow responsible adults and official safety instructions."
+          }
         }
       ],
       "prompt": "During a school emergency drill, a classmate panics and asks you to leave the assigned group with them. You want to help, but the teacher has given clear safety instructions.",
@@ -831,7 +906,12 @@
           "question": "What did Gajendra discover about the limits of power?",
           "discover": "Gajendra was a strong elephant. A crocodile caught his leg when he entered a lake. Even his companions could not pull him free.",
           "discoverQuestion": "Why did Gajendra need help?",
-          "transformQuestion": "How did Gajendra's predicament expose the limits of worldly strength?"
+          "transformQuestion": "How did Gajendra's predicament expose the limits of worldly strength?",
+          "immersive": {
+            "story": "In the forests of Mount Trikuta lived a mighty elephant named Gajendra. He was the leader of his herd and moved through the forest with tremendous strength.\n\nOne day the elephants came to a beautiful lake. Lotus flowers grew in the water. The herd entered the lake to cool themselves and enjoy the water after their travels.\n\nGajendra was enjoying the lake when suddenly a crocodile caught his leg. The mighty elephant tried to pull himself free. His great strength had helped him through many situations, but this time he could not escape.\n\nThe other elephants gathered near him and tried to help. Even their combined effort could not free their leader from the crocodile.\n\nThe struggle continued. In the water, Gajendra gradually lost his strength, while the crocodile had the advantage of being in its own surroundings. The elephant who had seemed so powerful now faced a difficulty that his physical ability alone could not overcome.\n\nHis companions cared for him, but they were unable to deliver him from danger. Gajendra would have to turn toward a shelter beyond even the strength of his herd.\n\nWhat could the king of elephants do when all his power was no longer enough?",
+            "reflect": "Gajendra's situation exposes a limitation that can be easy to forget when everything is going well. Strength is useful, and his companions genuinely try to help, but their power cannot solve every problem. Recognizing our limits need not mean abandoning effort. It can mean accepting appropriate help and remembering the Lord.",
+            "transform": "The story invites a distinction between relative capabilities and ultimate shelter. Gajendra possesses genuine physical power, yet the conditions of the struggle reveal its dependence on circumstances. In spiritual terms, this is an opportunity to remember that material ability is not independent. In real emergencies, recognition of our limits should also prompt immediate practical assistance from trusted adults or emergency services."
+          }
         },
         {
           "title": "A prayer from the heart",
@@ -855,7 +935,12 @@
           "question": "How did his remembrance of the Lord change his response?",
           "discover": "Gajendra grew tired. He remembered a prayer from an earlier life and called upon the Supreme Lord. He lifted a lotus as the Lord approached.",
           "discoverQuestion": "What did Gajendra remember when he needed help?",
-          "transformQuestion": "Why does his remembered prayer matter beyond the immediate danger?"
+          "transformQuestion": "Why does his remembered prayer matter beyond the immediate danger?",
+          "immersive": {
+            "story": "As Gajendra's strength weakened, he understood that the struggle could not be won by his physical effort alone. His companions had tried to help him, but he remained in danger.\n\nThen something remarkable happened. Gajendra remembered a prayer he had learned in a previous life. Before becoming an elephant, he had been King Indradyumna. The spiritual understanding he had received had not been lost.\n\nNow, in the middle of his difficulty, he began to offer prayers to the Supreme Lord. He sought shelter in the Lord who is the source of all existence and whose power is beyond ordinary material strength.\n\nThe lake and the struggle had not suddenly disappeared. Yet Gajendra's attention had changed. The mighty elephant was no longer relying only on his own power. He was turning his heart toward the Lord.\n\nHis prayer was an expression of deep dependence. Even though his present body was that of an elephant, he could remember and call upon the Supreme Personality of Godhead.\n\nThe Lord heard the devotee's prayers and came to rescue him. As the Lord approached, Gajendra lifted a lotus flower with his trunk. What a beautiful offering from the king of elephants!",
+            "reflect": "Gajendra's remembered prayer shows the lasting importance of devotional practice. His earlier spiritual learning became meaningful at a time of great need. The scene reveals dependence on the Lord rather than merely a technique for solving problems. We can prepare our minds by building gentle, steady habits of hearing and remembrance during ordinary days.",
+            "transform": "The elephant's prayer concerns the Supreme Lord beyond material power and bodily identity. Its significance is not restricted to escape from the immediate crocodile. The account illustrates the continuity of spiritual understanding despite changes of body and circumstance. A practical devotional insight is that remembrance cultivated in ordinary times may help guide one's heart during difficulty; it does not replace appropriate practical assistance."
+          }
         },
         {
           "title": "The answer to his prayer",
@@ -883,7 +968,12 @@
           "question": "Why is spiritual shelter not a substitute for emergency assistance?",
           "discover": "Lord Hari arrived on Garuda and rescued Gajendra. Gajendra received the Lord's shelter, and the crocodile was also delivered from its curse.",
           "discoverQuestion": "Who came to help Gajendra?",
-          "transformQuestion": "What does the Lord's rescue reveal about the value of devotion?"
+          "transformQuestion": "What does the Lord's rescue reveal about the value of devotion?",
+          "immersive": {
+            "story": "The Supreme Lord came swiftly, riding His great divine carrier Garuda. Gajendra lifted his lotus flower and offered it to the Lord with devotion.\n\nLord Hari rescued the elephant from the crocodile. The long struggle had at last come to an end. The heavenly beings rejoiced as the Lord delivered His devotee.\n\nBut the miracle did not end with the elephant's rescue. The crocodile was also freed from the condition in which it had been living. In a previous life it had been a Gandharva named Huhu, who had been cursed to become a crocodile. The Lord's intervention brought release from that condition.\n\nGajendra too received a wonderful blessing. He was delivered from his elephant body and attained the association of the Supreme Lord.\n\nThe crisis that had begun in the beautiful lake thus became the occasion of an extraordinary spiritual deliverance. Gajendra had entered the water as a mighty elephant depending on his physical power. He had called upon the Lord when that strength reached its limit.\n\nWhat stays in our hearts is the image of the lotus raised toward the Lord: a small offering of devotion in the middle of an enormous difficulty.",
+            "reflect": "The rescue is not simply a story of victory over an enemy. Both Gajendra and the crocodile are delivered from their previous conditions. Gajendra's attainment of the Lord's association shows a blessing greater than the recovery of bodily strength. His story inspires remembrance and humble dependence on Krishna throughout life.",
+            "transform": "Gajendra's final blessing points beyond a temporary solution to a bodily crisis and toward spiritual association with the Lord. The crocodile's deliverance also broadens the significance of the event. It is important not to claim that prayer guarantees immediate physical rescue in all circumstances. The central devotional lesson concerns sincere shelter, while our responsibilities in everyday risks include practical help, prevention and support."
+          }
         }
       ],
       "prompt": "You have tried a difficult assignment several times. Everyone else seems to understand it, and you worry that asking for help will make you look less capable.",
@@ -996,7 +1086,12 @@
           "question": "Why did Ambarisha consult others before deciding?",
           "discover": "King Ambarisha loved serving the Lord. Sage Durvasa came to visit. When the sage was late for a sacred meal, Ambarisha asked wise advisers what to do and took a little water.",
           "discoverQuestion": "What did Ambarisha do before making his decision?",
-          "transformQuestion": "Why did Ambarisha consult advisers rather than decide impulsively?"
+          "transformQuestion": "Why did Ambarisha consult advisers rather than decide impulsively?",
+          "immersive": {
+            "story": "King Ambarisha was a wealthy ruler, but his greatest interest was devotional service. He used his mind to remember the Lord, his words to speak about Him and his abilities in the Lord's service.\n\nDuring a sacred observance, the sage Durvasa Muni came to visit the king. Ambarisha welcomed the sage and invited him to share a meal. Before eating, Durvasa went to the Yamuna River.\n\nThe king waited for his guest. Time passed, and Durvasa had not returned. Ambarisha now faced a difficult situation. His religious observance had to be completed within a particular period, but he also did not want to eat before honoring his guest.\n\nWhat should he do? Rather than make a careless decision, Ambarisha consulted learned advisers. They considered the matter carefully. The king took a little water, which allowed him to meet the observance in the way they had advised, and continued waiting for Durvasa.\n\nAmbarisha was not trying to disrespect the sage. He was attempting to honor two responsibilities at the same time.\n\nWhen Durvasa returned, however, he understood that the king had taken water. His reaction would be very different from what Ambarisha had intended.",
+            "reflect": "This situation shows Ambarisha balancing two duties rather than choosing whichever was easiest. His decision to consult knowledgeable advisers matters. In real life, when responsibilities conflict, asking trustworthy people for guidance can help. The specific religious observance is part of the scriptural story and is not an instruction about fasting or drinking for children.",
+            "transform": "The episode invites us to reflect on the difference between a person's intention and another person's interpretation of an action. Ambarisha acts conscientiously within the religious setting, yet Durvasa reacts as though he has been dishonored. Careful judgment and humility can help when duties seem to conflict. Children should follow their caregivers' guidance and normal health needs rather than attempt ritual observances described here."
+          }
         },
         {
           "title": "Anger changes everything",
@@ -1019,7 +1114,12 @@
           "question": "What did Durvasa need to do to repair his offense?",
           "discover": "Durvasa became angry with Ambarisha and tried to harm him. The Lord sent His Sudarshana chakra to protect the king. Lord Narayana told Durvasa to return to Ambarisha.",
           "discoverQuestion": "Who protected King Ambarisha?",
-          "transformQuestion": "What does Durvasa's return to Ambarisha suggest about repairing harm?"
+          "transformQuestion": "What does Durvasa's return to Ambarisha suggest about repairing harm?",
+          "immersive": {
+            "story": "When Durvasa returned, he became furious because Ambarisha had taken water before his arrival. He did not accept the king's situation. In his anger, he used his mystic power to try to harm Ambarisha.\n\nThe king remained calm and devoted to the Lord. The Supreme Lord's Sudarshana chakra appeared and protected him from danger. Durvasa, who had tried to harm the devotee, now found himself in danger from the Lord's divine power.\n\nThe sage fled and sought protection in various realms. He approached great personalities, but they could not stop the Lord's Sudarshana chakra.\n\nFinally Durvasa came to Lord Narayana. The Lord explained the great affection He has for His devotees. He directed the sage back to Ambarisha, the very person whom Durvasa had offended.\n\nDurvasa had traveled far in search of safety. Yet the way forward was not simply to escape farther from the result of his behavior. He needed to go back to the devotee he had harmed.\n\nImagine the change in circumstances: the sage who had been so angry with the king now needed the king's compassion. How would Ambarisha respond?",
+            "reflect": "Durvasa's anger creates a serious conflict, while Ambarisha does not retaliate. Lord Narayana's instruction makes the relationship with the devotee central to the resolution. Durvasa cannot simply avoid the person he harmed. In ordinary conflicts, acknowledging harm and seeking appropriate repair can be more meaningful than trying to evade its consequences.",
+            "transform": "The Lord's instruction to Durvasa highlights the intimacy of His relationship with devotees. Spiritual progress is not independent of how we treat other people, especially those engaged in service. The narrative also distinguishes accountability from revenge: Durvasa is directed toward repair. For a child facing mistreatment, however, protection and trusted support should come first; there is no obligation to reconcile with someone unsafe."
+          }
         },
         {
           "title": "A kindness greater than anger",
@@ -1042,7 +1142,12 @@
           "question": "How did Ambarisha respond when the sage needed help?",
           "discover": "Durvasa asked for forgiveness. Ambarisha prayed for him and welcomed him to a meal. Durvasa was grateful for his kindness.",
           "discoverQuestion": "How did Ambarisha show kindness?",
-          "transformQuestion": "Why is Ambarisha's prayer for Durvasa especially significant?"
+          "transformQuestion": "Why is Ambarisha's prayer for Durvasa especially significant?",
+          "immersive": {
+            "story": "Durvasa returned to King Ambarisha and asked for forgiveness. The sage who had tried to harm him now stood before him in great distress.\n\nAmbarisha was humble. He did not take pleasure in seeing Durvasa suffer. Instead, he offered prayers to the Lord's Sudarshana chakra, asking that the sage be spared.\n\nHis prayers were successful, and the danger passed. Durvasa was deeply grateful to the king for his compassion. He could now appreciate the character of the devotee he had treated so harshly.\n\nAmbarisha had continued to wait for the sage. After the danger was over, he welcomed Durvasa to eat, and the sage encouraged the king to take his meal as well.\n\nThe story had begun with a difficult decision about honoring a guest. It had grown into a serious conflict. Yet its conclusion was not a celebration of revenge. It was a display of the king's devotion, humility and kindness.\n\nAmbarisha's strength was not simply that the Lord protected him. It was also revealed in his response when the person who had offended him needed help. His heart had remained turned toward the Lord rather than toward the desire to punish his guest.",
+            "reflect": "Ambarisha's compassion does not make Durvasa's earlier conduct acceptable. It shows that the king did not wish to take pleasure in another person's distress. Durvasa had returned and sought forgiveness, and the conflict was repaired. In everyday life, forgiveness, accountability and rebuilding trust are distinct; a person can maintain appropriate boundaries while choosing not to retaliate.",
+            "transform": "The conclusion offers an example of devotion expressed through compassion rather than vindictiveness. Ambarisha's humility remains even when he is the one who has been protected by divine power. This invites a deeper distinction between wishing another person well and allowing repeated harm. A child who is mistreated should seek trusted help; spiritual values should never be used to pressure them into unsafe contact or immediate reconciliation."
+          }
         }
       ],
       "prompt": "A friend shares an unkind joke about you in front of others. Later they apologize. This is not the first time it has happened, and you are unsure whether to trust them again.",
@@ -1155,7 +1260,12 @@
           "question": "What did Krishna bring to the fruit seller?",
           "discover": "A fruit seller came to Vrindavan. Little Krishna wanted fruit, so He gathered some grain in His small hands and went to meet her.",
           "discoverQuestion": "What did Krishna carry to the fruit seller?",
-          "transformQuestion": "How does the Lord's childhood exchange reveal intimacy with His devotee?"
+          "transformQuestion": "How does the Lord's childhood exchange reveal intimacy with His devotee?",
+          "immersive": {
+            "story": "One day a woman came through the neighborhood of Vrindavan selling fruit. She called out to let the residents know that they could come and buy what she carried.\n\nLittle Krishna heard her call. He wanted some fruit, and He hurried to gather grains of paddy so He could take them to the seller.\n\nIn those days, people could exchange goods rather than pay for everything with money. Krishna was preparing to make a little offering of grain in exchange for fruit. Yet the hands that held the grain belonged to a very small child.\n\nThere is something wonderful about this simple scene. Krishna is the Supreme Lord, who can provide everything to all living beings. In Vrindavan, however, He lovingly takes part in ordinary family and village life. Here He was a little boy who wanted fruit from a passing seller.\n\nHe went toward the woman with the grain in His hands. Would His small handful be enough for the exchange?\n\nThe next moment of the story reveals why the affection of the fruit seller mattered so much more than the quantity of grain Krishna carried.",
+            "reflect": "The Bhagavatam brings together two perspectives on Krishna: the Lord who can provide all results and the child who participates in the ordinary life of Vrindavan. The simple exchange is therefore not merely a purchase. It reveals the intimate character of His pastimes. The seller's response will show how a small act of affection can become a meaningful devotional offering.",
+            "transform": "The theological significance is the wonderful conjunction of Krishna's supremacy and His loving, apparently ordinary childhood activities. The narrative does not require invented surroundings or dialogue to be remarkable. It invites us to see that bhakti involves a personal relationship with the Supreme Lord, expressed even through a simple action such as offering fruit. The material object is not the only measure of its significance."
+          }
         },
         {
           "title": "A tiny offering",
@@ -1174,7 +1284,12 @@
           "question": "Why did the woman’s gift matter beyond its market value?",
           "discover": "Most of Krishna's grain fell from His fingers. The fruit seller lovingly filled His hands with fruit.",
           "discoverQuestion": "How did the fruit seller show love?",
-          "transformQuestion": "Why was the affection of the seller more important than the quantity of grain?"
+          "transformQuestion": "Why was the affection of the seller more important than the quantity of grain?",
+          "immersive": {
+            "story": "Krishna hurried toward the woman who was selling fruit. He had collected grains of paddy in His little hands to exchange for her fruit.\n\nAs He went toward her, most of the grain slipped through His fingers. When He reached the fruit seller, there was very little left for the exchange.\n\nThe woman did not turn away because the little boy had brought so little. She received Him with affection and filled His two small palms with fruit. Her gift was far more generous than an ordinary exchange of goods would require.\n\nPause for a moment and picture those little hands. They had carried a few grains that mostly fell away, and now they were filled with fruit. The delight of the scene is the affection with which the woman gave.\n\nKrishna did not need the woman's fruit to become wealthy or powerful. Yet He accepted what she offered in the loving setting of His childhood pastime.\n\nThe woman had offered Him fruit without being concerned about the value of the grain. Something extraordinary would soon happen to the basket she carried.",
+            "reflect": "The small amount of grain and the generous amount of fruit create a meaningful contrast. The value of the exchange does not depend on a carefully calculated price. The fruit seller's affection shines through her action. This encourages children to recognize thoughtful giving, while remembering that generosity can be practised within sensible personal and family boundaries.",
+            "transform": "Devotional service is not determined by the commercial value of an offering. In this particular pastime, the fruit seller gives more than she receives in grain. Her willingness to care for Krishna can help us reflect on the difference between generosity motivated by affection and giving motivated by reward. We should not infer that a person must give away more than they can responsibly afford."
+          }
         },
         {
           "title": "The surprising basket",
@@ -1193,7 +1308,12 @@
           "question": "What is the deepest meaning of the Lord’s reciprocation?",
           "discover": "The fruit seller's basket filled with jewels and gold. Krishna had wonderfully blessed her loving offering.",
           "discoverQuestion": "What was special about the woman's gift?",
-          "transformQuestion": "How can the miracle be understood without treating devotion as a transaction?"
+          "transformQuestion": "How can the miracle be understood without treating devotion as a transaction?",
+          "immersive": {
+            "story": "The fruit seller had filled Krishna's little hands with fruit. Most of the grain He had brought had slipped away, yet she had given to Him with affection.\n\nThen an astonishing thing happened. The woman's fruit basket became filled with precious jewels and gold.\n\nWhat a wonderful contrast: a few little grains, a handful of fruit and a basket transformed by the mercy of the Lord! Krishna had accepted the loving gesture of the fruit seller in a way that ordinary commerce could never explain.\n\nThe most precious part of the story, however, is not simply the jewels. The woman had already offered fruit before receiving the wonderful result. Her affectionate action came first.\n\nA gift can be small and still be full of love. The fruit seller's basket reminds us of Krishna's wonderful reciprocation with His devotee. We can remember Him when we offer a flower, help with a safe task or share an act of kindness.\n\nWe need not expect gold or jewels in return. The joy of devotional service lies in the opportunity to offer something with love. That is what makes this tiny village pastime so memorable.",
+            "reflect": "The fruit seller's unexpected blessing is a divine reciprocation in this specific account, not a universal material reward for acts of generosity. The affection she expressed is meaningful before the result appears. We can therefore distinguish the spiritual value of service from a desire to be paid, praised or rewarded for being kind.",
+            "transform": "The two verses communicate a compact but profound vision of bhakti: a loving interaction with the Lord transcends ordinary exchange. The transformation of the basket reveals Krishna's extraordinary mercy, while the seller's generosity reveals the character of the offering. Treating such a miracle as a promise of financial gain would miss the personal, devotional significance of the pastime."
+          }
         }
       ],
       "prompt": "You have spare materials for a class activity. Someone asks to borrow them, but your friends say you should only help if the person helps you later.",
@@ -1302,7 +1422,12 @@
           "question": "How was Yashoda remembering Krishna while working?",
           "discover": "Mother Yashoda was making butter and remembering Krishna. She took Him on her lap. When she saw milk about to boil over, she hurried to take care of it.",
           "discoverQuestion": "What was Mother Yashoda doing?",
-          "transformQuestion": "How did Yashoda's daily work become an expression of remembrance?"
+          "transformQuestion": "How did Yashoda's daily work become an expression of remembrance?",
+          "immersive": {
+            "story": "One morning in Vrindavan, Mother Yashoda was busy churning yogurt to make butter. As she worked, she sang about the wonderful activities of her little Krishna. Her daily work was filled with remembrance of Him.\n\nKrishna came to His mother and caught hold of the churning rod. He wanted her attention and wished to drink her milk. Yashoda lovingly stopped her work, took Krishna onto her lap and began to feed Him.\n\nWhile she was caring for Him, she noticed that a pot of milk was about to boil over. Other household duties also needed her attention. She placed Krishna down and hurried to take care of the milk.\n\nLittle Krishna was not pleased that His mother had interrupted their time together. He wanted to remain with her. Now He was left waiting while Yashoda attended to the pot.\n\nWhat a sweet and intimate picture of the Lord: the Supreme Personality of Godhead was accepting the loving care of His mother as a little child in her home.\n\nBut the interruption had left Krishna disappointed. Mother Yashoda would soon discover what had happened while she was looking after the milk.",
+            "reflect": "Yashoda's devotion is woven into her daily activities. She remembers Krishna while working and cares for Him as her own dear child. This is not a contrast between household responsibility and devotion; the two are united in her love. Children can learn that ordinary acts of care and gratitude can have devotional meaning when performed with affection.",
+            "transform": "The pastime reveals an intimate form of devotion in which the Lord allows His devotee to care for Him with parental affection. Krishna's apparent dependence does not diminish His supremacy. Mother Yashoda's remembrance while churning also suggests that devotional consciousness can accompany ordinary responsibilities. We should appreciate the exceptional relationship in this narrative rather than imitate unsafe household behavior or equate love with unlimited attention."
+          }
         },
         {
           "title": "The butter-loving child",
@@ -1325,7 +1450,12 @@
           "question": "Why is Krishna’s divine childhood not a model for unsafe mischief?",
           "discover": "Krishna broke a yogurt pot and shared butter with monkeys. Mother Yashoda found Him, followed Him and caught Him.",
           "discoverQuestion": "Who was Krishna sharing butter with?",
-          "transformQuestion": "Why should Krishna's divine childhood pastime not be read as permission for harmful mischief?"
+          "transformQuestion": "Why should Krishna's divine childhood pastime not be read as permission for harmful mischief?",
+          "immersive": {
+            "story": "When Mother Yashoda hurried away to look after the milk, Krishna was displeased. He broke the pot of yogurt and went to another place where butter was kept.\n\nYashoda returned and discovered the broken pot. She understood that her little son had been responsible. She began looking for Krishna.\n\nShe found Him sitting on an upside-down wooden grinding mortar. He was eating butter and sharing it with monkeys. Krishna, who is the Supreme Lord, was enjoying the playful activities of a little village child.\n\nWhen He noticed His mother approaching, He ran away. Yashoda followed Him. The little Lord, whom great yogis strive to remember, was allowing His loving mother to chase Him through her home.\n\nAt last she caught hold of Him. Krishna appeared frightened of His mother's stick, and Yashoda put it aside. She did not want to frighten Him excessively, but she decided to bind Him so that He would not continue His mischief.\n\nShe took a rope to tie Him to the mortar. It appeared to be a simple task, yet Mother Yashoda was about to discover something astonishing about her little child.",
+            "reflect": "The scene is full of the wonder of Krishna's intimate childhood pastimes. He accepts His mother's affection and concern, and she is able to act as a loving caretaker. The Lord's divine activities have a special nature and should not be treated as permission to break things or behave unsafely. The story is about devotion, not copying mischief.",
+            "transform": "The scene contrasts Krishna's limitless spiritual position with His willingness to participate in intimate loving relationships. Mother Yashoda is not relating to Him as an abstract philosophical principle but as her beloved child. His apparent fear and her concern express the particular flavor of parental devotion. The spiritual significance of the pastime should be distinguished from ordinary discipline or treatment of children."
+          }
         },
         {
           "title": "Two fingers too short",
@@ -1349,7 +1479,12 @@
           "question": "What does Krishna allowing Himself to be bound reveal about devotion?",
           "discover": "Yashoda tried to bind Krishna with rope, but it was always two fingers too short. Seeing her effort, Krishna lovingly allowed Himself to be bound.",
           "discoverQuestion": "Why did Krishna finally allow Himself to be bound?",
-          "transformQuestion": "What does Krishna freely allowing Himself to be bound communicate about devotional love?"
+          "transformQuestion": "What does Krishna freely allowing Himself to be bound communicate about devotional love?",
+          "immersive": {
+            "story": "Mother Yashoda brought a rope to bind Krishna to the wooden mortar. When she tried to join the ends, however, something unexpected happened. The rope was two fingers too short.\n\nShe brought another rope and added it to the first. Yet when she tried again, the combined rope was still two fingers too short! She continued adding more ropes, but the same thing happened each time.\n\nThe other women watched this astonishing sight. Mother Yashoda was amazed. How could a rope that had become so much longer still be just a little too short to bind this small child?\n\nYashoda continued trying until she became tired. Krishna saw His mother's effort and affection. At last He chose to allow Himself to be bound.\n\nThe Supreme Lord, whom no material power can control, had freely accepted the loving service of His devotee. The rope that had been too short could now bind Him because He had given His permission.\n\nThe wonder of Damodara is not that Yashoda somehow found a rope powerful enough to overcome the Lord. It is that Krishna, out of mercy and love, permitted His dear mother to bind Him.",
+            "reflect": "The repeated shortage of two fingers draws attention to the fact that merely adding more rope does not solve the mystery. Krishna sees Yashoda's effort and freely allows Himself to be bound. The pastime celebrates loving devotion and the Lord's mercy rather than power over the Lord. Ordinary devotional effort is meaningful, but devotion is not a technique for controlling Krishna.",
+            "transform": "The Lord's independent nature and His voluntary response to His devotee are both essential to understanding Damodara. Love is not coercion: Yashoda's affection is the setting in which Krishna freely accepts intimacy. The narrative inspires reflection on sincere effort and divine mercy. In everyday relationships, loving care must likewise be distinguished from harmful control; this divine pastime is not an instruction to restrain children."
+          }
         }
       ],
       "prompt": "You want to talk about something important, but your caregiver is busy. You feel ignored and are tempted to interrupt repeatedly or disappear into your screen.",
@@ -1466,7 +1601,12 @@
           "question": "Why was Jada Bharata walking carefully?",
           "discover": "King Rahugana's carriers made Jada Bharata help carry him. Jada Bharata watched the ground carefully to avoid stepping on ants. The king became displeased.",
           "discoverQuestion": "Why did Jada Bharata walk so carefully?",
-          "transformQuestion": "Why did Jada Bharata's concern for ants reveal a different perspective on life?"
+          "transformQuestion": "Why did Jada Bharata's concern for ants reveal a different perspective on life?",
+          "immersive": {
+            "story": "King Rahugana was traveling in a palanquin, a seat carried on poles by a group of men. The carriers needed another person to help them. They found a strong-looking man named Jada Bharata and compelled him to carry the king.\n\nJada Bharata was not walking like the other men. He watched the path very carefully. He did not want to step on the small living creatures that might be on the ground. Because he adjusted his steps to avoid harming them, the palanquin did not move evenly.\n\nThe king felt the uneven movement and became displeased. He spoke harshly to the carriers. When he discovered that the new carrier was responsible for the way they were walking, he directed his displeasure toward Jada Bharata.\n\nThe king saw a strong body that he expected to perform a task. He did not understand the spiritual realization of the person carrying him. Jada Bharata was concerned about the tiny living beings that the king could not see from his elevated position.\n\nTheir different perspectives were about to become the subject of a remarkable conversation. A ruler who thought he knew how others should behave was going to hear a lesson from a man he had judged only by appearance.",
+            "reflect": "The uneven movement of the palanquin has a reason that the king has overlooked. Jada Bharata is attentive to the lives of small creatures, while Rahugana is focused on his own comfort and position. This contrast encourages us to pause before judging someone whose behavior we do not understand. Forced labor in the account is not an acceptable practice to imitate.",
+            "transform": "Jada Bharata's attention to tiny living beings expresses a perspective grounded in spiritual identity rather than bodily rank. The king's assumptions show how authority and comfort can narrow one's view. The situation also illustrates why we should seek context before making a judgment. Recognizing the spirit soul should deepen concern for living beings, not prevent responsible care for their bodily needs."
+          }
         },
         {
           "title": "Who am I, really?",
@@ -1489,7 +1629,12 @@
           "question": "What did he explain about bodily labels and the soul?",
           "discover": "The king scolded him, but Jada Bharata calmly explained that the body and social position can change. Our real identity is the spirit soul.",
           "discoverQuestion": "What did Jada Bharata teach about our real identity?",
-          "transformQuestion": "How does the distinction between body and soul challenge labels of high and low status?"
+          "transformQuestion": "How does the distinction between body and soul challenge labels of high and low status?",
+          "immersive": {
+            "story": "King Rahugana spoke to Jada Bharata as though he were simply a troublesome servant. He believed the new carrier was not doing his work properly.\n\nJada Bharata responded with calm spiritual wisdom. His reply directed the king's attention beyond the temporary condition of the body.\n\nA body may be strong or weak. A person may occupy the position of a king, a servant or a traveler. These bodily situations and roles change over time. But the actual living being is the eternal spirit soul.\n\nThe king had been looking mainly at the carrier's body and the position of authority he himself occupied. Jada Bharata's words opened a very different way of understanding their situation.\n\nThe conversation was surprising. The man who had been compelled to carry a palanquin was speaking about knowledge deeper than the ruler's ordinary understanding. His outward position had not revealed the quality of his spiritual realization.\n\nRahugana was able to listen. He began to recognize that Jada Bharata was no ordinary carrier. The king who had wanted to correct him was now confronted with an opportunity to examine his own assumptions.\n\nWould the ruler continue defending his position, or would he become willing to learn from this quiet devotee?",
+            "reflect": "The distinction between the body and the spirit soul is the central idea of Jada Bharata's reply. Roles and physical conditions are real parts of everyday responsibility, yet they do not define the eternal identity of a person. This knowledge encourages respect for others, including people whose social position or appearance differs from our own.",
+            "transform": "Spiritual equality does not mean that every person has identical skills or responsibilities. It means that temporary bodily conditions and social roles do not exhaust the identity of the living being. Jada Bharata's insight challenges the tendency to confuse authority with spiritual superiority. A wise response is to value genuine knowledge and character wherever they appear, rather than judging solely by status."
+          }
         },
         {
           "title": "A king becomes a student",
@@ -1513,7 +1658,12 @@
           "question": "What made Rahugana willing to learn from someone he had insulted?",
           "discover": "The king realized his mistake. He bowed to Jada Bharata, asked forgiveness and listened to his wisdom.",
           "discoverQuestion": "How did the king show humility?",
-          "transformQuestion": "What does Rahugana's response show about humility and genuine learning?"
+          "transformQuestion": "What does Rahugana's response show about humility and genuine learning?",
+          "immersive": {
+            "story": "After hearing Jada Bharata's words, King Rahugana recognized that he had misunderstood the man who was carrying his palanquin. He realized that he had insulted a spiritually realized person.\n\nThe king stepped down from his seat and respectfully bowed before Jada Bharata. The one who had spoken from a position of authority was now willing to humble himself before a devotee.\n\nRahugana asked forgiveness and expressed a sincere desire to understand the deeper meaning of Jada Bharata's teachings. The conversation continued as the king tried to learn the truth about spiritual identity.\n\nWhat a remarkable transformation! The journey had begun with a ruler complaining about the movement of his palanquin. It became an opportunity for him to receive spiritual understanding.\n\nJada Bharata's position as a carrier had not shown the greatness of his knowledge. Rahugana's position as a king had not made him incapable of learning. The turning point was the ruler's willingness to acknowledge his error.\n\nFrom this pastime we can remember that genuine wisdom is not always found where worldly status tells us to look. Humility allows a person to become a student, even when they already occupy an important position.",
+            "reflect": "Rahugana's change reveals the strength of humility. He acknowledges the harm of his earlier conduct and becomes willing to learn from the person he had judged. This is different from merely feeling embarrassed about being wrong. It involves listening carefully and recognizing the value of genuine spiritual understanding.",
+            "transform": "The exchange provides a model of intellectual and spiritual humility: recognizing that a prior judgment was incomplete, seeking forgiveness and approaching a knowledgeable person with sincerity. Rahugana's role does not prevent him from becoming a student. For us, this can mean being willing to reconsider our assumptions, repair harm and listen to people who are easily overlooked, while retaining appropriate discernment and boundaries."
+          }
         }
       ],
       "prompt": "Your group is choosing a presenter. A quiet student has a thoughtful idea, but the others dismiss it because the student is not popular.",

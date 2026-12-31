@@ -14,7 +14,7 @@ const html=fs.readFileSync('index.html','utf8'),js=fs.readFileSync('stories.js',
 assert.match(html,/value="discover">Ages 8–9/);assert.match(html,/value="young" selected>Ages 10–11/);assert.match(html,/value="older">Ages 12–13/);
 assert.match(html,/data-panel="decisions"/);assert.match(html,/id="decision-select"/);
 assert.match(js,/function buildDecisionCase/);assert.match(js,/role","status"/);
-assert.match(worker,/PREVIOUS="vbe-shell-0.3.6"/);
+assert.match(worker,/PREVIOUS="vbe-shell-0.3.7"/);
 console.log('PASS: 10 stable story IDs, 30 reflection prompts, 40 distinct decision responses, 10 missions, existing age keys and previous offline cache.');
 
 const {lessons}=require("../content/lessons.json");for(const l of lessons){assert.ok(l.story.discover.length>35&&l.story.discover.length<l.story.young.length);assert.ok(l.discoverQuestion.endsWith("?")&&l.discoverMission)}
@@ -41,3 +41,24 @@ for(const l of lessons){
 console.log("PASS: independent decision prompts, reflections and missions across all 30 story/36 Wisdom Lab cases, 90 age-specific chapter prompts, 40 additional reflection questions.");
 
 for(const s of stories)assert.equal(new Set([s.discoverOutcome,s.reflectOutcome,s.transformCase.outcome]).size,3);for(const l of lessons)assert.equal(new Set(Object.values(l.learningOutcomes)).size,3);console.log("PASS: distinct learning goals for all 66 story and Wisdom Lab level experiences.");
+
+const vm=require("node:vm");
+const context=vm.createContext({});
+vm.runInContext(js.slice(0,js.indexOf('function speakStory()')),context);
+const reading=vm.runInContext('storyReading',context);
+const counts={discover:[],young:[],older:[]};
+for(const s of stories)for(const c of s.chapters){
+ assert.ok(c.immersive.story.split(/\n\s*\n/).length>=3);
+ for(const [track,layers] of [["discover",1],["young",2],["older",3]]){
+  const parts=reading(c,track);
+  assert.equal(parts.length,layers);
+  assert.equal(parts[0].text,c.immersive.story);
+  counts[track].push(parts.map(p=>p.text).join(" ").trim().split(/\s+/).length);
+ }
+ assert.ok(counts.discover.at(-1)>=180);
+ assert.ok(counts.young.at(-1)>counts.discover.at(-1));
+ assert.ok(counts.older.at(-1)>counts.young.at(-1));
+}
+assert.match(js,/appendStoryReading\(page,c,state.track\)/);
+assert.match(js,/storyReading\(c,state.track\)\.map\(layer=>layer.text\)/);
+console.log("PASS: 30 immersive chapters; full story in every age track, progressive depth, same reading and narration.");

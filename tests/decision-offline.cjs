@@ -26,13 +26,13 @@ console.log('PASS: actual Decision Lab renderer exercised for 110 distinct choic
  class LocalRequest{constructor(url,opts){this.url=key(url);this.method=opts?.method||'GET';this.mode=opts?.mode||'cors'}}
  const self={registration:{scope:base},addEventListener:(n,fn)=>events[n]=fn,clients:{claim:async()=>{claimed=true}},skipWaiting:async()=>{skip=true}};
  vm.runInNewContext(fs.readFileSync('sw.js','utf8'),{self,caches,fetch,Request:LocalRequest,URL,Uint8Array,crypto:webcrypto});
- await caches.open('vbe-shell-0.3.6');await caches.open('vbe-shell-0.3.5');await caches.open('unrelated-cache');
+ await caches.open('vbe-shell-0.3.7');await caches.open('vbe-shell-0.3.6');await caches.open('unrelated-cache');
  const run=async(n,extra={})=>{let task;events[n]({...extra,waitUntil:p=>task=p,respondWith:p=>task=p});return await task};
- await run('install');assert.equal(cacheMap.get('vbe-shell-0.3.7').size,Object.keys(manifest.assets).length+1);assert.equal(skip,false);
+ await run('install');assert.equal(cacheMap.get('vbe-shell-0.3.8').size,Object.keys(manifest.assets).length+1);assert.equal(skip,false);
  await run('message',{data:{type:'ACTIVATE_UPDATE'}});assert.equal(skip,true);
- await run('activate');assert.equal(claimed,true);assert.ok(cacheMap.has('vbe-shell-0.3.6'));assert.ok(cacheMap.has('unrelated-cache'));assert.ok(!cacheMap.has('vbe-shell-0.3.5'));
- online=false;const html=await run('fetch',{request:new LocalRequest(base,{mode:'navigate'})});assert.match(await html.text(),/Pilot 0.3.7/);
- const content=await run('fetch',{request:new LocalRequest('./content/stories.json?v=0.3.7')});assert.equal((await content.json()).stories.length,10);
- const art=await run('fetch',{request:new LocalRequest('./assets/chapter-prahlada-1.webp?v=0.3.7')});assert.ok((await art.arrayBuffer()).byteLength>1000);
+ await run('activate');assert.equal(claimed,true);assert.ok(cacheMap.has('vbe-shell-0.3.7'));assert.ok(cacheMap.has('unrelated-cache'));assert.ok(!cacheMap.has('vbe-shell-0.3.6'));
+ online=false;const html=await run('fetch',{request:new LocalRequest(base,{mode:'navigate'})});assert.match(await html.text(),/Pilot 0.3.8/);
+ const content=await run('fetch',{request:new LocalRequest('./content/stories.json?v=0.3.8')});assert.equal((await content.json()).stories.length,10);
+ const art=await run('fetch',{request:new LocalRequest('./assets/chapter-prahlada-1.webp?v=0.3.8')});assert.ok((await art.arrayBuffer()).byteLength>1000);
  console.log('PASS: actual service worker executed in mock browser cache/network; all 54 hash-checked assets cached, explicit update activation, previous cache retained, unrelated cache retained, offline page/content/image available.');
 })().catch(e=>{console.error(e);process.exitCode=1});
