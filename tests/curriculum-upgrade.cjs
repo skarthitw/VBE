@@ -14,7 +14,7 @@ const html=fs.readFileSync('index.html','utf8'),js=fs.readFileSync('stories.js',
 assert.match(html,/value="discover">Ages 8–9/);assert.match(html,/value="young" selected>Ages 10–11/);assert.match(html,/value="older">Ages 12–13/);
 assert.match(html,/data-panel="decisions"/);assert.match(html,/id="decision-select"/);
 assert.match(js,/function buildDecisionCase/);assert.match(js,/role","status"/);
-assert.match(worker,/PREVIOUS="vbe-shell-0.3.9"/);
+assert.match(worker,/PREVIOUS="vbe-shell-0.4.0"/);
 console.log('PASS: 15 stable story IDs, 45 reflection prompts, 60 distinct decision responses, 15 missions, existing age keys and previous offline cache.');
 
 const {lessons}=require("../content/lessons.json");for(const l of lessons){assert.ok(l.story.discover.length>35&&l.story.discover.length<l.story.young.length);assert.ok(l.discoverQuestion.endsWith("?")&&l.discoverMission)}

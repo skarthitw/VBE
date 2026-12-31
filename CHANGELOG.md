@@ -61,3 +61,7 @@ Approved mascot artwork now appears in the Android launcher, favicon, header, ho
 ## v0.4.0 — Five new devotional adventures
 
 Added Rantideva, Nārada, Kāliya, the brāhmaṇas’ wives and Parīkṣit (15 new chapters, 15 illustrations, 15 distinct age-level decision scenarios, 15 optional missions). All previous ten story records and IDs preserved byte-for-byte at the data-object level. All three reading levels use the complete accessible narrative. New illustrations are generated artistic interpretations; scriptural chapter sources and scene references are attached. Independent human devotional/editorial review remains pending. Mascot artwork and launcher icon version remain v0.3.9; storage schema remains 1.
+
+## v0.4.1 — Small-size icon refinement
+
+Retains the approved full-size welcome mascot and story-completion artwork without changes. Introduces a dedicated high-contrast, face-first icon for Android launchers, maskable icons, favicon, and the slightly larger in-app header. New icon filenames and versioned manifest URLs allow Chrome to detect the change without changing app identity. All 15 stories, content version 0.4.0, progress schema, and bookmarks remain unchanged. Android launcher refresh still depends on Chrome/OS.
