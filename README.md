@@ -70,3 +70,7 @@ All ten story adventures have independent fictional decision cases across Discov
 ## v0.3.8 — Immersive Storytelling
 
 All 30 chapters across 10 adventures now share a full, accessible narrative (182–206 words per chapter). Reflect adds a devotional understanding layer (235–267 words total); Transform adds the existing deeper text and a new reflection (324–359 words total). Original summaries and all existing questions, missions, decisions, verse links, illustrations, IDs and storage keys remain preserved. The reader uses short paragraphs, and on-device narration reads the selected layers at the existing 0.80 speed. Wisdom Lab and icons are unchanged. Retellings are original paraphrases; human devotional editorial review and Android voice verification remain pending.
+
+## v0.3.9 — Little Bhakti Hero
+
+Approved mascot artwork now appears in the Android launcher, favicon, header, home screen and story completion. Separate maskable icon; stable manifest identity and progress schema. Existing ten stories and all 30 chapters unchanged. Physical Android launcher refresh and voice verification remain device-dependent.

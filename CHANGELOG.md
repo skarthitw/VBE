@@ -53,3 +53,7 @@ All 30 chapters across 10 adventures now share a full, accessible narrative (182
 - Age Differentiation 2.0: ten independent Transform decision cases, 30 deeper chapter questions, 40 further discussion prompts, and sustained optional Transform missions.
 - Wisdom Lab now uses distinct choice scenarios, reflection questions and missions for all three learning levels.
 - Preserved app identity, icon paths, sources, artwork, reading positions, data schema and previous-cache update mechanism.
+
+## v0.3.9 — Little Bhakti Hero
+
+Approved mascot artwork now appears in the Android launcher, favicon, header, home screen and story completion. Separate maskable icon; stable manifest identity and progress schema. Existing ten stories and all 30 chapters unchanged. Physical Android launcher refresh and voice verification remain device-dependent.

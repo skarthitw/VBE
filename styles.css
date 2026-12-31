@@ -32,3 +32,5 @@
 .reflection-list{margin:.6rem 0 0;padding-left:1.25rem}.reflection-list li{margin:.4rem 0;line-height:1.55}
 
 .story-narrative+.story-narrative{margin-top:1em}.story-depth p+p{margin-top:.9em}
+
+.hero .story-hero{background:#fff9ec;min-height:330px}.hero .story-hero img{object-fit:contain;padding:1rem}.brand img{border-radius:12px}.celebration-mascot{display:block;width:88px;height:88px;border-radius:22px;margin:0 auto 1rem}@media(max-width:720px){.hero .story-hero{min-height:250px}}
