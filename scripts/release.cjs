@@ -6,7 +6,7 @@ const curriculum=JSON.parse(fs.readFileSync(path.join(root,"content/curriculum.j
 const stories=JSON.parse(fs.readFileSync(path.join(root,"content/stories.json"),"utf8"));
 const v=pkg.version,versioned=["assets/favicon.png","assets/icon-192.png","assets/icon-512.png","assets/icon-maskable.png","assets/mascot.webp","styles.css","progress.js","stories.js","script.js","content/curriculum.json","content/lessons.json","content/stories.json","bookmarks.js","assets/story-5.webp",...stories.stories.map(s=>"assets/story-"+s.art+".webp"),...stories.stories.flatMap(s=>s.chapters.map(c=>c.image))];
 const files=["index.html","manifest.webmanifest",...versioned];
-const assets=Object.fromEntries(files.map(file=>["./"+file+(versioned.includes(file)?"?v="+v:""),crypto.createHash("sha256").update(fs.readFileSync(path.join(root,file))).digest("hex")]));
+const assets=Object.fromEntries(files.map(file=>["./"+file+(versioned.includes(file)?"?v="+(/assets\/(?:icon-|favicon|mascot)/.test(file)?"0.3.9":v):""),crypto.createHash("sha256").update(fs.readFileSync(path.join(root,file))).digest("hex")]));
 const manifest={appVersion:v,contentVersion:stories.version,exerciseContentVersion:content.version,curriculumVersion:curriculum.version,schemaVersion:require("../progress.js").SCHEMA,assets,mode:"pilot"};
 const output=JSON.stringify(manifest,null,2)+"\n",target=path.join(root,"release.json");
 if(process.argv.includes("--check")){if(fs.readFileSync(target,"utf8")!==output)throw Error("release.json does not match source files; run npm run release:prepare");console.log("PASS: release manifest versions and SHA-256 asset integrity");}

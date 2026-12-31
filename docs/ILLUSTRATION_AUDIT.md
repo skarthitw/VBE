@@ -70,3 +70,7 @@ The original audited 15 chapter images and five covers are unchanged. The follow
 New cover crops use checked chapter art: Gajendra 3, Ambarisha 1, Fruit seller 2, Yashoda 3, Jada Bharata 3. These omit some background and peripheral details but introduce no new narrative scenes. No previous imagery was modified. Total: 30 illustrated chapters, 10 covers, plus the generic hero landscape.
 
 Each new story includes two reading layers, optional fictional choices, a voluntary safe mission, caregiver guidance, and links to the same Vedabase chapters or verses. The young reader layer is an original retelling; specific ritual details are descriptive, not instructions to fast, imitate restraints, or endure danger. Human devotee/educator review remains pending, and visual interpretations should be revised if a reviewer finds a mismatch.
+
+## v0.4.0 new chapter illustration review
+
+The five story sheets were visually reviewed and separated into 15 distinct scene images. Rantideva: meal, sharing with successive visitors (combined scene), water. Nārada: serving sages, hearing, meditation (golden light is symbolic). Kāliya: dangerous Yamunā, Krishna dancing on serpent hoods, wives' prayers. Brāhmaṇas' wives: hungry boys, women carrying food, receiving Krishna's guidance. Parīkṣit: arrival at the hermitage (mistake not depicted), Ganges assembly, Śukadeva teaching. The image captions describe the intended scenes; images are artistic interpretations, not exact documentary depictions. Human editorial review remains pending.

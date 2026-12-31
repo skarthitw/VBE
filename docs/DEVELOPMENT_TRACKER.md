@@ -74,3 +74,7 @@ All 30 chapters across 10 adventures now share a full, accessible narrative (182
 ## v0.3.9 — Little Bhakti Hero
 
 Approved mascot artwork now appears in the Android launcher, favicon, header, home screen and story completion. Separate maskable icon; stable manifest identity and progress schema. Existing ten stories and all 30 chapters unchanged. Physical Android launcher refresh and voice verification remain device-dependent.
+
+## v0.4.0 — Five new devotional adventures
+
+Added Rantideva, Nārada, Kāliya, the brāhmaṇas’ wives and Parīkṣit (15 new chapters, 15 illustrations, 15 distinct age-level decision scenarios, 15 optional missions). All previous ten story records and IDs preserved byte-for-byte at the data-object level. All three reading levels use the complete accessible narrative. New illustrations are generated artistic interpretations; scriptural chapter sources and scene references are attached. Independent human devotional/editorial review remains pending. Mascot artwork and launcher icon version remain v0.3.9; storage schema remains 1.

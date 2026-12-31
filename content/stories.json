@@ -1,5 +1,5 @@
 {
-  "version": "0.3.9",
+  "version": "0.4.0",
   "stories": [
     {
       "id": "dhruva",
@@ -1740,6 +1740,836 @@
       "reflectExtra": "What evidence should matter when choosing someone for a responsibility?",
       "discoverOutcome": "Recognize the value of listening to others.",
       "reflectOutcome": "Make fair judgments based on qualities rather than popularity."
+    },
+    {
+      "id": "rantideva",
+      "title": "Rantideva: The Heart That Makes Room",
+      "value": "Compassion & generosity",
+      "subtitle": "What does it mean to share when we have something precious?",
+      "art": 11,
+      "week": 6,
+      "sources": [
+        {
+          "reference": "SB 9.21",
+          "url": "https://vedabase.io/en/library/sb/9/21/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A king who cared for everyone",
+          "young": "Rantideva was a king whose greatness was not measured only by the things he owned. His heart was devoted to the Supreme Lord. He saw other living beings in relation to the Lord, and he wanted to serve them rather than keep everything for himself. Rantideva gave generously whenever someone needed help. There came a time when he and his family had very little to eat. After an extraordinary period of going without food and water, a meal finally arrived. It included preparations made with ghee, and there was water to drink. Imagine the relief of seeing a meal after such a difficult experience.",
+          "older": "Service in bhakti recognizes the Lord as the center of all relationships.",
+          "discover": "Rantideva was a king whose greatness was not measured only by the things he owned. His heart was devoted to the Supreme Lord. He saw other living beings in relation to the Lord, and he wanted to serve them rather than keep everything for himself.",
+          "image": "assets/chapter-rantideva-1.webp",
+          "imageAlt": "Rantideva and his family sit before a simple meal.",
+          "imageEvidence": [
+            {
+              "reference": "SB 9.21.3-6",
+              "url": "https://vedabase.io/en/library/sb/9/21/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 361,
+          "question": "What was more important to Rantideva than keeping everything?",
+          "discoverQuestion": "What did Rantideva do when a guest arrived?",
+          "transformQuestion": "How is devotional generosity different from seeking recognition?",
+          "immersive": {
+            "story": "Rantideva was a king whose greatness was not measured only by the things he owned. His heart was devoted to the Supreme Lord. He saw other living beings in relation to the Lord, and he wanted to serve them rather than keep everything for himself.\n\nRantideva gave generously whenever someone needed help. There came a time when he and his family had very little to eat. After an extraordinary period of going without food and water, a meal finally arrived. It included preparations made with ghee, and there was water to drink. Imagine the relief of seeing a meal after such a difficult experience.\n\nJust as Rantideva was about to eat, a guest arrived. The visitor was a brahmana. The king saw an opportunity to welcome someone who had come to him. He gave part of the food to his guest.\n\nThis is an extraordinary account of a saintly king, not an instruction for children to go hungry. The fascinating question is what Rantideva valued. Would his concern for others remain strong when he himself had so little? His next visitors would reveal the depth of his compassion.",
+            "reflect": "Rantideva did not treat possessions as the center of his life. His hospitality expressed his understanding that people are connected with the Lord. We can practise generosity while caring for ordinary needs, for example by offering a portion of a meal with the help of our family. His response to the first guest is especially meaningful because the meal had arrived after great difficulty. He welcomed a person rather than seeing only an interruption.",
+            "transform": "His renunciation is inseparable from his devotion, not a competition in suffering. A child can learn the principle without imitating his exceptional circumstances. Responsible sharing takes account of one’s own needs and the needs of those in one’s care. When sharing at home or school, we can ask what would actually help. Generosity begins with awareness of another person's needs, and it grows when guided by Krishna consciousness rather than by a wish to appear impressive."
+          }
+        },
+        {
+          "title": "Visitors at the door",
+          "young": "The first guest received food and left. Now Rantideva could eat the rest of his meal. But before he did, another visitor came. Rantideva understood that this person, too, needed food. He shared what remained. Once more the king prepared to eat. This time a man came with dogs and asked for food. Rantideva did not send the visitors away simply because they were different from the first guest. He offered the remaining food to them. The meal that had been brought for his own family had now been shared with others.",
+          "older": "The successive visitors illustrate compassion across distinctions in social standing.",
+          "discover": "The first guest received food and left. Now Rantideva could eat the rest of his meal. But before he did, another visitor came. Rantideva understood that this person, too, needed food. He shared what remained.",
+          "image": "assets/chapter-rantideva-2.webp",
+          "imageAlt": "Rantideva kindly shares food with visitors.",
+          "imageEvidence": [
+            {
+              "reference": "SB 9.21.7-9",
+              "url": "https://vedabase.io/en/library/sb/9/21/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 362,
+          "question": "Why did the different visitors matter?",
+          "discoverQuestion": "Who else came asking for food?",
+          "transformQuestion": "How can we distinguish equality of spiritual worth from identical treatment in every situation?",
+          "immersive": {
+            "story": "The first guest received food and left. Now Rantideva could eat the rest of his meal. But before he did, another visitor came. Rantideva understood that this person, too, needed food. He shared what remained.\n\nOnce more the king prepared to eat. This time a man came with dogs and asked for food. Rantideva did not send the visitors away simply because they were different from the first guest. He offered the remaining food to them. The meal that had been brought for his own family had now been shared with others.\n\nThere was only a little water left. Water was especially precious to Rantideva because he was very thirsty. Yet another visitor was about to come, and this final meeting would test his compassion in a remarkable way.\n\nNotice how the guests in the story were not all people of the same social position. Rantideva’s hospitality was not reserved for those who might give him praise or an advantage. He responded to their needs. In our own lives, a snack, a helping hand, time spent listening, or a kind word can be a thoughtful gift. We can share safely and with the support of grown-ups.",
+            "reflect": "The changing visitors reveal that Rantideva’s care was not limited to a favored group. He valued the living being rather than rank or appearance. Sharing can be an expression of devotion when we look beyond our own convenience. The arrival of another guest did not cause him to change his devotional attitude. A person's social identity did not determine whether he would respond respectfully.",
+            "transform": "The principle of seeing all beings in relation to the Supreme does not require ignoring practical boundaries. We can care about people and animals while making safe, responsible choices, with adult help when appropriate. A useful distinction is between the intention to serve and the particular resources available. A devotee can remain caring even when the appropriate response is to ask someone else for assistance. The heart's orientation can remain generous without copying an extraordinary act."
+          }
+        },
+        {
+          "title": "A cup of compassion",
+          "young": "When Rantideva was about to drink the little water that remained, a thirsty man arrived. He was treated as an outsider by society. The visitor asked for water, and the king listened. Rantideva’s prayer revealed what was in his heart. He was not looking for extraordinary powers or a comfortable existence for himself. He wanted living beings to be free from distress. He offered the water to the guest.",
+          "older": "Rantideva’s prayer emphasizes relief of suffering over personal material advantage.",
+          "discover": "When Rantideva was about to drink the little water that remained, a thirsty man arrived. He was treated as an outsider by society. The visitor asked for water, and the king listened.",
+          "image": "assets/chapter-rantideva-3.webp",
+          "imageAlt": "Rantideva offers water to a thirsty visitor.",
+          "imageEvidence": [
+            {
+              "reference": "SB 9.21.10-18",
+              "url": "https://vedabase.io/en/library/sb/9/21/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 361,
+          "question": "What did his prayer reveal about his motives?",
+          "discoverQuestion": "What did Rantideva give the thirsty guest?",
+          "transformQuestion": "How can compassion remain sincere without becoming unsafe self-sacrifice?",
+          "immersive": {
+            "story": "When Rantideva was about to drink the little water that remained, a thirsty man arrived. He was treated as an outsider by society. The visitor asked for water, and the king listened.\n\nRantideva’s prayer revealed what was in his heart. He was not looking for extraordinary powers or a comfortable existence for himself. He wanted living beings to be free from distress. He offered the water to the guest.\n\nThe visitors had appeared as part of a divine arrangement that revealed the king’s devotion. The great demigods became manifest before him. Rantideva did not seek material rewards from them. His mind remained fixed on the Supreme Lord.\n\nThe remarkable conclusion is not that everyone must give away their last drink. Rantideva’s circumstances were exceptional. Rather, his story shows how deeply a devotee can care about others because of love for the Lord.\n\nWhen we notice a person who is left out, we need not wait for someone more important to notice them first. We can choose a thoughtful, practical response. Krishna sees sincere service even when it is small. A kind action may be quiet, but it can express a heart that has made room for another person.",
+            "reflect": "His prayer shows the difference between giving for a reward and caring because another living being matters. He sought neither fame nor personal gain. This inspires us toward sincere, sustainable service. He connected compassion to his relationship with the Lord instead of expecting a reward for doing a difficult service. This was the depth of his generosity.",
+            "transform": "Compassion in bhakti is grounded in remembrance of the Lord. It is not self-neglect or a demand that others sacrifice. The ethical application is to act responsibly and generously, including seeking help when someone’s needs exceed what we can provide. Rantideva's encounter with the demigods also reveals that material benefits were not his goal. Having an opportunity to serve was more important than gaining extraordinary powers. We can review our own acts by asking whether we would still do them if nobody praised us."
+          }
+        }
+      ],
+      "pillar": "Relationships",
+      "caregiver": "Teach generosity within healthy limits; children must eat and drink adequately and never imitate the extraordinary fasting described.",
+      "discoverCase": {
+        "prompt": "A classmate forgot a pencil. You have a spare. What could you do?",
+        "choices": [
+          [
+            "Offer the spare.",
+            "A small gift can help someone participate."
+          ],
+          [
+            "Laugh at the classmate.",
+            "This may make them feel worse."
+          ],
+          [
+            "Ask the teacher for a spare if needed.",
+            "You can help without going without your own pencil."
+          ]
+        ],
+        "mission": "Offer one useful spare item with permission.",
+        "reflection": "What makes a gift helpful?",
+        "outcome": "Recognize a safe opportunity to share."
+      },
+      "transformCase": {
+        "prompt": "Your group has a limited budget for a service project. Some want to spend it only on people who will thank them publicly.",
+        "choices": [
+          [
+            "Agree on need-based criteria.",
+            "This places actual needs before recognition."
+          ],
+          [
+            "Choose only publicity.",
+            "Recognition may become more important than service."
+          ],
+          [
+            "Spend without planning.",
+            "Good intentions need responsible planning."
+          ],
+          [
+            "Consult a trusted adult and the recipients.",
+            "Listening helps make assistance appropriate."
+          ]
+        ],
+        "mission": "Plan a small act of service with a trusted adult; do not sacrifice food or water.",
+        "reflection": "How does Rantideva’s motive challenge the desire for praise?",
+        "outcome": "Distinguish service from recognition.",
+        "extraReflections": [
+          "How is devotional generosity different from seeking recognition?",
+          "How can we distinguish equality of spiritual worth from identical treatment in every situation?",
+          "How can compassion remain sincere without becoming unsafe self-sacrifice?"
+        ]
+      },
+      "reflectExtra": "Why did the different visitors matter?",
+      "discoverOutcome": "Recognize a safe opportunity to share.",
+      "reflectOutcome": "Choose sustainable generosity.",
+      "prompt": "A teammate has no materials for a project. You need your own supplies, but have some extras.",
+      "choices": [
+        [
+          "Share spare supplies.",
+          "Generosity can be practical."
+        ],
+        [
+          "Give away everything you need.",
+          "You can help without making yourself unable to participate."
+        ],
+        [
+          "Ignore the problem.",
+          "Your team may miss a chance to work together."
+        ],
+        [
+          "Ask the teacher for shared materials.",
+          "A fair solution supports everyone."
+        ]
+      ],
+      "mission": "Find a practical way to help a peer while keeping your own needs covered.",
+      "reflection": "How can generosity and responsibility work together?"
+    },
+    {
+      "id": "narada",
+      "title": "Nārada: Small Service, Great Transformation",
+      "value": "Association & hearing",
+      "subtitle": "How can the people we spend time with change our interests?",
+      "art": 12,
+      "week": 5,
+      "sources": [
+        {
+          "reference": "SB 1.5",
+          "url": "https://vedabase.io/en/library/sb/1/5/"
+        },
+        {
+          "reference": "SB 1.6",
+          "url": "https://vedabase.io/en/library/sb/1/6/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A boy among sages",
+          "young": "Long before he became known as the great sage Nārada, he had lived as a little boy. His mother worked as a servant. During the rainy season, a group of learned devotees stayed in the place where they lived. The boy was given opportunities to help them. He was young, but he listened carefully and served without demanding attention. The sages were kind to him. They were devoted to the Lord, and their time together offered the boy something more valuable than a worldly reward.",
+          "older": "The chance to serve saintly people is an important beginning of devotional life.",
+          "discover": "Long before he became known as the great sage Nārada, he had lived as a little boy. His mother worked as a servant. During the rainy season, a group of learned devotees stayed in the place where they lived. The boy was given opportunities to help them.",
+          "image": "assets/chapter-narada-1.webp",
+          "imageAlt": "Young Nārada serves saintly visitors during the rainy season.",
+          "imageEvidence": [
+            {
+              "reference": "SB 1.5.23-25",
+              "url": "https://vedabase.io/en/library/sb/1/5/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 361,
+          "question": "What changed as he spent time with the sages?",
+          "discoverQuestion": "Whom did the little boy serve?",
+          "transformQuestion": "How can association shape the things we value?",
+          "immersive": {
+            "story": "Long before he became known as the great sage Nārada, he had lived as a little boy. His mother worked as a servant. During the rainy season, a group of learned devotees stayed in the place where they lived. The boy was given opportunities to help them.\n\nHe was young, but he listened carefully and served without demanding attention. The sages were kind to him. They were devoted to the Lord, and their time together offered the boy something more valuable than a worldly reward.\n\nWith their permission, he received remnants of their meals. The Bhagavatam explains that this association helped purify his heart. Gradually his interests changed. He began to take pleasure in the things that mattered to the devotees.\n\nA child need not have a famous family or an important title to begin devotional life. Nārada’s opportunity began through ordinary service and hearing in the company of saintly people. The little boy did not yet know what his future would be. But a seed of devotion was growing.\n\nFor us, association can begin at home, in a supervised temple program, or while listening to a trusted teacher. A few attentive minutes can be meaningful.",
+            "reflect": "Nārada’s humble service was connected to the mercy of the devotees. It was not a way of earning status. Their kindness made spiritual learning accessible to a young child. His quiet service made space for him to receive the devotees' association. In our own lives, respectful questions and attentive listening can turn a meeting into a learning opportunity.",
+            "transform": "Association shapes our attention and desires over time. In devotional life, sound guidance and repeated hearing encourage remembrance of Krishna. This is different from blindly following anyone who claims authority. The story also challenges assumptions about spiritual privilege. Nārada was a servant's son, yet he received profound mercy through his association. We should not evaluate another child's capacity for devotion by family status, education or outward appearance."
+          }
+        },
+        {
+          "title": "The sound that changed him",
+          "young": "The sages spoke about Krishna and His wonderful activities. The little boy listened to them, and his interest in hearing about the Lord grew stronger. This was not a lesson he was trying to finish quickly. He was developing a taste for what he heard. Throughout their stay, he continued receiving the benefit of their association. The devotees recognized his sincere service and gave him spiritual guidance. His understanding of himself and his relationship with the Lord began to change.",
+          "older": "The boy’s attachment to hearing grew as his heart was purified through association.",
+          "discover": "The sages spoke about Krishna and His wonderful activities. The little boy listened to them, and his interest in hearing about the Lord grew stronger. This was not a lesson he was trying to finish quickly. He was developing a taste for what he heard.",
+          "image": "assets/chapter-narada-2.webp",
+          "imageAlt": "Nārada listens intently to devotees describing Krishna.",
+          "imageEvidence": [
+            {
+              "reference": "SB 1.5.26-31",
+              "url": "https://vedabase.io/en/library/sb/1/5/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 362,
+          "question": "Why was hearing different from simply memorizing facts?",
+          "discoverQuestion": "What did the sages speak about?",
+          "transformQuestion": "What does developing a taste for spiritual hearing mean?",
+          "immersive": {
+            "story": "The sages spoke about Krishna and His wonderful activities. The little boy listened to them, and his interest in hearing about the Lord grew stronger. This was not a lesson he was trying to finish quickly. He was developing a taste for what he heard.\n\nThroughout their stay, he continued receiving the benefit of their association. The devotees recognized his sincere service and gave him spiritual guidance. His understanding of himself and his relationship with the Lord began to change.\n\nLater the time came for the sages to depart. They could not stay with him forever. Yet what they had shared remained with him. Their teachings gave him a direction even after they were gone.\n\nThink about how a wonderful story can stay in your memory long after you close the book. Nārada had received something deeper: hearing the glories of the Lord had awakened devotion. His childhood story shows why hearing is so central to bhakti.\n\nWe can listen to the Bhagavatam with care, ask questions when we do not understand, and remember a meaningful detail later in the day. Every time we return to such hearing, we give attention to the relationship with Krishna that we wish to nourish.",
+            "reflect": "The change in Nārada’s heart came through repeated devotional hearing and the kindness of the sages. He developed attraction rather than merely collecting information. A short passage remembered sincerely can be a valuable beginning. The sages did not simply hand him information and leave. Hearing their devotional conversations over time helped establish a lasting interest that shaped his later choices.",
+            "transform": "Devotional hearing involves attention, receptivity and trustworthy guidance. The goal is not to win a contest over who knows the most verses. Knowledge is meant to support remembrance and loving service. Consider how repeated attention becomes a habit and influences what occupies our mind. Bhakti offers a positive object of attention: the names, qualities and pastimes of Krishna. Choosing uplifting material is not a reason to judge others; it is a way of cultivating one's own remembrance."
+          }
+        },
+        {
+          "title": "A light that stayed with him",
+          "young": "Nārada later faced a heartbreaking change when his mother died. In his account to Vyāsadeva, he explained how he continued his spiritual journey. He traveled through many lands and eventually sat beneath a tree to meditate upon the Lord as he had been taught. While he was absorbed in remembrance, he experienced the Lord’s presence in his heart. His devotion became very intense. Then that vision disappeared, and Nārada longed to see the Lord again.",
+          "older": "The Lord’s message encouraged Nārada to continue his devotion with lasting longing.",
+          "discover": "Nārada later faced a heartbreaking change when his mother died. In his account to Vyāsadeva, he explained how he continued his spiritual journey. He traveled through many lands and eventually sat beneath a tree to meditate upon the Lord as he had been taught.",
+          "image": "assets/chapter-narada-3.webp",
+          "imageAlt": "Nārada meditates peacefully beneath a forest tree.",
+          "imageEvidence": [
+            {
+              "reference": "SB 1.6.15-24",
+              "url": "https://vedabase.io/en/library/sb/1/6/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 361,
+          "question": "Why did he keep serving even without another vision?",
+          "discoverQuestion": "What did Nārada continue doing after the vision ended?",
+          "transformQuestion": "How does Nārada’s longing differ from demanding a spiritual experience?",
+          "immersive": {
+            "story": "Nārada later faced a heartbreaking change when his mother died. In his account to Vyāsadeva, he explained how he continued his spiritual journey. He traveled through many lands and eventually sat beneath a tree to meditate upon the Lord as he had been taught.\n\nWhile he was absorbed in remembrance, he experienced the Lord’s presence in his heart. His devotion became very intense. Then that vision disappeared, and Nārada longed to see the Lord again.\n\nThe Lord instructed him that he would not see Him again in that lifetime, but that the experience would strengthen his desire for devotional service. Nārada continued remembering and chanting the Lord’s glories. His dedication did not depend on seeing another extraordinary vision whenever he wished.\n\nIn time he became the great devotee Nārada, who travels and shares devotion to the Supreme Lord. The servant boy’s association with sages had opened a remarkable spiritual journey.\n\nThis is a sacred account of an exceptional life. Children who experience loss should receive loving care and protection from trusted adults. We can learn from Nārada by remembering Krishna, hearing with our family, and continuing simple devotional practices even on days when they feel ordinary.",
+            "reflect": "Nārada’s longing encouraged him to continue devotional service. The Lord was not an object he could make appear on demand. His experience points to steady remembrance and dependence on mercy. His devotional journey continued even when the direct vision had ended. This helps us remember that a day without extraordinary feelings is not a wasted day of practice.",
+            "transform": "This episode distinguishes devotional sincerity from the pursuit of unusual experiences. Grief deserves compassionate support; spiritual practice can accompany that support. We need not expect visions or compare our experiences with those of Nārada. We can value steady hearing whether it feels vivid or quiet. An experience may encourage us, but Krishna is not measured by the intensity of our emotions. A trusted mentor can help us understand this difference, especially when enthusiasm fluctuates or life becomes difficult."
+          },
+          "imageNote": "Golden light symbolically represents devotional remembrance; the scene is an artistic interpretation."
+        }
+      ],
+      "pillar": "Spiritual practices",
+      "caregiver": "Discuss the influence of association and grief sensitively. Nārada’s unusual journey is not advice for a child to travel alone.",
+      "discoverCase": {
+        "prompt": "Your family offers to read a Krishna story with you. You also want to play.",
+        "choices": [
+          [
+            "Listen for a few minutes together.",
+            "You can enjoy a story and still have time to play."
+          ],
+          [
+            "Make fun of the story.",
+            "This may hurt someone who wants to share it."
+          ],
+          [
+            "Ask to choose the time.",
+            "A plan can help you listen with attention."
+          ]
+        ],
+        "mission": "Listen to one short pastime with a trusted adult.",
+        "reflection": "What did you enjoy hearing?",
+        "outcome": "Recognize a chance for devotional hearing."
+      },
+      "transformCase": {
+        "prompt": "A group you admire makes fun of people who take spiritual practice seriously; another group encourages you to learn but pressures you to agree with everything.",
+        "choices": [
+          [
+            "Seek a trustworthy, respectful mentor.",
+            "Good guidance makes room for sincere questions."
+          ],
+          [
+            "Agree with either group to fit in.",
+            "Approval is not the same as understanding."
+          ],
+          [
+            "Reject all friendship.",
+            "Healthy friendships can support growth."
+          ],
+          [
+            "State your values respectfully and choose your company.",
+            "You can preserve convictions and respect others."
+          ]
+        ],
+        "mission": "Review one spiritual source with a trusted mentor and ask a genuine question.",
+        "reflection": "How can discernment and devotional association support each other?",
+        "outcome": "Choose trustworthy, respectful influences.",
+        "extraReflections": [
+          "How can association shape the things we value?",
+          "What does developing a taste for spiritual hearing mean?",
+          "How does Nārada’s longing differ from demanding a spiritual experience?"
+        ]
+      },
+      "reflectExtra": "Why was hearing different from simply memorizing facts?",
+      "discoverOutcome": "Recognize a chance for devotional hearing.",
+      "reflectOutcome": "Choose association and attention thoughtfully.",
+      "prompt": "Friends share funny videos during a quiet reading activity, and you want to hear the story.",
+      "choices": [
+        [
+          "Put the videos aside for now.",
+          "You choose what receives your attention."
+        ],
+        [
+          "Mock your friends.",
+          "You can choose differently without insulting others."
+        ],
+        [
+          "Ask to watch later.",
+          "You can protect time for both activities."
+        ],
+        [
+          "Invite a friend to listen if interested.",
+          "An invitation respects their choice."
+        ]
+      ],
+      "mission": "Choose five minutes of attentive devotional hearing today.",
+      "reflection": "What makes good association helpful?"
+    },
+    {
+      "id": "kaliya",
+      "title": "Kāliya: From Poison to Peace",
+      "value": "Humility & transformation",
+      "subtitle": "How can correction lead to a new beginning?",
+      "art": 13,
+      "week": 8,
+      "sources": [
+        {
+          "reference": "SB 10.16",
+          "url": "https://vedabase.io/en/library/sb/10/16/"
+        },
+        {
+          "reference": "SB 10.17",
+          "url": "https://vedabase.io/en/library/sb/10/17/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "The troubled Yamunā",
+          "young": "The beautiful Yamunā River flowed through the land of Vṛndāvana. Yet a part of its waters had become dangerous because a powerful serpent named Kāliya lived there. His poison had contaminated the water and affected life around it. Krishna knew what was happening. He went to the riverbank, climbed a kadamba tree and jumped into the water. This was not an ordinary child attempting a dangerous rescue. Krishna is the Supreme Lord, and His extraordinary activities are never instructions for us to copy.",
+          "older": "The welfare of Vṛndāvana’s residents and animals is central to Krishna’s intervention.",
+          "discover": "The beautiful Yamunā River flowed through the land of Vṛndāvana. Yet a part of its waters had become dangerous because a powerful serpent named Kāliya lived there. His poison had contaminated the water and affected life around it.",
+          "image": "assets/chapter-kaliya-1.webp",
+          "imageAlt": "Cowherds and cows stand near the polluted Yamunā.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.16.3-10",
+              "url": "https://vedabase.io/en/library/sb/10/16/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 496,
+          "question": "How did Balarāma protect the residents?",
+          "discoverQuestion": "What made the river dangerous?",
+          "transformQuestion": "How can one person’s harmful actions affect a wider community?",
+          "immersive": {
+            "story": "The beautiful Yamunā River flowed through the land of Vṛndāvana. Yet a part of its waters had become dangerous because a powerful serpent named Kāliya lived there. His poison had contaminated the water and affected life around it.\n\nKrishna knew what was happening. He went to the riverbank, climbed a kadamba tree and jumped into the water. This was not an ordinary child attempting a dangerous rescue. Krishna is the Supreme Lord, and His extraordinary activities are never instructions for us to copy.\n\nThe serpent was disturbed by Krishna’s presence. He came toward Him and wrapped Him in his powerful coils. The cowherd boys were deeply upset when they saw their beloved friend in such a situation.\n\nWord of danger was not the only thing that drew the people of Vṛndāvana to the river. Unusual signs appeared, and they followed the tracks of Krishna’s feet until they reached the water. There they saw the serpent holding Him.\n\nFor the residents, Krishna was more precious than anything else. Their affection was revealed by their distress. Balarāma knew Krishna’s power and prevented them from entering the dangerous water. What would Krishna now do?",
+            "reflect": "The danger to the river affected not only Kāliya but many other living beings. Krishna’s intervention shows His care for Vṛndāvana, while Balarāma’s action protects the residents. We should seek adult help near dangerous water. The cowherd community's concern shows that the Lord was central to their lives. Their love for Him was much stronger than an ordinary interest in witnessing an unusual event.",
+            "transform": "Kāliya’s presence represents the real consequences harmful behavior can have beyond the person causing it. The divine solution in the pastime is extraordinary; ordinary children should respond to danger by moving away and asking responsible adults for assistance. A modern application is to notice when a behavior harms a shared environment, friendship or group. The right response includes protecting those affected and obtaining help, rather than assuming that courage means facing every danger by ourselves."
+          },
+          "imageNote": "The illustration represents the danger near the Yamunā before Krishna enters the water."
+        },
+        {
+          "title": "Krishna’s wondrous dance",
+          "young": "The residents of Vṛndāvana were worried because Krishna was still held by Kāliya. Seeing their distress, Krishna expanded His body. The serpent could no longer hold Him and had to loosen his coils. Krishna then climbed onto the serpent’s many heads. In a wonderful display, He began to dance. The serpent tried to lift his hoods, but wherever he raised one, Krishna danced upon it. The great serpent who had frightened others was unable to overcome the Lord.",
+          "older": "The Supreme Lord’s playful dance revealed His power over the serpent’s resistance.",
+          "discover": "The residents of Vṛndāvana were worried because Krishna was still held by Kāliya. Seeing their distress, Krishna expanded His body. The serpent could no longer hold Him and had to loosen his coils.",
+          "image": "assets/chapter-kaliya-2.webp",
+          "imageAlt": "Krishna dances gracefully on the serpent’s hoods.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.16.22-30",
+              "url": "https://vedabase.io/en/library/sb/10/16/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 496,
+          "question": "Why was Kāliya unable to continue resisting?",
+          "discoverQuestion": "What happened when Krishna danced?",
+          "transformQuestion": "Why is divine chastisement not permission for us to punish others?",
+          "immersive": {
+            "story": "The residents of Vṛndāvana were worried because Krishna was still held by Kāliya. Seeing their distress, Krishna expanded His body. The serpent could no longer hold Him and had to loosen his coils.\n\nKrishna then climbed onto the serpent’s many heads. In a wonderful display, He began to dance. The serpent tried to lift his hoods, but wherever he raised one, Krishna danced upon it. The great serpent who had frightened others was unable to overcome the Lord.\n\nThe heavenly beings celebrated the Lord’s extraordinary activity. The people of Vṛndāvana had been distressed, but the appearance of Krishna dancing on Kāliya revealed His incomparable power.\n\nGradually Kāliya became exhausted. He began to recognize that the beautiful young cowherd was not an ordinary opponent. Krishna was the Supreme Lord, and Kāliya could not continue resisting Him.\n\nThis is a divine pastime of correction, not an example of physical punishment for children to imitate. The story invites us to consider what happens when pride makes a person refuse to acknowledge the harm they cause. Kāliya’s struggle was nearing an end, but the mercy that followed would make this episode even more remarkable.",
+            "reflect": "The serpent had caused harm and resisted the Lord. Krishna’s victory made Kāliya’s position clear. The narrative moves toward surrender and correction rather than glorifying violence. Kāliya's apparent power could not overcome Krishna. The Lord revealed His strength while also responding to the distress of those who loved Him.",
+            "transform": "The Lord’s chastisement in this exceptional pastime should not be confused with human retaliation. In ordinary life, accountability should be fair, safe and guided by responsible adults. A person can acknowledge harm and change without being humiliated. Pride can make a person defend an action after its harmful consequences are clear. A wiser response is to pause, recognize what went wrong and become willing to listen. In bhakti, acknowledging dependence on the Lord is a form of strength rather than defeat."
+          }
+        },
+        {
+          "title": "A chance to begin again",
+          "young": "Kāliya’s wives saw that their husband was exhausted. They came before Krishna and offered prayers. They recognized that Kāliya had acted wrongly. Rather than demand that Krishna overlook his behavior, they asked for mercy. Their prayers expressed wonder at the blessing Kāliya had received through contact with Krishna’s lotus feet. Kāliya himself also acknowledged his nature and took shelter of the Lord.",
+          "older": "The marks of Krishna’s feet assured Kāliya that Garuḍa would not harm him.",
+          "discover": "Kāliya’s wives saw that their husband was exhausted. They came before Krishna and offered prayers. They recognized that Kāliya had acted wrongly. Rather than demand that Krishna overlook his behavior, they asked for mercy.",
+          "image": "assets/chapter-kaliya-3.webp",
+          "imageAlt": "Kāliya’s wives offer prayers as Krishna shows mercy.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.16.33-60",
+              "url": "https://vedabase.io/en/library/sb/10/16/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 496,
+          "question": "Why was mercy not the same as ignoring harm?",
+          "discoverQuestion": "Where did Krishna send Kāliya?",
+          "transformQuestion": "How can accountability and mercy support a genuine change?",
+          "immersive": {
+            "story": "Kāliya’s wives saw that their husband was exhausted. They came before Krishna and offered prayers. They recognized that Kāliya had acted wrongly. Rather than demand that Krishna overlook his behavior, they asked for mercy.\n\nTheir prayers expressed wonder at the blessing Kāliya had received through contact with Krishna’s lotus feet. Kāliya himself also acknowledged his nature and took shelter of the Lord.\n\nKrishna did not allow him to remain in the river and continue causing harm. He instructed Kāliya to leave the Yamunā with his family and go to the ocean. Krishna assured him of protection from Garuḍa because the marks of His feet would be upon his heads.\n\nKāliya accepted the instruction and departed. The residents and animals of Vṛndāvana could again enjoy the river without the serpent’s poisonous presence. The pastime had begun with a dangerous place and ended with the Lord’s correction and mercy.\n\nForgiveness here did not mean permitting the same harm to continue. The serpent was given a new direction. In our own lives, when we make a mistake, we can acknowledge what happened, take steps to repair it, and ask for guidance to act differently next time.",
+            "reflect": "The wives recognized the wrong while praying for mercy. Krishna’s instruction ended the danger to the community and gave Kāliya a way forward. A sincere apology should be connected to a change in behavior. His departure removed the danger instead of merely promising better behavior while remaining in the same place. That practical change was important to the resolution.",
+            "transform": "Mercy and accountability can work together. Kāliya was not permitted to continue polluting the river, yet the Lord protected him. In everyday situations, forgiveness does not require a child to return to an unsafe relationship. Think of trust as something supported by actions over time. A promise to change is meaningful when the circumstances and conduct that caused harm are addressed. The lesson from Kāliya is hopeful, but it respects the needs of those affected as well as the person receiving mercy."
+          }
+        }
+      ],
+      "pillar": "Emotional intelligence",
+      "caregiver": "Never enter unsafe water or approach snakes. Distinguish divine protection from ordinary safety and forgiveness from accepting harm.",
+      "discoverCase": {
+        "prompt": "You spilled water on a friend’s drawing by accident.",
+        "choices": [
+          [
+            "Tell your friend and offer help.",
+            "Honesty can start repairing the mistake."
+          ],
+          [
+            "Hide the drawing.",
+            "Hiding may make the problem worse."
+          ],
+          [
+            "Ask a teacher to help.",
+            "An adult can help you find a fair solution."
+          ]
+        ],
+        "mission": "Repair one small mistake safely today.",
+        "reflection": "What can you do after making a mistake?",
+        "outcome": "Recognize repair after mistakes."
+      },
+      "transformCase": {
+        "prompt": "A club member repeatedly breaks the rules and apologizes each time. Others disagree about whether to trust them.",
+        "choices": [
+          [
+            "Set fair boundaries and allow supervised improvement.",
+            "Mercy can coexist with safety."
+          ],
+          [
+            "Ignore every repeated problem.",
+            "This may allow harm to continue."
+          ],
+          [
+            "Publicly shame the person.",
+            "Humiliation does not create fair accountability."
+          ],
+          [
+            "Ask a trusted leader to guide a repair plan.",
+            "A responsible process can protect everyone."
+          ]
+        ],
+        "mission": "Privately plan how to change one recurring unhelpful habit.",
+        "reflection": "How does Krishna’s mercy to Kāliya differ from letting harm continue?",
+        "outcome": "Balance compassion and accountability.",
+        "extraReflections": [
+          "How can one person’s harmful actions affect a wider community?",
+          "Why is divine chastisement not permission for us to punish others?",
+          "How can accountability and mercy support a genuine change?"
+        ]
+      },
+      "reflectExtra": "Why was Kāliya unable to continue resisting?",
+      "discoverOutcome": "Recognize repair after mistakes.",
+      "reflectOutcome": "Practice accountable change.",
+      "prompt": "You said something hurtful in a group chat and now know it upset someone.",
+      "choices": [
+        [
+          "Apologize and stop repeating it.",
+          "Your action supports your apology."
+        ],
+        [
+          "Say it was only a joke.",
+          "This can dismiss the other person’s feelings."
+        ],
+        [
+          "Delete it and pretend nothing happened.",
+          "Deleting alone may not repair hurt."
+        ],
+        [
+          "Ask a trusted adult for advice.",
+          "Support can help you respond safely."
+        ]
+      ],
+      "mission": "Think of a respectful way to repair one mistake; ask for adult help if needed.",
+      "reflection": "Why is changing behavior important?"
+    },
+    {
+      "id": "wives",
+      "title": "The Brāhmaṇas’ Wives: A Gift from the Heart",
+      "value": "Loving service",
+      "subtitle": "What makes an offering truly meaningful?",
+      "art": 14,
+      "week": 6,
+      "sources": [
+        {
+          "reference": "SB 10.23",
+          "url": "https://vedabase.io/en/library/sb/10/23/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Hungry friends in the forest",
+          "young": "One day Krishna and Balarāma were with Their cowherd friends in the forest. The boys became hungry and asked the two brothers to help them find food. Krishna knew that some brāhmaṇas nearby were performing a sacrifice. He sent His friends to ask those men for something to eat. The boys went politely and explained that Krishna and Balarāma were nearby. They asked for food on Their behalf.",
+          "older": "The request provided the brāhmaṇas an opportunity to recognize and serve Krishna.",
+          "discover": "One day Krishna and Balarāma were with Their cowherd friends in the forest. The boys became hungry and asked the two brothers to help them find food. Krishna knew that some brāhmaṇas nearby were performing a sacrifice.",
+          "image": "assets/chapter-wives-1.webp",
+          "imageAlt": "Krishna and Balarāma sit among cowherd friends.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.23.1-13",
+              "url": "https://vedabase.io/en/library/sb/10/23/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 496,
+          "question": "Why did the boys return disappointed?",
+          "discoverQuestion": "Who asked Krishna for food?",
+          "transformQuestion": "What can happen when we forget the purpose of a religious activity?",
+          "immersive": {
+            "story": "One day Krishna and Balarāma were with Their cowherd friends in the forest. The boys became hungry and asked the two brothers to help them find food. Krishna knew that some brāhmaṇas nearby were performing a sacrifice.\n\nHe sent His friends to ask those men for something to eat. The boys went politely and explained that Krishna and Balarāma were nearby. They asked for food on Their behalf.\n\nThe brāhmaṇas were occupied with their sacrificial activities. They did not respond to the cowherd boys’ request. The disappointed boys returned to Krishna and Balarāma.\n\nKrishna did not leave His friends without direction. He sent them again, this time to speak with the wives of the brāhmaṇas. He knew that these women had developed deep affection for Him through hearing of His glories.\n\nThe same request was about to receive a very different response. Would the wives recognize an opportunity to serve the Lord?\n\nThe story helps us notice how easy it can be to become absorbed in completing a task and miss the person standing in front of us. Knowledge and activity are valuable, but in devotional life they are meant to help us remember and serve Krishna.",
+            "reflect": "The cowherd boys approached respectfully. The brāhmaṇas were engaged in ritual but overlooked the request connected to the Lord. The episode asks us to consider the purpose of devotional activities. The men had learned sacred procedures, yet their attention did not reach the Lord who was the purpose of sacrifice. The request made that gap visible.",
+            "transform": "The Bhagavatam contrasts ritual expertise without recognition of Krishna with the sincere affection of the wives. This does not reject sacred practices; it emphasizes their ultimate purpose of pleasing the Supreme Lord. Knowledge and external practices are useful when they are connected to the Lord. The episode encourages us to ask what our devotional learning is meant to accomplish: increasing pride, or increasing our willingness to serve? Humility helps us notice opportunities we might otherwise overlook."
+          }
+        },
+        {
+          "title": "Baskets filled with love",
+          "young": "The brāhmaṇas’ wives heard that Krishna and Balarāma were nearby. The news delighted them. They had already heard of Krishna’s qualities, and their hearts had become attached to Him. They gathered many kinds of prepared food and set out to see the Lord. Although relatives tried to stop them, their desire to meet Krishna was very strong. They arrived where Krishna and Balarāma were with the cowherd boys.",
+          "older": "Their affection had already developed through hearing about the Lord’s qualities.",
+          "discover": "The brāhmaṇas’ wives heard that Krishna and Balarāma were nearby. The news delighted them. They had already heard of Krishna’s qualities, and their hearts had become attached to Him.",
+          "image": "assets/chapter-wives-2.webp",
+          "imageAlt": "Women carry prepared vegetarian food toward Krishna.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.23.14-24",
+              "url": "https://vedabase.io/en/library/sb/10/23/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 496,
+          "question": "How had hearing about Krishna affected them?",
+          "discoverQuestion": "What did the women bring?",
+          "transformQuestion": "Why is love more important than the cost of an offering?",
+          "immersive": {
+            "story": "The brāhmaṇas’ wives heard that Krishna and Balarāma were nearby. The news delighted them. They had already heard of Krishna’s qualities, and their hearts had become attached to Him.\n\nThey gathered many kinds of prepared food and set out to see the Lord. Although relatives tried to stop them, their desire to meet Krishna was very strong. They arrived where Krishna and Balarāma were with the cowherd boys.\n\nThe women had long heard about Krishna. Now they could see the beautiful Lord they had been remembering. The food they brought was not merely a collection of delicious dishes. It expressed the affection that had developed in their hearts through hearing.\n\nKrishna welcomed them kindly. Their eagerness to serve Him was the very reason He had sent the boys to them.\n\nFor children, the practical lesson is not to leave home against safety guidance. We can express our affection for Krishna in simple and supervised ways: helping to prepare an offering, arranging flowers, singing a devotional song, or listening to His pastimes with the family. What makes these acts meaningful is sincere devotion, not the size or cost of the gift.",
+            "reflect": "The wives’ eagerness came from hearing about Krishna before meeting Him. Their offerings expressed an existing devotional relationship. We can cultivate remembrance through small, sincere services. The wives had heard about Krishna before they saw Him. Their loving response therefore did not appear out of nowhere; it grew from the remembrance already present in their hearts.",
+            "transform": "The episode illustrates how hearing awakens attachment to the Lord. A devotional offering is not a transaction to purchase a reward. Children should carry out offerings and temple activities with appropriate caregiver guidance. The distinction between the item and the intention can help us approach devotional offerings thoughtfully. Preparation, cleanliness and care matter, but comparison with other people's gifts can distract us from the recipient. We can offer according to our ability, with gratitude and without demanding attention."
+          }
+        },
+        {
+          "title": "A lesson that went home",
+          "young": "After welcoming the women, Krishna explained a profound lesson. They need not remain physically near Him to deepen their devotion. Hearing, chanting and remembering Him were also powerful ways to develop loving service. He instructed them to return home and attend to their duties. Their hearts were attached to Krishna, and His instructions gave them a way to continue their devotion in ordinary life.",
+          "older": "Krishna taught them that hearing and remembrance could sustain their devotion at home.",
+          "discover": "After welcoming the women, Krishna explained a profound lesson. They need not remain physically near Him to deepen their devotion. Hearing, chanting and remembering Him were also powerful ways to develop loving service.",
+          "image": "assets/chapter-wives-3.webp",
+          "imageAlt": "Krishna compassionately speaks to the women in the forest.",
+          "imageEvidence": [
+            {
+              "reference": "SB 10.23.25-52",
+              "url": "https://vedabase.io/en/library/sb/10/23/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 496,
+          "question": "What did their husbands understand afterwards?",
+          "discoverQuestion": "What did Krishna ask the women to do?",
+          "transformQuestion": "How can ordinary duties become connected with devotion?",
+          "immersive": {
+            "story": "After welcoming the women, Krishna explained a profound lesson. They need not remain physically near Him to deepen their devotion. Hearing, chanting and remembering Him were also powerful ways to develop loving service.\n\nHe instructed them to return home and attend to their duties. Their hearts were attached to Krishna, and His instructions gave them a way to continue their devotion in ordinary life.\n\nWhen the husbands understood what had happened, they felt regret. Their wives had recognized Krishna and responded lovingly, while they themselves had failed to respond to His request. The brāhmaṇas began to understand their own mistake.\n\nThe Lord could have provided food to His friends in any way He wished. His request had given both groups an opportunity to serve and learn. The wives responded with devotion, and the husbands received a lesson in humility.\n\nWe may think that spiritual life happens only in a special place or during a special event. This pastime reminds us that Krishna can be remembered in our everyday responsibilities. A child can do schoolwork honestly, help at home, and hear or chant with attention. The Lord’s relationship with His devotee does not end when the devotee leaves a temple or finishes a story.",
+            "reflect": "Krishna’s instruction connected remembrance with daily responsibilities. The husbands’ remorse demonstrates that knowledge should lead to devotion and humility. The wives’ dedication was not measured by physical proximity alone. The husbands could learn from the sincere devotion of the women even though they themselves held specialized religious knowledge. The episode therefore offers a powerful lesson in humility.",
+            "transform": "The Lord’s guidance shows that devotional attachment can transform ordinary duties. It also challenges the idea that spiritual standing depends only on status or recognition. Sincere remembrance and service remain central. Maintaining remembrance in ordinary duties requires intention. A daily practice of hearing, chanting or offering a simple task can help connect our activities with Krishna. Such practice need not compete with school, family life or rest; it can give a devotional purpose to responsible routines."
+          }
+        }
+      ],
+      "pillar": "Spiritual practices",
+      "caregiver": "Discuss hearing and loving service. Do not frame the episode as permission to leave home without safety or to disregard caregivers.",
+      "discoverCase": {
+        "prompt": "You want to help prepare an offering at home.",
+        "choices": [
+          [
+            "Ask a grown-up for a safe task.",
+            "Even a small task can be loving service."
+          ],
+          [
+            "Demand to do the hardest task.",
+            "You do not need a difficult task to show love."
+          ],
+          [
+            "Set the flowers with permission.",
+            "A thoughtful contribution matters."
+          ]
+        ],
+        "mission": "With permission, help with one safe devotional task.",
+        "reflection": "What makes a small offering special?",
+        "outcome": "Offer a small act with love."
+      },
+      "transformCase": {
+        "prompt": "Two volunteers compete over who made the most impressive offering; a quiet volunteer completed necessary work.",
+        "choices": [
+          [
+            "Thank everyone for sincere service.",
+            "Recognition should not define worth."
+          ],
+          [
+            "Reward only the most expensive offering.",
+            "Cost is not a measure of devotion."
+          ],
+          [
+            "Dismiss organized preparation.",
+            "Careful preparation can also be service."
+          ],
+          [
+            "Reflect on the purpose and improve cooperation.",
+            "A shared devotional aim can reduce comparison."
+          ]
+        ],
+        "mission": "Offer one useful service privately, without seeking praise.",
+        "reflection": "What was the essential difference between the responses to Krishna’s request?",
+        "outcome": "Value devotion above display.",
+        "extraReflections": [
+          "What can happen when we forget the purpose of a religious activity?",
+          "Why is love more important than the cost of an offering?",
+          "How can ordinary duties become connected with devotion?"
+        ]
+      },
+      "reflectExtra": "How had hearing about Krishna affected them?",
+      "discoverOutcome": "Offer a small act with love.",
+      "reflectOutcome": "Connect service and attention to others.",
+      "prompt": "You are preparing a temple event and notice a younger child who needs help finding their group.",
+      "choices": [
+        [
+          "Ask a responsible adult to guide them.",
+          "Care can be part of service."
+        ],
+        [
+          "Ignore them because decorations matter most.",
+          "We can miss opportunities by focusing on tasks alone."
+        ],
+        [
+          "Leave without telling your team.",
+          "Coordination keeps everyone safe."
+        ],
+        [
+          "Tell your team and help appropriately.",
+          "You can serve both responsibilities."
+        ]
+      ],
+      "mission": "Complete a small responsibility while looking for a safe way to be kind.",
+      "reflection": "How can we remember the purpose of our service?"
+    },
+    {
+      "id": "pariksit",
+      "title": "Parīkṣit: Choosing What Truly Matters",
+      "value": "Accountability & priorities",
+      "subtitle": "Can admitting a mistake lead to a wiser choice?",
+      "art": 15,
+      "week": 9,
+      "sources": [
+        {
+          "reference": "SB 1.18",
+          "url": "https://vedabase.io/en/library/sb/1/18/"
+        },
+        {
+          "reference": "SB 1.19",
+          "url": "https://vedabase.io/en/library/sb/1/19/"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "A king’s moment of anger",
+          "young": "King Parīkṣit was a descendant of the Pāṇḍavas and a devotee of Krishna. During a forest journey he became very tired, hungry and thirsty. He came to the hermitage of the sage Śamīka and hoped to receive water. The sage was absorbed in profound meditation. He did not respond to the king’s arrival. Parīkṣit misunderstood the situation and became angry. In that moment he acted disrespectfully toward the sage, placing a dead snake upon his shoulders, and then left.",
+          "older": "The sage’s absorption in meditation was not intended as an insult to the king.",
+          "discover": "King Parīkṣit was a descendant of the Pāṇḍavas and a devotee of Krishna. During a forest journey he became very tired, hungry and thirsty. He came to the hermitage of the sage Śamīka and hoped to receive water.",
+          "image": "assets/chapter-pariksit-1.webp",
+          "imageAlt": "King Parīkṣit visits a meditating sage in a forest hermitage.",
+          "imageEvidence": [
+            {
+              "reference": "SB 1.18.24-29",
+              "url": "https://vedabase.io/en/library/sb/1/18/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 361,
+          "question": "What misunderstanding led to his mistake?",
+          "discoverQuestion": "Why was the king upset?",
+          "transformQuestion": "How do the responses of Parīkṣit and Śṛṅgi illustrate the need for self-control?",
+          "immersive": {
+            "story": "King Parīkṣit was a descendant of the Pāṇḍavas and a devotee of Krishna. During a forest journey he became very tired, hungry and thirsty. He came to the hermitage of the sage Śamīka and hoped to receive water.\n\nThe sage was absorbed in profound meditation. He did not respond to the king’s arrival. Parīkṣit misunderstood the situation and became angry. In that moment he acted disrespectfully toward the sage, placing a dead snake upon his shoulders, and then left.\n\nThis was not the usual character of the king. A person who normally acts responsibly can still make a mistake when their attention is overcome by frustration. The sage had not intended to insult him.\n\nWhen the sage’s young son Śṛṅgi learned what had happened, he became angry and pronounced a powerful curse. The sage was unhappy when he heard of his son’s response. He understood that the king’s mistake did not justify such a severe consequence.\n\nThe episode gives us two moments of anger to reflect upon. Before treating someone’s silence as disrespect, we can pause and ask whether there might be another explanation. Before responding to wrongdoing, we can seek a fair and safe solution.",
+            "reflect": "Parīkṣit was uncomfortable and misunderstood the sage’s silence. Śṛṅgi also responded in anger. The narrative distinguishes recognizing wrongdoing from reacting disproportionately. Hunger and tiredness can make patience more difficult, yet they do not turn an unkind action into a right one. Recognizing this distinction helps us respond with honesty.",
+            "transform": "This episode illustrates that status and good intentions do not make a person immune to error. The sage’s response invites us toward proportionate accountability, self-control and discernment rather than impulsive retaliation. The sage's dissatisfaction with his son's curse illustrates the need for proportionate responses. If an unfair action happens, it is important to seek help and a fair solution rather than trying to increase the other person's suffering. Self-control is part of both justice and compassion."
+          },
+          "imageNote": "The illustration represents the king’s arrival at the sage’s hermitage; the disrespectful act is not depicted."
+        },
+        {
+          "title": "A different use of time",
+          "young": "On his way home, Parīkṣit reflected upon what he had done. He recognized that his disrespectful behavior had been wrong. He did not try to excuse himself by pointing only to his hunger and thirst. Then he received news of the curse. He understood that the time remaining in his earthly life would be very short. Instead of using his royal authority to seek revenge, he turned his attention toward the Supreme Lord.",
+          "older": "The king repented before receiving news of the curse, demonstrating accountability.",
+          "discover": "On his way home, Parīkṣit reflected upon what he had done. He recognized that his disrespectful behavior had been wrong. He did not try to excuse himself by pointing only to his hunger and thirst.",
+          "image": "assets/chapter-pariksit-2.webp",
+          "imageAlt": "Parīkṣit sits by the Ganges among gathered sages.",
+          "imageEvidence": [
+            {
+              "reference": "SB 1.19.1-8",
+              "url": "https://vedabase.io/en/library/sb/1/19/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 362,
+          "question": "How did he respond to his mistake?",
+          "discoverQuestion": "Where did Parīkṣit go to hear from the sages?",
+          "transformQuestion": "What does accepting responsibility mean without becoming trapped in guilt?",
+          "immersive": {
+            "story": "On his way home, Parīkṣit reflected upon what he had done. He recognized that his disrespectful behavior had been wrong. He did not try to excuse himself by pointing only to his hunger and thirst.\n\nThen he received news of the curse. He understood that the time remaining in his earthly life would be very short. Instead of using his royal authority to seek revenge, he turned his attention toward the Supreme Lord.\n\nThe king went to the bank of the sacred Ganges. Great sages learned of his decision and gathered there. Parīkṣit respectfully welcomed them. He wanted to learn what was most important for a person to do.\n\nThe king’s circumstances were extraordinary. His decision to leave worldly duties and fast is not a practice for children to imitate. The devotional lesson concerns the direction of his heart: he chose to use a difficult situation as an opportunity to hear about Krishna.\n\nWe do not have to wait for a crisis to make good use of time. We can give attention to our responsibilities, spend time with people who care for us, hear about the Lord, and repair mistakes while we have opportunities to do so. A few meaningful moments today can shape the way we live.",
+            "reflect": "The king accepted responsibility and sought spiritual guidance. His response was not an attempt to hide the mistake or punish someone else. We can begin with ordinary repentance, constructive repair and thoughtful use of time. He had already recognized his mistake before the news of the curse arrived. His repentance was not simply a response to being exposed or punished by someone else.",
+            "transform": "Parīkṣit’s choice arose in extraordinary circumstances. A child’s priorities include health, learning, play, supportive relationships and age-appropriate spiritual practice. The lesson is not to neglect these, but to make room for what has enduring value. Acknowledging a mistake can be the beginning of repair, not a permanent judgment of one's worth. In ordinary life we can apologize, learn what led to the mistake and seek guidance for a better response. Devotional remembrance can support our effort to become more responsible."
+          }
+        },
+        {
+          "title": "The best question",
+          "young": "Many distinguished sages were gathered near Parīkṣit when Śukadeva Gosvāmī arrived. He was a young, spiritually realized teacher. The great assembly recognized his extraordinary knowledge and honored him. Parīkṣit welcomed Śukadeva with great respect. Although he had been a powerful ruler, he now took the position of a student. He wished to know the essential duty of a person, particularly someone whose life was nearing its end.",
+          "older": "The Bhagavatam conversation arose from the king’s sincere inquiry before Śukadeva.",
+          "discover": "Many distinguished sages were gathered near Parīkṣit when Śukadeva Gosvāmī arrived. He was a young, spiritually realized teacher. The great assembly recognized his extraordinary knowledge and honored him.",
+          "image": "assets/chapter-pariksit-3.webp",
+          "imageAlt": "Śukadeva Gosvāmī speaks to Parīkṣit beside the Ganges.",
+          "imageEvidence": [
+            {
+              "reference": "SB 1.19.25-40",
+              "url": "https://vedabase.io/en/library/sb/1/19/"
+            }
+          ],
+          "imageWidth": 1000,
+          "imageHeight": 361,
+          "question": "What did the king want to understand?",
+          "discoverQuestion": "Who came to teach Parīkṣit?",
+          "transformQuestion": "Why is the readiness to ask a sincere question a sign of wisdom?",
+          "immersive": {
+            "story": "Many distinguished sages were gathered near Parīkṣit when Śukadeva Gosvāmī arrived. He was a young, spiritually realized teacher. The great assembly recognized his extraordinary knowledge and honored him.\n\nParīkṣit welcomed Śukadeva with great respect. Although he had been a powerful ruler, he now took the position of a student. He wished to know the essential duty of a person, particularly someone whose life was nearing its end.\n\nHis questions were not about increasing his kingdom or defending his reputation. He wanted to understand what one should hear, chant, remember and worship. Śukadeva responded by speaking the beautiful Śrīmad-Bhāgavatam.\n\nThe wonderful accounts of the Lord and His devotees that we read today are connected with this conversation. Parīkṣit’s readiness to listen became an opportunity for the teachings to reach future generations.\n\nA good question can open the door to deep learning. When we hear a story, we might ask why a devotee made a particular choice, how the Lord showed mercy, or what we can practise in our own life. Parīkṣit teaches us that being willing to learn can be more important than appearing to have all the answers.",
+            "reflect": "Parīkṣit approached Śukadeva as a sincere student. His questions directed attention toward the enduring value of hearing and remembrance. This gives a purpose to our own Bhagavatam study. Śukadeva's arrival gave the king the opportunity to hear from a realized teacher. His willingness to listen opened the way for the sacred conversation to unfold.",
+            "transform": "The king’s humility before spiritual knowledge shows that authority does not remove the need for guidance. We can learn to ask meaningful questions without pressure to know everything, making study a relationship with scripture and trustworthy teachers. The importance of the king's inquiry lies not in an attempt to predict the future but in clarifying what matters most. We can use ordinary choices about time to practise hearing, reflection and kindness. These habits help spiritual knowledge move from the page into everyday responsibilities."
+          }
+        }
+      ],
+      "pillar": "Wisdom and critical thinking",
+      "caregiver": "Handle the curse and mortality with sensitivity; do not invite children to imagine their own death or imitate fasting. Emphasize accountability, trusted guidance and meaningful time.",
+      "discoverCase": {
+        "prompt": "You snapped at a friend because you were tired.",
+        "choices": [
+          [
+            "Say sorry and try again.",
+            "Tiredness explains a feeling but need not excuse hurtful words."
+          ],
+          [
+            "Blame your friend.",
+            "Blaming may leave the hurt unresolved."
+          ],
+          [
+            "Take a break and talk when calm.",
+            "A pause helps you choose kinder words."
+          ]
+        ],
+        "mission": "Practise pausing before speaking when frustrated.",
+        "reflection": "What helps you make a better choice?",
+        "outcome": "Recognize anger and repair."
+      },
+      "transformCase": {
+        "prompt": "A leader in your group makes an unfair decision and later admits it. Some want revenge; others want to ignore it.",
+        "choices": [
+          [
+            "Discuss a fair repair and better process.",
+            "Accountability protects trust."
+          ],
+          [
+            "Punish them beyond what is fair.",
+            "Retaliation can create new harm."
+          ],
+          [
+            "Ignore all consequences.",
+            "An apology benefits from meaningful repair."
+          ],
+          [
+            "Seek a trusted adult to mediate.",
+            "Fair guidance can prevent escalation."
+          ]
+        ],
+        "mission": "Reflect privately on one mistake and plan a proportionate repair.",
+        "reflection": "How did Parīkṣit turn regret toward spiritual learning?",
+        "outcome": "Combine accountability, wise priorities and guidance.",
+        "extraReflections": [
+          "How do the responses of Parīkṣit and Śṛṅgi illustrate the need for self-control?",
+          "What does accepting responsibility mean without becoming trapped in guilt?",
+          "Why is the readiness to ask a sincere question a sign of wisdom?"
+        ]
+      },
+      "reflectExtra": "How did he respond to his mistake?",
+      "discoverOutcome": "Recognize anger and repair.",
+      "reflectOutcome": "Choose accountability and repair.",
+      "prompt": "You missed an assignment and feel tempted to blame a friend.",
+      "choices": [
+        [
+          "Explain honestly and make a plan.",
+          "Taking responsibility helps you move forward."
+        ],
+        [
+          "Pretend someone hid it.",
+          "This can cause unfair harm."
+        ],
+        [
+          "Ask a teacher for guidance.",
+          "Help can support a realistic repair."
+        ],
+        [
+          "Give up on all assignments.",
+          "One mistake need not define your future."
+        ]
+      ],
+      "mission": "Choose one unfinished responsibility and take a realistic first step.",
+      "reflection": "How can accepting responsibility lead to a constructive choice?"
     }
   ]
 }

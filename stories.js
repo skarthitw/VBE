@@ -1,9 +1,9 @@
 "use strict";
 // Story positions are opt-in local bookmarks; choices are never retained.
 const storyState={stories:[],current:null,chapter:0,positions:[],remember:false};
-const chapterArt=c=>"./"+c.image+"?v=0.3.9";
+const chapterArt=c=>"./"+c.image+"?v=0.4.0";
 const bookmarkFor=id=>storyState.positions.find(b=>b.id===id);
-const storyArt=s=>"./assets/story-"+s.art+".webp?v=0.3.9";
+const storyArt=s=>"./assets/story-"+s.art+".webp?v=0.4.0";
 function storyReferences(s){const p=node("p",undefined,"source");p.append("Scripture sources: ");s.sources.forEach((source,i)=>{if(i)p.append(" · ");p.append(sourceLink(source))});p.append(". Original child-friendly retelling, not a quotation. Artwork is an artistic interpretation.");return p}
 function renderStories(){$("#story-total").textContent=storyState.stories.length+" illustrated adventures from the Srimad Bhagavatam.";const grid=$("#story-grid");grid.replaceChildren();for(const s of storyState.stories){const card=btn("",()=>openStory(s.id),"story-card");const image=node("img");image.src=storyArt(s);image.alt="";image.width=591;image.height=443;image.loading="lazy";const body=node("span",undefined,"story-card-body");body.append(node("small",s.value+" · "+s.chapters.length+" chapters"),node("strong",s.title),node("span",s.subtitle,"story-description"),node("span",s.pillar,"story-pillar"),node("span",bookmarkFor(s.id)?"Continue · Chapter "+(bookmarkFor(s.id).chapter+1)+" →":"Read story →","story-link"));card.append(image,body);grid.append(card)}const recent=storyState.positions[0],resume=$("#resume-story");resume.hidden=!recent;$("#start").textContent=recent?"Continue reading →":"Read a story →";if(recent){const story=storyState.stories.find(s=>s.id===recent.id);resume.textContent="Continue reading: "+story.title+" · Chapter "+(recent.chapter+1)}$("#clear-reading").disabled=!storyState.positions.length}
 function openStory(id,startOver=false){const s=storyState.stories.find(x=>x.id===id);if(!s)return;storyState.current=s;storyState.chapter=startOver?0:(bookmarkFor(id)?.chapter??0);$("#story-value").textContent=s.value;$("#story-title").textContent=s.title;$("#story-subtitle").textContent=s.subtitle;$("#story-sources").replaceChildren(storyReferences(s));recordReadingPlace();renderStoryChapter();showPanel("story-reader");focusStoryChapter()}
