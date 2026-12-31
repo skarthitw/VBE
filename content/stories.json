@@ -1,5 +1,5 @@
 {
-  "version": "0.3.6",
+  "version": "0.3.7",
   "stories": [
     {
       "id": "dhruva",
@@ -35,7 +35,8 @@
           "imageHeight": 442,
           "question": "What might Dhruva have wanted most when he felt rejected?",
           "discover": "Dhruva wanted to sit on his father's lap, but his stepmother spoke harshly. He felt hurt and cried. His mother Suniti comforted him and encouraged him to seek the Lord.",
-          "discoverQuestion": "Who helped Dhruva when he felt hurt?"
+          "discoverQuestion": "Who helped Dhruva when he felt hurt?",
+          "transformQuestion": "How did Suniti redirect Dhruva's pain without encouraging revenge?"
         },
         {
           "title": "A guide in the forest",
@@ -53,7 +54,8 @@
           "imageHeight": 442,
           "question": "How did Narada help Dhruva direct his determination?",
           "discover": "Dhruva went into the forest. The wise sage Narada taught him how to worship the Lord. Dhruva followed his guidance with determination.",
-          "discoverQuestion": "Who helped Dhruva learn how to worship?"
+          "discoverQuestion": "Who helped Dhruva learn how to worship?",
+          "transformQuestion": "What does Narada's role show about the need for guidance in spiritual practice?"
         },
         {
           "title": "A treasure beyond a throne",
@@ -75,7 +77,8 @@
           "imageHeight": 665,
           "question": "What changed in Dhruva’s understanding of treasure?",
           "discover": "The Lord appeared before Dhruva and blessed him. Dhruva realized that loving the Lord was a greater treasure than becoming powerful.",
-          "discoverQuestion": "What treasure did Dhruva discover?"
+          "discoverQuestion": "What treasure did Dhruva discover?",
+          "transformQuestion": "How does meeting the Lord change the meaning of success?"
         }
       ],
       "prompt": "You worked hard for a school leadership role, but your friend is chosen. You feel embarrassed and jealous. Later your friend asks for your help with the first project.",
@@ -119,7 +122,39 @@
         ],
         "mission": "Name one feeling you had today and tell a trusted adult if you want to.",
         "reflection": "What could help you when you feel left out?"
-      }
+      },
+      "transformCase": {
+        "prompt": "After losing a competition, you notice that your motivation to practise has become a desire to outperform one particular classmate. You also enjoy the skill itself. How would you decide what to pursue?",
+        "choices": [
+          [
+            "Set a personal learning goal and congratulate the winner when ready.",
+            "A goal based on growth can redirect disappointment without denying it."
+          ],
+          [
+            "Use anger as the only reason to practise.",
+            "Anger can provide energy temporarily, but a goal tied to resentment may make success dependent on another person's failure."
+          ],
+          [
+            "Give up the activity because I did not win.",
+            "A setback may invite reflection, not necessarily abandonment of something meaningful."
+          ],
+          [
+            "Discuss the disappointment with a trusted mentor and revise my goals.",
+            "An outside perspective can help separate ambition, hurt and a deeper purpose."
+          ]
+        ],
+        "mission": "For the next three days, choose one small practice goal based on improving or serving rather than beating someone. Privately notice how your motivation changes.",
+        "reflection": "How did Dhruva's desire change from seeking status to valuing the Lord's shelter?",
+        "extraReflections": [
+          "What is the difference between a worthy goal and the need for approval?",
+          "How can guidance change the direction of ambition?",
+          "Can you remain grateful even when a deserved outcome does not come?"
+        ],
+        "outcome": "Discern the difference between ambition, comparison and devotion."
+      },
+      "reflectExtra": "How could Dhruva's change in motivation help you respond to a setback?",
+      "discoverOutcome": "Recognize disappointment and choose kindness.",
+      "reflectOutcome": "Redirect disappointment toward learning instead of resentment."
     },
     {
       "id": "prahlada",
@@ -155,7 +190,8 @@
           "imageHeight": 442,
           "question": "Why was Prahlada’s faith not dependent on approval?",
           "discover": "Prahlada learned to love and serve Lord Vishnu. His father, King Hiranyakashipu, wanted him to care about power. Prahlada told his father what he had learned about devotion.",
-          "discoverQuestion": "Whom did Prahlada love and serve?"
+          "discoverQuestion": "Whom did Prahlada love and serve?",
+          "transformQuestion": "Why did Prahlada value service to Vishnu more than the pursuit of power?"
         },
         {
           "title": "Quiet courage",
@@ -173,7 +209,8 @@
           "imageHeight": 442,
           "question": "How can a person disagree without becoming unkind?",
           "discover": "The king tried to stop Prahlada from worshipping Vishnu. The Lord protected him. Prahlada stayed gentle and shared his devotion with his classmates.",
-          "discoverQuestion": "How did Prahlada show courage and gentleness?"
+          "discoverQuestion": "How did Prahlada show courage and gentleness?",
+          "transformQuestion": "What is the difference between devotion and the desire to win an argument?"
         },
         {
           "title": "The pillar",
@@ -196,7 +233,8 @@
           "imageNote": "The Lord's many arms and powerful form are represented in a child-appropriate, non-graphic interpretation.",
           "question": "Why is seeking trusted help a form of courage in everyday life?",
           "discover": "Lord Narasimha appeared from a pillar and protected Prahlada. The king could not stop the Lord's care for His devotee.",
-          "discoverQuestion": "Who protected Prahlada?"
+          "discoverQuestion": "Who protected Prahlada?",
+          "transformQuestion": "How does divine protection in this pastime differ from the need for practical safety today?"
         }
       ],
       "prompt": "Your friends post a mocking message about a classmate in a private group chat. They ask you to forward it and say you are boring if you refuse.",
@@ -240,7 +278,39 @@
         ],
         "mission": "Practise saying, “I don't want to do that,” with a trusted adult.",
         "reflection": "What is one kind way to be brave?"
-      }
+      },
+      "transformCase": {
+        "prompt": "Your closest friends ridicule your devotional practices and insist that you hide them to belong. You want to retain the friendship without giving up your values. Some messages have started to feel threatening.",
+        "choices": [
+          [
+            "Explain my choice calmly and avoid arguing about their beliefs.",
+            "Respectful conviction need not involve forcing others to agree."
+          ],
+          [
+            "Hide everything important to me to keep their approval.",
+            "Privacy is a choice, but fear of rejection should not be the only reason to abandon a value."
+          ],
+          [
+            "Insult their beliefs publicly to defend mine.",
+            "An attack on others' beliefs may increase harm rather than demonstrate conviction."
+          ],
+          [
+            "Set a boundary and seek a trusted adult's support if the pressure becomes bullying.",
+            "Safe boundaries and adult help are compatible with courage and devotion."
+          ]
+        ],
+        "mission": "Privately choose one devotional or ethical value you want to practise this week. Discuss one safe boundary with a trusted adult; do not confront anyone if unsafe.",
+        "reflection": "How can devotion remain steady without becoming hostility toward people who disagree?",
+        "extraReflections": [
+          "What distinguishes conviction from stubbornness?",
+          "When is seeking protection wiser than trying to handle pressure alone?",
+          "How can respect for others coexist with commitment to Krishna?"
+        ],
+        "outcome": "Practise conviction, compassion and safe boundaries together."
+      },
+      "reflectExtra": "What would calm, respectful courage look like at school?",
+      "discoverOutcome": "Recognize brave and kind actions.",
+      "reflectOutcome": "Respond to peer pressure calmly and seek safe help."
     },
     {
       "id": "sudama",
@@ -276,7 +346,8 @@
           "imageHeight": 442,
           "question": "What made Sudama’s gift meaningful despite its small size?",
           "discover": "Sudama and Krishna had studied together as boys. Later Sudama lived very simply. His wife encouraged him to visit Krishna, and he carried a small gift of flattened rice.",
-          "discoverQuestion": "What gift did Sudama carry?"
+          "discoverQuestion": "What gift did Sudama carry?",
+          "transformQuestion": "What does Sudama's modest gift reveal about the intention behind an offering?"
         },
         {
           "title": "A welcome no one expected",
@@ -294,7 +365,8 @@
           "imageHeight": 442,
           "question": "How did Krishna treat His friend despite their different circumstances?",
           "discover": "Krishna welcomed Sudama with a loving embrace and washed his feet. He gladly accepted the little gift. Krishna honored His friend with great love.",
-          "discoverQuestion": "How did Krishna welcome His friend?"
+          "discoverQuestion": "How did Krishna welcome His friend?",
+          "transformQuestion": "Why is Krishna's treatment of Sudama a contrast to worldly status?"
         },
         {
           "title": "The richest friendship",
@@ -320,7 +392,8 @@
           "imageHeight": 360,
           "question": "Why is Sudama’s devotion more important than receiving wealth?",
           "discover": "Sudama went home happy to have seen Krishna. He found a wonderful home and understood that the Lord had blessed him. He remained devoted.",
-          "discoverQuestion": "What mattered most to Sudama?"
+          "discoverQuestion": "What mattered most to Sudama?",
+          "transformQuestion": "Why should the prosperity at the end not be treated as a guaranteed result of devotion?"
         }
       ],
       "prompt": "Your classmates are comparing expensive birthday gifts online. A close friend gives you a thoughtful handmade card instead. Some classmates laugh at it.",
@@ -364,7 +437,39 @@
         ],
         "mission": "Thank a friend or family member for something kind they did.",
         "reflection": "How can you show that you value a friend?"
-      }
+      },
+      "transformCase": {
+        "prompt": "Your friend cannot afford to join an expensive outing. The group says everyone must pay their share to be included. You want to respect your friend’s privacy and also keep the group together.",
+        "choices": [
+          [
+            "Suggest an affordable or free activity for everyone without naming anyone's finances.",
+            "An inclusive option respects dignity and avoids putting someone on the spot."
+          ],
+          [
+            "Offer to pay publicly without asking my friend.",
+            "Help can be kind, but public attention to finances may embarrass someone; ask privately if appropriate."
+          ],
+          [
+            "Exclude the friend because the plan is already set.",
+            "Convenience is understandable, but exclusion may communicate that friendship depends on money."
+          ],
+          [
+            "Ask my friend privately what they would prefer and suggest a fair compromise.",
+            "Listening first respects the friend's wishes as well as the group's needs."
+          ]
+        ],
+        "mission": "Over three days, notice three ways people show care that do not depend on money. Choose one way to reciprocate with respect.",
+        "reflection": "How does Krishna's welcome of Sudama challenge the idea that a person's worth depends on wealth?",
+        "extraReflections": [
+          "What makes an act of help respectful rather than embarrassing?",
+          "How can we be grateful for resources without judging others by them?",
+          "How does love for the Lord differ from asking the Lord for material rewards?"
+        ],
+        "outcome": "Value a person and their devotion rather than their possessions."
+      },
+      "reflectExtra": "How can you make a friendship feel inclusive without embarrassing anyone?",
+      "discoverOutcome": "Recognize care behind a gift.",
+      "reflectOutcome": "Value friendship beyond money and status."
     },
     {
       "id": "bali",
@@ -404,7 +509,8 @@
           "imageHeight": 442,
           "question": "Why did Bali face a difficult decision?",
           "discover": "Lord Vamana came to King Bali during a sacred ceremony. He asked for land equal to three of His steps. Bali promised to give it, even though his teacher warned him.",
-          "discoverQuestion": "What did Vamana ask Bali to give?"
+          "discoverQuestion": "What did Vamana ask Bali to give?",
+          "transformQuestion": "Why did Bali's teacher's warning create a conflict for him?"
         },
         {
           "title": "A promise tested",
@@ -431,7 +537,8 @@
           "imageNote": "An artistic visualization of Vamana expanding into the universe-encompassing form of Trivikrama.",
           "question": "What made his promise different from an ordinary agreement?",
           "discover": "Bali kept his promise to Vamana. The Lord grew into an immense form and covered the earth and heavens in two steps.",
-          "discoverQuestion": "Why did Bali want to keep his promise?"
+          "discoverQuestion": "Why did Bali want to keep his promise?",
+          "transformQuestion": "What was Bali willing to give up to honor his promise to the Lord?"
         },
         {
           "title": "The third step",
@@ -449,7 +556,8 @@
           "imageHeight": 360,
           "question": "How can integrity coexist with sensible boundaries?",
           "discover": "Bali offered his head for the third step. The Lord was pleased with his devotion and gave him shelter in Sutala.",
-          "discoverQuestion": "How did Lord Vamana bless Bali?"
+          "discoverQuestion": "How did Lord Vamana bless Bali?",
+          "transformQuestion": "How does the Lord's shelter change what we understand by loss?"
         }
       ],
       "prompt": "You agreed to finish your part of a group project tonight. Your friends invite you to an exciting online game at the same time, and the group is relying on you.",
@@ -493,7 +601,39 @@
         ],
         "mission": "Choose one small safe promise and keep it today.",
         "reflection": "Why do promises matter?"
-      }
+      },
+      "transformCase": {
+        "prompt": "You promised a friend you would keep their secret. Then they tell you they are being threatened by another student and ask you not to tell anyone. You want to be trustworthy, but you are worried about their safety.",
+        "choices": [
+          [
+            "Explain that safety matters and help them speak with a trusted adult.",
+            "Integrity can include seeking protection when a promise would keep someone unsafe."
+          ],
+          [
+            "Keep the secret no matter what.",
+            "Keeping a promise is not a reason to leave someone in danger."
+          ],
+          [
+            "Tell the whole class about it.",
+            "Sharing private information widely can cause further harm; choose an appropriate adult instead."
+          ],
+          [
+            "Privately ask a trusted adult for guidance even if my friend is upset.",
+            "Responsible help can be necessary when safety is at stake."
+          ]
+        ],
+        "mission": "Review one harmless commitment you already made. Plan a realistic way to keep it, or renegotiate honestly. Discuss with a trusted adult when a promise must not be kept for safety.",
+        "reflection": "How does Bali's devotion illuminate integrity without implying that every promise must be kept at any cost?",
+        "extraReflections": [
+          "How can truthfulness and protection of others be balanced?",
+          "What makes a commitment ethical rather than merely difficult?",
+          "What is the difference between surrender to the Lord and obeying harmful human pressure?"
+        ],
+        "outcome": "Distinguish ethical commitment from unsafe obedience."
+      },
+      "reflectExtra": "What is one way to keep a safe promise when it becomes inconvenient?",
+      "discoverOutcome": "Understand why safe promises matter.",
+      "reflectOutcome": "Plan commitments honestly and identify when help is needed."
     },
     {
       "id": "govardhan",
@@ -529,7 +669,8 @@
           "imageHeight": 442,
           "question": "How did Indra’s pride affect the community?",
           "discover": "Krishna asked the people of Vrindavan to honor Govardhan Hill, their cows and the brahmanas. They worshipped the hill. Indra became angry.",
-          "discoverQuestion": "Whom did Krishna ask the villagers to honor?"
+          "discoverQuestion": "Whom did Krishna ask the villagers to honor?",
+          "transformQuestion": "Why is Indra's reaction a warning about pride in one's position?"
         },
         {
           "title": "The storm",
@@ -552,7 +693,8 @@
           "imageNote": "Krishna lifted Govardhan Hill on the little finger of His left hand.",
           "question": "What does Krishna’s shelter reveal about His relationship with His devotees?",
           "discover": "Indra sent a fierce storm. Krishna lifted Govardhan Hill on the little finger of His left hand. The people and their cows sheltered beneath it.",
-          "discoverQuestion": "How did Krishna protect the villagers and cows?"
+          "discoverQuestion": "How did Krishna protect the villagers and cows?",
+          "transformQuestion": "How does Krishna's care reveal the nature of shelter?"
         },
         {
           "title": "Seven days together",
@@ -570,7 +712,8 @@
           "imageHeight": 442,
           "question": "Why should we follow practical safety guidance during a real emergency?",
           "discover": "For seven days Krishna held the hill. When Indra stopped the storm, Krishna lowered the hill and everyone returned safely home.",
-          "discoverQuestion": "How long did Krishna hold Govardhan Hill?"
+          "discoverQuestion": "How long did Krishna hold Govardhan Hill?",
+          "transformQuestion": "What does the community's shared shelter suggest about cooperation during difficulty?"
         }
       ],
       "prompt": "During a school emergency drill, a classmate panics and asks you to leave the assigned group with them. You want to help, but the teacher has given clear safety instructions.",
@@ -614,7 +757,39 @@
         ],
         "mission": "Ask your family how you can help look after a shared space safely.",
         "reflection": "How can we help each other feel safe?"
-      }
+      },
+      "transformCase": {
+        "prompt": "Your team relies on one popular leader who dismisses a quieter student's safety concern before an outdoor event. You respect the leader but suspect they have overlooked a risk.",
+        "choices": [
+          [
+            "Raise the concern respectfully and ask the responsible adult to assess it.",
+            "Respect for a leader and responsible questioning can coexist."
+          ],
+          [
+            "Stay silent because the popular person must know best.",
+            "Popularity is not evidence of safety or sound judgment."
+          ],
+          [
+            "Publicly shame the leader for being wrong.",
+            "Correcting a problem does not require humiliating someone."
+          ],
+          [
+            "Follow the adult's safety instructions and help others understand them.",
+            "Practical care for the group remains important regardless of personal disagreements."
+          ]
+        ],
+        "mission": "With an adult, choose one small community care activity during the week, such as keeping a shared space tidy. Notice how cooperation helps everyone.",
+        "reflection": "How can Indra's pride and the villagers' dependence on Krishna teach humility in leadership?",
+        "extraReflections": [
+          "What distinguishes leadership from the desire for recognition?",
+          "How can devotion inspire responsibility for a community?",
+          "Why should faith never replace appropriate safety action?"
+        ],
+        "outcome": "Connect humility and spiritual shelter with practical community care."
+      },
+      "reflectExtra": "How can you help a group stay calm and work together?",
+      "discoverOutcome": "Recognize Krishna's shelter and the value of helping.",
+      "reflectOutcome": "Cooperate with others while following practical safety guidance."
     },
     {
       "id": "gajendra",
@@ -655,7 +830,8 @@
           "imageNote": "The elephant king’s ornaments are an artistic convention; the scene shows the herd before the crocodile attack.",
           "question": "What did Gajendra discover about the limits of power?",
           "discover": "Gajendra was a strong elephant. A crocodile caught his leg when he entered a lake. Even his companions could not pull him free.",
-          "discoverQuestion": "Why did Gajendra need help?"
+          "discoverQuestion": "Why did Gajendra need help?",
+          "transformQuestion": "How did Gajendra's predicament expose the limits of worldly strength?"
         },
         {
           "title": "A prayer from the heart",
@@ -678,7 +854,8 @@
           "imageNote": "The illustration brings the prayer and lotus offering together; the lotus was raised when Gajendra saw the approaching Lord.",
           "question": "How did his remembrance of the Lord change his response?",
           "discover": "Gajendra grew tired. He remembered a prayer from an earlier life and called upon the Supreme Lord. He lifted a lotus as the Lord approached.",
-          "discoverQuestion": "What did Gajendra remember when he needed help?"
+          "discoverQuestion": "What did Gajendra remember when he needed help?",
+          "transformQuestion": "Why does his remembered prayer matter beyond the immediate danger?"
         },
         {
           "title": "The answer to his prayer",
@@ -705,7 +882,8 @@
           "imageNote": "Child-friendly interpretation of the Lord arriving on Garuda, with decorative elephant ornaments; the rescue itself is not shown.",
           "question": "Why is spiritual shelter not a substitute for emergency assistance?",
           "discover": "Lord Hari arrived on Garuda and rescued Gajendra. Gajendra received the Lord's shelter, and the crocodile was also delivered from its curse.",
-          "discoverQuestion": "Who came to help Gajendra?"
+          "discoverQuestion": "Who came to help Gajendra?",
+          "transformQuestion": "What does the Lord's rescue reveal about the value of devotion?"
         }
       ],
       "prompt": "You have tried a difficult assignment several times. Everyone else seems to understand it, and you worry that asking for help will make you look less capable.",
@@ -749,7 +927,39 @@
         ],
         "mission": "Ask a trusted person for help with one tricky task.",
         "reflection": "When is asking for help a brave choice?"
-      }
+      },
+      "transformCase": {
+        "prompt": "You have worked hard on a team assignment, but the deadline approaches and you cannot solve a key problem. You worry that admitting this will change others' opinion of you.",
+        "choices": [
+          [
+            "Explain what I tried and ask for specific help early.",
+            "Honest recognition of limits allows the team to act responsibly."
+          ],
+          [
+            "Pretend the work is almost finished and hope it works out.",
+            "Hiding the difficulty may leave others with less time to help."
+          ],
+          [
+            "Let someone else do everything without learning from them.",
+            "Getting help is valuable, but avoiding your own responsibility can prevent growth."
+          ],
+          [
+            "Ask a teacher or trusted adult for guidance and make a revised plan.",
+            "Seeking direction and continuing your effort can work together."
+          ]
+        ],
+        "mission": "Choose one safe challenge this week. Record privately what you tried, ask one useful question, and practise the next step. If you wish, offer a prayer of gratitude.",
+        "reflection": "What is the difference between depending only on our abilities and taking spiritual shelter while acting responsibly?",
+        "extraReflections": [
+          "Why can asking for help require humility?",
+          "How does remembrance of Krishna differ from expecting every difficulty to vanish?",
+          "What responsibility remains after we receive guidance?"
+        ],
+        "outcome": "Recognize the limits of self-reliance and the value of shelter."
+      },
+      "reflectExtra": "How can asking for help and trying your best work together?",
+      "discoverOutcome": "Recognize when help is needed.",
+      "reflectOutcome": "Balance personal effort and asking for guidance."
     },
     {
       "id": "ambarisha",
@@ -785,7 +995,8 @@
           "imageHeight": 388,
           "question": "Why did Ambarisha consult others before deciding?",
           "discover": "King Ambarisha loved serving the Lord. Sage Durvasa came to visit. When the sage was late for a sacred meal, Ambarisha asked wise advisers what to do and took a little water.",
-          "discoverQuestion": "What did Ambarisha do before making his decision?"
+          "discoverQuestion": "What did Ambarisha do before making his decision?",
+          "transformQuestion": "Why did Ambarisha consult advisers rather than decide impulsively?"
         },
         {
           "title": "Anger changes everything",
@@ -807,7 +1018,8 @@
           "imageHeight": 388,
           "question": "What did Durvasa need to do to repair his offense?",
           "discover": "Durvasa became angry with Ambarisha and tried to harm him. The Lord sent His Sudarshana chakra to protect the king. Lord Narayana told Durvasa to return to Ambarisha.",
-          "discoverQuestion": "Who protected King Ambarisha?"
+          "discoverQuestion": "Who protected King Ambarisha?",
+          "transformQuestion": "What does Durvasa's return to Ambarisha suggest about repairing harm?"
         },
         {
           "title": "A kindness greater than anger",
@@ -829,7 +1041,8 @@
           "imageHeight": 388,
           "question": "How did Ambarisha respond when the sage needed help?",
           "discover": "Durvasa asked for forgiveness. Ambarisha prayed for him and welcomed him to a meal. Durvasa was grateful for his kindness.",
-          "discoverQuestion": "How did Ambarisha show kindness?"
+          "discoverQuestion": "How did Ambarisha show kindness?",
+          "transformQuestion": "Why is Ambarisha's prayer for Durvasa especially significant?"
         }
       ],
       "prompt": "A friend shares an unkind joke about you in front of others. Later they apologize. This is not the first time it has happened, and you are unsure whether to trust them again.",
@@ -873,7 +1086,39 @@
         ],
         "mission": "Practise saying a sincere sorry for a small mistake, or ask an adult to role-play with you.",
         "reflection": "What does a kind apology sound like?"
-      }
+      },
+      "transformCase": {
+        "prompt": "A former friend spreads a hurtful rumor and later apologizes. They want your friendship restored immediately. You are concerned that the behavior might happen again.",
+        "choices": [
+          [
+            "Accept the apology if ready while setting boundaries and allowing trust to rebuild slowly.",
+            "Forgiveness does not require immediate reconciliation or unrestricted trust."
+          ],
+          [
+            "Pretend nothing happened because a good person must forgive immediately.",
+            "Suppressing hurt does not necessarily repair it; accountability and support can matter."
+          ],
+          [
+            "Spread a counter-rumor to teach them a lesson.",
+            "Retaliation may multiply the harm and make repair harder."
+          ],
+          [
+            "Ask a trusted adult to help address the rumor and protect my wellbeing.",
+            "Support is appropriate when a situation is repeated, unsafe or difficult to resolve alone."
+          ]
+        ],
+        "mission": "With a trusted adult if needed, practise describing a harmless conflict using three parts: what happened, how it affected you, and a fair next step. Do not contact anyone unsafe.",
+        "reflection": "How did Ambarisha's compassion differ from approval of Durvasa's conduct?",
+        "extraReflections": [
+          "How do forgiveness, accountability and reconciliation differ?",
+          "Can you wish someone well while maintaining a boundary?",
+          "Why is seeking help not a failure of spiritual character?"
+        ],
+        "outcome": "Understand forgiveness alongside accountability and safety."
+      },
+      "reflectExtra": "What can a sincere apology include besides saying sorry?",
+      "discoverOutcome": "Recognize kindness and a sincere apology.",
+      "reflectOutcome": "Understand hurt, apology and responsible repair."
     },
     {
       "id": "fruit",
@@ -909,7 +1154,8 @@
           "imageHeight": 388,
           "question": "What did Krishna bring to the fruit seller?",
           "discover": "A fruit seller came to Vrindavan. Little Krishna wanted fruit, so He gathered some grain in His small hands and went to meet her.",
-          "discoverQuestion": "What did Krishna carry to the fruit seller?"
+          "discoverQuestion": "What did Krishna carry to the fruit seller?",
+          "transformQuestion": "How does the Lord's childhood exchange reveal intimacy with His devotee?"
         },
         {
           "title": "A tiny offering",
@@ -927,7 +1173,8 @@
           "imageHeight": 388,
           "question": "Why did the woman’s gift matter beyond its market value?",
           "discover": "Most of Krishna's grain fell from His fingers. The fruit seller lovingly filled His hands with fruit.",
-          "discoverQuestion": "How did the fruit seller show love?"
+          "discoverQuestion": "How did the fruit seller show love?",
+          "transformQuestion": "Why was the affection of the seller more important than the quantity of grain?"
         },
         {
           "title": "The surprising basket",
@@ -945,7 +1192,8 @@
           "imageHeight": 388,
           "question": "What is the deepest meaning of the Lord’s reciprocation?",
           "discover": "The fruit seller's basket filled with jewels and gold. Krishna had wonderfully blessed her loving offering.",
-          "discoverQuestion": "What was special about the woman's gift?"
+          "discoverQuestion": "What was special about the woman's gift?",
+          "transformQuestion": "How can the miracle be understood without treating devotion as a transaction?"
         }
       ],
       "prompt": "You have spare materials for a class activity. Someone asks to borrow them, but your friends say you should only help if the person helps you later.",
@@ -989,7 +1237,39 @@
         ],
         "mission": "Do one kind thing for someone without expecting a reward.",
         "reflection": "What small gift can you give with love?"
-      }
+      },
+      "transformCase": {
+        "prompt": "Your school organizes a service activity with awards for the highest donations. You have little to give materially but want to contribute meaningfully. Some peers say service only matters if it is publicly recognized.",
+        "choices": [
+          [
+            "Offer safe time or effort according to my ability.",
+            "Sincere service need not be measured by money or public praise."
+          ],
+          [
+            "Give more than I can afford to avoid embarrassment.",
+            "Generosity does not require ignoring personal or family needs."
+          ],
+          [
+            "Do nothing because my contribution will not win an award.",
+            "A small, sincere contribution can still have real value."
+          ],
+          [
+            "Ask organizers whether several kinds of contributions can be acknowledged fairly.",
+            "An inclusive approach can value different resources and abilities."
+          ]
+        ],
+        "mission": "Choose three small, safe acts of service over the week that require no spending. Reflect privately on whether wanting recognition changes your motivation.",
+        "reflection": "What does the fruit seller's affection reveal about the intention behind devotional service?",
+        "extraReflections": [
+          "What is the difference between seva and seeking a reward?",
+          "Why should we avoid measuring devotion by the price of an offering?",
+          "Can recognition be accepted without making it our purpose?"
+        ],
+        "outcome": "Recognize loving service as distinct from transactions and status."
+      },
+      "reflectExtra": "What is one way to give with care rather than expecting a reward?",
+      "discoverOutcome": "Recognize a small gift given with affection.",
+      "reflectOutcome": "Practise generosity without expecting a reward."
     },
     {
       "id": "yasoda",
@@ -1021,7 +1301,8 @@
           "imageHeight": 388,
           "question": "How was Yashoda remembering Krishna while working?",
           "discover": "Mother Yashoda was making butter and remembering Krishna. She took Him on her lap. When she saw milk about to boil over, she hurried to take care of it.",
-          "discoverQuestion": "What was Mother Yashoda doing?"
+          "discoverQuestion": "What was Mother Yashoda doing?",
+          "transformQuestion": "How did Yashoda's daily work become an expression of remembrance?"
         },
         {
           "title": "The butter-loving child",
@@ -1043,7 +1324,8 @@
           "imageHeight": 388,
           "question": "Why is Krishna’s divine childhood not a model for unsafe mischief?",
           "discover": "Krishna broke a yogurt pot and shared butter with monkeys. Mother Yashoda found Him, followed Him and caught Him.",
-          "discoverQuestion": "Who was Krishna sharing butter with?"
+          "discoverQuestion": "Who was Krishna sharing butter with?",
+          "transformQuestion": "Why should Krishna's divine childhood pastime not be read as permission for harmful mischief?"
         },
         {
           "title": "Two fingers too short",
@@ -1066,7 +1348,8 @@
           "imageNote": "Gentle interpretive image of Yashoda’s loving effort; the binding itself is not depicted.",
           "question": "What does Krishna allowing Himself to be bound reveal about devotion?",
           "discover": "Yashoda tried to bind Krishna with rope, but it was always two fingers too short. Seeing her effort, Krishna lovingly allowed Himself to be bound.",
-          "discoverQuestion": "Why did Krishna finally allow Himself to be bound?"
+          "discoverQuestion": "Why did Krishna finally allow Himself to be bound?",
+          "transformQuestion": "What does Krishna freely allowing Himself to be bound communicate about devotional love?"
         }
       ],
       "prompt": "You want to talk about something important, but your caregiver is busy. You feel ignored and are tempted to interrupt repeatedly or disappear into your screen.",
@@ -1110,7 +1393,39 @@
         ],
         "mission": "Thank a caregiver for something they do for you.",
         "reflection": "How can you show your love and gratitude?"
-      }
+      },
+      "transformCase": {
+        "prompt": "You want your caregiver's attention, but they are managing responsibilities. You know they care, yet feel that they never understand what is important to you. You are tempted to withdraw or respond sharply.",
+        "choices": [
+          [
+            "Ask for a specific time to speak and explain how I feel.",
+            "Clear communication can honor both your needs and their responsibilities."
+          ],
+          [
+            "Keep interrupting until they stop everything.",
+            "The need for attention is real, but repeated interruptions may make conversation harder."
+          ],
+          [
+            "Assume they do not care and stop trying to communicate.",
+            "A busy moment does not always reveal someone's feelings; look for a safe opportunity to talk."
+          ],
+          [
+            "Talk to another trusted adult if I need timely support.",
+            "Being patient does not mean ignoring urgent needs or going without support."
+          ]
+        ],
+        "mission": "Choose one small, safe act of gratitude for a caregiver this week. If you need more support or attention, plan a calm conversation with them or another trusted adult.",
+        "reflection": "What does the Damodara pastime reveal about devotion and the Lord's willingness to respond to love?",
+        "extraReflections": [
+          "How does loving care differ from controlling another person?",
+          "Why can ordinary responsibilities become opportunities for remembrance?",
+          "How can we express affection while respecting needs and boundaries?"
+        ],
+        "outcome": "Recognize love through care, effort and respectful communication."
+      },
+      "reflectExtra": "How can you express both gratitude and a need for attention kindly?",
+      "discoverOutcome": "Notice loving care and express thanks.",
+      "reflectOutcome": "Communicate needs with patience and gratitude."
     },
     {
       "id": "jada",
@@ -1150,7 +1465,8 @@
           "imageHeight": 437,
           "question": "Why was Jada Bharata walking carefully?",
           "discover": "King Rahugana's carriers made Jada Bharata help carry him. Jada Bharata watched the ground carefully to avoid stepping on ants. The king became displeased.",
-          "discoverQuestion": "Why did Jada Bharata walk so carefully?"
+          "discoverQuestion": "Why did Jada Bharata walk so carefully?",
+          "transformQuestion": "Why did Jada Bharata's concern for ants reveal a different perspective on life?"
         },
         {
           "title": "Who am I, really?",
@@ -1172,7 +1488,8 @@
           "imageHeight": 374,
           "question": "What did he explain about bodily labels and the soul?",
           "discover": "The king scolded him, but Jada Bharata calmly explained that the body and social position can change. Our real identity is the spirit soul.",
-          "discoverQuestion": "What did Jada Bharata teach about our real identity?"
+          "discoverQuestion": "What did Jada Bharata teach about our real identity?",
+          "transformQuestion": "How does the distinction between body and soul challenge labels of high and low status?"
         },
         {
           "title": "A king becomes a student",
@@ -1195,7 +1512,8 @@
           "imageNote": "The king’s humble kneeling gesture represents his request for pardon; the verse describes him bowing at Jada Bharata’s feet.",
           "question": "What made Rahugana willing to learn from someone he had insulted?",
           "discover": "The king realized his mistake. He bowed to Jada Bharata, asked forgiveness and listened to his wisdom.",
-          "discoverQuestion": "How did the king show humility?"
+          "discoverQuestion": "How did the king show humility?",
+          "transformQuestion": "What does Rahugana's response show about humility and genuine learning?"
         }
       ],
       "prompt": "Your group is choosing a presenter. A quiet student has a thoughtful idea, but the others dismiss it because the student is not popular.",
@@ -1239,7 +1557,39 @@
         ],
         "mission": "Listen carefully to one person's idea today.",
         "reflection": "Why should we respect others?"
-      }
+      },
+      "transformCase": {
+        "prompt": "Your group is selecting a project leader. A student has high marks and popularity, while another has patiently listened to everyone's ideas and organized the work well. Several friends want to choose based only on popularity.",
+        "choices": [
+          [
+            "Suggest fair criteria such as listening, cooperation and ability to organize.",
+            "Fair criteria help distinguish relevant qualities from social status."
+          ],
+          [
+            "Vote only for my popular friend to keep the group's approval.",
+            "Loyalty to a friend does not require overlooking other people's strengths."
+          ],
+          [
+            "Dismiss the high-scoring student because popular people are always shallow.",
+            "Reversing a stereotype is still judging by appearance rather than evidence."
+          ],
+          [
+            "Ask each person what role they feel comfortable taking.",
+            "This recognizes individual strengths and respects willingness to participate."
+          ]
+        ],
+        "mission": "This week, notice a quality in someone whose contributions are often overlooked. Ask a genuine question or acknowledge that quality without embarrassing them.",
+        "reflection": "How does Jada Bharata's teaching about the spirit soul challenge social ranking and bodily identification?",
+        "extraReflections": [
+          "How can we value spiritual equality without ignoring real differences in skill or responsibility?",
+          "When can a role become confused with a person's worth?",
+          "What can we learn from Rahugana's willingness to reconsider his assumptions?"
+        ],
+        "outcome": "Distinguish spiritual identity from status, appearance and role."
+      },
+      "reflectExtra": "What evidence should matter when choosing someone for a responsibility?",
+      "discoverOutcome": "Recognize the value of listening to others.",
+      "reflectOutcome": "Make fair judgments based on qualities rather than popularity."
     }
   ]
 }

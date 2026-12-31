@@ -43,3 +43,8 @@
 ## 0.3.6
 - Restored ages 8–13 through Discover (8–9), Reflect (10–11), and Transform (12–13).
 - Added 30 short retellings and questions, 10 simpler dilemmas and missions, and 12 simplified Wisdom Lab lessons. Preserved existing source references, illustrations, IDs, bookmark keys, and icon URLs.
+
+## 0.3.7
+- Age Differentiation 2.0: ten independent Transform decision cases, 30 deeper chapter questions, 40 further discussion prompts, and sustained optional Transform missions.
+- Wisdom Lab now uses distinct choice scenarios, reflection questions and missions for all three learning levels.
+- Preserved app identity, icon paths, sources, artwork, reading positions, data schema and previous-cache update mechanism.

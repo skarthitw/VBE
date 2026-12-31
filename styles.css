@@ -27,3 +27,6 @@
 
 /* Three age levels: keep the header usable on narrow screens. */
 .top-actions{flex-wrap:wrap;justify-content:flex-end;min-width:0}#age{max-width:100%;min-width:0;font-size:.85rem}@media(max-width:420px){header{flex-wrap:wrap;gap:.5rem}.top-actions{flex:1;justify-content:flex-start}}
+
+/* Level-specific follow-up questions. */
+.reflection-list{margin:.6rem 0 0;padding-left:1.25rem}.reflection-list li{margin:.4rem 0;line-height:1.55}

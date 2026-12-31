@@ -1,5 +1,5 @@
 {
-  "version": "0.3.6",
+  "version": "0.3.7",
   "status": "source_checked_editorial_review_pending",
   "lessons": [
     {
@@ -53,6 +53,23 @@
               "feedback": "They may need kindness, not punishment."
             }
           ]
+        },
+        "discover": {
+          "prompt": "You feel nervous before reading aloud in class.",
+          "choices": [
+            {
+              "text": "Tell a teacher I feel nervous.",
+              "feedback": "A caring adult can help."
+            },
+            {
+              "text": "Hide my feeling and refuse to try.",
+              "feedback": "It is okay to feel nervous, but you can ask for support."
+            },
+            {
+              "text": "Ask if I can practise first.",
+              "feedback": "A small practice step can build confidence."
+            }
+          ]
         }
       },
       "mission": "Name one feeling and one safe action you could take. You can keep it private.",
@@ -67,7 +84,15 @@
       },
       "caregiver": "Listen without immediately correcting a child's feelings. Ask what they noticed in their body.",
       "discoverQuestion": "What feeling did Arjuna share with Krishna?",
-      "discoverMission": "Name one feeling and talk to a trusted adult if you want."
+      "discoverMission": "Name one feeling and talk to a trusted adult if you want.",
+      "reflectQuestion": "How could naming a feeling help you choose a better action?",
+      "transformQuestion": "How can you acknowledge an emotion without letting it dictate your response?",
+      "transformMission": "For three days, privately notice one feeling and one constructive response. Seek adult help if you feel overwhelmed.",
+      "learningOutcomes": {
+        "discover": "Recognize a feeling.",
+        "young": "Connect feelings with constructive choices.",
+        "older": "Notice emotions without being ruled by them."
+      }
     },
     {
       "week": 2,
@@ -120,6 +145,23 @@
               "feedback": "You can be kind and still appreciate achievement."
             }
           ]
+        },
+        "discover": {
+          "prompt": "A classmate laughs at someone for looking different.",
+          "choices": [
+            {
+              "text": "Speak kindly to the child.",
+              "feedback": "Kindness respects the person."
+            },
+            {
+              "text": "Join the teasing.",
+              "feedback": "Teasing can hurt someone."
+            },
+            {
+              "text": "Tell a trusted adult if it continues.",
+              "feedback": "A trusted adult can help keep everyone safe."
+            }
+          ]
         }
       },
       "mission": "Draw two pictures of yourself at different ages. Discuss what changed and what Krishna teaches about the soul.",
@@ -134,7 +176,15 @@
       },
       "caregiver": "Discuss body changes respectfully. Avoid comparisons about weight or appearance.",
       "discoverQuestion": "What changes as we grow?",
-      "discoverMission": "Draw yourself now and when you were younger."
+      "discoverMission": "Draw yourself now and when you were younger.",
+      "reflectQuestion": "What else matters about a person besides their looks?",
+      "transformQuestion": "How does understanding the eternal soul affect how you treat people whose bodies or circumstances differ?",
+      "transformMission": "Notice three qualities in others that are not related to appearance, and appreciate one respectfully.",
+      "learningOutcomes": {
+        "discover": "Recognize that the body changes.",
+        "young": "Respect others beyond appearance.",
+        "older": "Apply the soul-body distinction to social judgments."
+      }
     },
     {
       "week": 3,
@@ -187,6 +237,23 @@
               "feedback": "You can seek help and also contribute what you can."
             }
           ]
+        },
+        "discover": {
+          "prompt": "You cannot finish a drawing the way you want.",
+          "choices": [
+            {
+              "text": "Ask a trusted person for a tip.",
+              "feedback": "Guidance can help you learn."
+            },
+            {
+              "text": "Throw it away angrily.",
+              "feedback": "It is okay to need a break; throwing it away may not help."
+            },
+            {
+              "text": "Try one small part again.",
+              "feedback": "Small steps can improve a skill."
+            }
+          ]
         }
       },
       "mission": "Try something challenging for five minutes. If you get stuck, ask a trusted person one specific question.",
@@ -201,7 +268,15 @@
       },
       "caregiver": "Model asking for help yourself. Explain that children may seek help from trusted adults.",
       "discoverQuestion": "Whom did Arjuna ask for help?",
-      "discoverMission": "Ask a trusted person to help with one tricky task."
+      "discoverMission": "Ask a trusted person to help with one tricky task.",
+      "reflectQuestion": "How can asking for help make you more capable?",
+      "transformQuestion": "How do humility and self-effort complement each other in learning?",
+      "transformMission": "Try one safe difficult task this week, ask one specific question, and reflect on what changed.",
+      "learningOutcomes": {
+        "discover": "Ask for help when stuck.",
+        "young": "Combine effort with guidance.",
+        "older": "Recognize humility as compatible with personal responsibility."
+      }
     },
     {
       "week": 4,
@@ -254,6 +329,23 @@
               "feedback": "Helping someone learn is different from doing their work."
             }
           ]
+        },
+        "discover": {
+          "prompt": "You can sing well at home.",
+          "choices": [
+            {
+              "text": "Sing a devotional song if you wish.",
+              "feedback": "You can use your ability in service."
+            },
+            {
+              "text": "Say my talent makes me better than everyone.",
+              "feedback": "Talent need not make you proud."
+            },
+            {
+              "text": "Share my skill kindly with someone.",
+              "feedback": "Sharing a talent can help others."
+            }
+          ]
         }
       },
       "mission": "Pick one talent and one small way to use it for someone at home, school or a devotional activity.",
@@ -268,7 +360,15 @@
       },
       "caregiver": "Invite the child to choose a service they genuinely enjoy; do not impose a performance goal.",
       "discoverQuestion": "How can you use a talent to help someone?",
-      "discoverMission": "Use one of your talents to help someone today."
+      "discoverMission": "Use one of your talents to help someone today.",
+      "reflectQuestion": "How can your ability become useful to someone else?",
+      "transformQuestion": "What distinguishes doing something for praise from using a talent in service?",
+      "transformMission": "Choose one talent and use it for a safe act of service twice this week.",
+      "learningOutcomes": {
+        "discover": "Recognize talents as opportunities to help.",
+        "young": "Use a talent purposefully.",
+        "older": "Distinguish service from seeking praise."
+      }
     },
     {
       "week": 5,
@@ -321,6 +421,23 @@
               "feedback": "Public accusations can make repair harder; seek help privately."
             }
           ]
+        },
+        "discover": {
+          "prompt": "You accidentally break a small object.",
+          "choices": [
+            {
+              "text": "Tell a trusted adult honestly.",
+              "feedback": "Honesty builds trust."
+            },
+            {
+              "text": "Blame someone else.",
+              "feedback": "Blaming someone else may cause unfair harm."
+            },
+            {
+              "text": "Ask an adult how I can help fix it.",
+              "feedback": "Taking responsibility can help repair a mistake."
+            }
+          ]
         }
       },
       "mission": "When a small mistake happens, practise admitting it kindly to a safe adult or friend.",
@@ -335,7 +452,15 @@
       },
       "caregiver": "Praise honesty rather than punishing disclosure. Help the child repair a mistake.",
       "discoverQuestion": "Why is telling the truth important?",
-      "discoverMission": "Practise telling the truth about a small mistake."
+      "discoverMission": "Practise telling the truth about a small mistake.",
+      "reflectQuestion": "Why can honesty be difficult when you are afraid of consequences?",
+      "transformQuestion": "What does integrity require when telling the truth might cost you approval?",
+      "transformMission": "For the next three days, practise being honest about ordinary mistakes and making safe repairs where possible.",
+      "learningOutcomes": {
+        "discover": "Recognize honest behavior.",
+        "young": "Understand why truth builds trust.",
+        "older": "Choose integrity while recognizing the cost of approval."
+      }
     },
     {
       "week": 6,
@@ -388,6 +513,23 @@
               "feedback": "A false excuse can hurt trust."
             }
           ]
+        },
+        "discover": {
+          "prompt": "You promised to tidy your books after reading.",
+          "choices": [
+            {
+              "text": "Put the books away.",
+              "feedback": "You keep your small commitment."
+            },
+            {
+              "text": "Pretend I forgot.",
+              "feedback": "Avoiding a promise can reduce trust."
+            },
+            {
+              "text": "Ask for help if needed.",
+              "feedback": "Asking for help can make a safe promise achievable."
+            }
+          ]
         }
       },
       "mission": "Keep one small, safe promise today. If something changes, explain it and agree on a new plan.",
@@ -402,7 +544,15 @@
       },
       "caregiver": "Discuss the difference between a safe commitment and an unsafe secret. Children may always tell trusted adults.",
       "discoverQuestion": "What did Bali choose to do?",
-      "discoverMission": "Keep one small safe promise today."
+      "discoverMission": "Keep one small safe promise today.",
+      "reflectQuestion": "When might a safe promise need a new plan?",
+      "transformQuestion": "How do you distinguish a responsible commitment from an unsafe request?",
+      "transformMission": "Review one commitment this week; follow through or discuss a realistic revised plan before it is due.",
+      "learningOutcomes": {
+        "discover": "Recognize a safe promise.",
+        "young": "Plan and communicate commitments.",
+        "older": "Balance integrity with ethical and safety boundaries."
+      }
     },
     {
       "week": 7,
@@ -455,6 +605,23 @@
               "feedback": "Blame will not complete the task."
             }
           ]
+        },
+        "discover": {
+          "prompt": "A friend asks for help collecting their pencils.",
+          "choices": [
+            {
+              "text": "Help if I can.",
+              "feedback": "Being dependable can be kind."
+            },
+            {
+              "text": "Laugh at the friend.",
+              "feedback": "Laughing may make your friend feel worse."
+            },
+            {
+              "text": "Ask the teacher if we need help.",
+              "feedback": "Trusted adults can help when needed."
+            }
+          ]
         }
       },
       "mission": "Complete an agreed small task, or tell the person early if you need help.",
@@ -469,7 +636,15 @@
       },
       "caregiver": "Discuss trusted adults at home and school and how to contact them safely.",
       "discoverQuestion": "How did their teacher show care?",
-      "discoverMission": "Help someone with a small agreed task."
+      "discoverMission": "Help someone with a small agreed task.",
+      "reflectQuestion": "What makes someone dependable rather than merely popular?",
+      "transformQuestion": "How can reliability coexist with healthy boundaries and asking for support?",
+      "transformMission": "Choose one safe task you agree to do this week, complete it or communicate early if you need help.",
+      "learningOutcomes": {
+        "discover": "Recognize a dependable action.",
+        "young": "Understand how actions build trust.",
+        "older": "Practise reliability without ignoring boundaries."
+      }
     },
     {
       "week": 8,
@@ -522,6 +697,23 @@
               "feedback": "A threat can escalate the situation."
             }
           ]
+        },
+        "discover": {
+          "prompt": "Friends ask you to blame someone else for a toy being lost.",
+          "choices": [
+            {
+              "text": "Say I do not know who lost it.",
+              "feedback": "You can speak honestly without accusing anyone."
+            },
+            {
+              "text": "Blame the child so my friends like me.",
+              "feedback": "False accusations can hurt someone."
+            },
+            {
+              "text": "Ask a teacher to help.",
+              "feedback": "A trusted adult can guide a safe response."
+            }
+          ]
         }
       },
       "mission": "Practise a calm sentence: I don't feel comfortable with that. Use it only in a safe situation.",
@@ -536,7 +728,15 @@
       },
       "caregiver": "Reassure the child that seeking help and staying safe are forms of courage.",
       "discoverQuestion": "What did Prahlada love to learn about?",
-      "discoverMission": "Practise saying no kindly with a trusted adult."
+      "discoverMission": "Practise saying no kindly with a trusted adult.",
+      "reflectQuestion": "What makes telling the truth courageous?",
+      "transformQuestion": "How can conviction, respect and practical safety guide your response to ongoing peer pressure?",
+      "transformMission": "With a trusted adult, rehearse a calm refusal and identify whom to contact if pressure becomes unsafe.",
+      "learningOutcomes": {
+        "discover": "Recognize a brave refusal.",
+        "young": "Respond respectfully to peer pressure.",
+        "older": "Balance conviction, compassion and safety."
+      }
     },
     {
       "week": 9,
@@ -595,6 +795,23 @@
               "feedback": "Criticism does not determine your worth."
             }
           ]
+        },
+        "discover": {
+          "prompt": "Someone gets the game you wanted to play.",
+          "choices": [
+            {
+              "text": "Name my disappointment and take a breath.",
+              "feedback": "You can notice a feeling before acting."
+            },
+            {
+              "text": "Shout at the person.",
+              "feedback": "Shouting may make the situation worse."
+            },
+            {
+              "text": "Ask a trusted adult for help if upset.",
+              "feedback": "It is okay to ask for support."
+            }
+          ]
         }
       },
       "mission": "Name a feeling, notice where you sense it, and choose one safe action. No need to enter it in the app.",
@@ -609,7 +826,15 @@
       },
       "caregiver": "Validate the feeling without endorsing harmful actions. If the issue is bullying, help the child get support.",
       "discoverQuestion": "Who comforted Dhruva when he was upset?",
-      "discoverMission": "Name a feeling and choose one safe action."
+      "discoverMission": "Name a feeling and choose one safe action.",
+      "reflectQuestion": "How could your next action change what happens after a disappointment?",
+      "transformQuestion": "How can disappointment become an opportunity for self-understanding rather than resentment?",
+      "transformMission": "For three days, notice one safe frustration, pause and choose a kind response. Keep reflections private.",
+      "learningOutcomes": {
+        "discover": "Name a feeling after disappointment.",
+        "young": "Choose a constructive response to frustration.",
+        "older": "Redirect disappointment away from resentment."
+      }
     },
     {
       "week": 10,
@@ -662,6 +887,23 @@
               "feedback": "People learn at different rates."
             }
           ]
+        },
+        "discover": {
+          "prompt": "You are learning to draw a flower.",
+          "choices": [
+            {
+              "text": "Try a small part each day.",
+              "feedback": "Steady practice develops skill."
+            },
+            {
+              "text": "Expect a perfect drawing immediately.",
+              "feedback": "Nobody needs to be perfect right away."
+            },
+            {
+              "text": "Ask someone for a helpful tip.",
+              "feedback": "Guidance can help your practice."
+            }
+          ]
         }
       },
       "mission": "Spend a short time practising one small skill or listening attentively to a mantra, then take a break.",
@@ -676,7 +918,15 @@
       },
       "caregiver": "Celebrate consistency, not a perfect result; avoid making practice punitive.",
       "discoverQuestion": "Why are small steps helpful?",
-      "discoverMission": "Practise one safe skill for a short time."
+      "discoverMission": "Practise one safe skill for a short time.",
+      "reflectQuestion": "How can a small practice become a habit?",
+      "transformQuestion": "How can steady devotional practice continue when enthusiasm changes?",
+      "transformMission": "Choose one brief, manageable devotional or learning practice for three days; observe what helps you stay steady.",
+      "learningOutcomes": {
+        "discover": "Recognize the value of small steps.",
+        "young": "Develop a steady practice.",
+        "older": "Sustain a practice even when enthusiasm changes."
+      }
     },
     {
       "week": 11,
@@ -735,6 +985,23 @@
               "feedback": "That may escalate the conflict."
             }
           ]
+        },
+        "discover": {
+          "prompt": "Someone takes a turn before you in a game.",
+          "choices": [
+            {
+              "text": "Pause and ask calmly about my turn.",
+              "feedback": "A calm request can clarify the situation."
+            },
+            {
+              "text": "Push them out of the way.",
+              "feedback": "Pushing can hurt someone."
+            },
+            {
+              "text": "Ask a trusted adult to help if needed.",
+              "feedback": "Adults can support a fair and safe solution."
+            }
+          ]
         }
       },
       "mission": "Practise pausing for a few seconds before replying to an annoying but safe situation. If there is danger, get help immediately.",
@@ -749,7 +1016,15 @@
       },
       "caregiver": "Set a calm example. Help children distinguish manageable irritation from situations requiring adult help.",
       "discoverQuestion": "What can you do when you feel angry?",
-      "discoverMission": "Practise pausing before replying in a safe situation."
+      "discoverMission": "Practise pausing before replying in a safe situation.",
+      "reflectQuestion": "How might a pause help you choose better words?",
+      "transformQuestion": "How can recognizing the desire behind anger help prevent a harmful reaction?",
+      "transformMission": "Practise pausing before responding to an ordinary safe frustration for three days; seek help if a situation is unsafe.",
+      "learningOutcomes": {
+        "discover": "Recognize a calm response to anger.",
+        "young": "Pause before reacting to frustration.",
+        "older": "Understand the role of desire and judgment in anger."
+      }
     },
     {
       "week": 12,
@@ -802,6 +1077,23 @@
               "feedback": "You can choose a manageable start."
             }
           ]
+        },
+        "discover": {
+          "prompt": "It is time to stop playing and help at home.",
+          "choices": [
+            {
+              "text": "Put the device away and do my task.",
+              "feedback": "Choosing a helpful use of time is a form of discipline."
+            },
+            {
+              "text": "Keep playing and ignore the request.",
+              "feedback": "Ignoring a responsibility can affect others."
+            },
+            {
+              "text": "Ask for a short agreed transition.",
+              "feedback": "A fair plan can help you switch activities."
+            }
+          ]
         }
       },
       "mission": "Choose one sense to use in a positive way: listen to a devotional story, speak kindly, or help tidy a shared space.",
@@ -816,7 +1108,15 @@
       },
       "caregiver": "Agree on realistic device breaks together and offer a pleasant offline alternative.",
       "discoverQuestion": "How did Ambarisha use his abilities?",
-      "discoverMission": "Listen to a devotional story or speak kindly."
+      "discoverMission": "Listen to a devotional story or speak kindly.",
+      "reflectQuestion": "How can you use your senses and time with purpose?",
+      "transformQuestion": "What is the difference between suppressing an impulse and directing your abilities toward service?",
+      "transformMission": "Choose one safe screen-free interval or devotional activity each day for three days, with your caregiver's agreement.",
+      "learningOutcomes": {
+        "discover": "Recognize a positive use of time.",
+        "young": "Choose activities intentionally.",
+        "older": "Direct abilities and attention toward purposeful service."
+      }
     }
   ]
 }

@@ -63,3 +63,6 @@ Revised titles, reflection prompts, Decision Lab and missions. Existing chapter 
 
 ### v0.3.6 — Three learning levels
 Restored 8–13 range, added Discover track and compatible preference marker. Reflect and Transform retain prior content. Human editorial and supervised child usability review remain pending.
+
+### v0.3.7 — Age Differentiation 2.0
+Independent story decisions and missions across Discover, Reflect, Transform; differentiated Wisdom Lab reflection and decision activities. Original scripture source links and narratives retained; editorial and supervised child usability review remain pending.

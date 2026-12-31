@@ -14,8 +14,30 @@ const html=fs.readFileSync('index.html','utf8'),js=fs.readFileSync('stories.js',
 assert.match(html,/value="discover">Ages 8–9/);assert.match(html,/value="young" selected>Ages 10–11/);assert.match(html,/value="older">Ages 12–13/);
 assert.match(html,/data-panel="decisions"/);assert.match(html,/id="decision-select"/);
 assert.match(js,/function buildDecisionCase/);assert.match(js,/role","status"/);
-assert.match(worker,/PREVIOUS="vbe-shell-0.3.5"/);
+assert.match(worker,/PREVIOUS="vbe-shell-0.3.6"/);
 console.log('PASS: 10 stable story IDs, 30 reflection prompts, 40 distinct decision responses, 10 missions, existing age keys and previous offline cache.');
 
 const {lessons}=require("../content/lessons.json");for(const l of lessons){assert.ok(l.story.discover.length>35&&l.story.discover.length<l.story.young.length);assert.ok(l.discoverQuestion.endsWith("?")&&l.discoverMission)}
 const P=require("../progress.js");const r=P.record(true,["week-001"],"discover");assert.equal(r.track,"young");assert.equal(r.level,"discover");assert.deepEqual(P.validateRecord(r),r);const backup=P.makeBackup(["week-001"],"discover");assert.deepEqual(P.parseBackup(JSON.stringify(backup)),backup);assert.deepEqual(P.validateRecord({schemaVersion:1,enabled:true,completed:["week-001"],track:"older"}),{schemaVersion:1,enabled:true,completed:["week-001"],track:"older"});console.log("PASS: 30 simplified chapter readings and questions, 10 new decision scenarios and missions, 12 compact Wisdom Lab lessons and compatible Discover preference round-trip.");
+for(const s of stories){
+ const cases=[s.discoverCase,s,s.transformCase];
+ assert.equal(new Set(cases.map(x=>x.prompt)).size,3);
+ assert.equal(new Set(cases.map(x=>x.mission)).size,3);
+ assert.equal(new Set(cases.map(x=>x.reflection)).size,3);
+ assert.equal(s.transformCase.choices.length,4);
+ assert.equal(new Set(s.transformCase.choices.map(c=>c[0])).size,4);
+ assert.equal(s.transformCase.extraReflections.length,3);
+ assert.ok(s.transformCase.outcome&&s.reflectExtra.endsWith("?"));
+ for(const c of s.chapters){assert.ok(c.transformQuestion.endsWith("?"));assert.equal(new Set([c.discoverQuestion,c.question,c.transformQuestion]).size,3)}
+}
+for(const l of lessons){
+ const d=l.dilemma;
+ assert.equal(new Set([d.discover.prompt,d.young.prompt,d.older.prompt]).size,3);
+ assert.equal(d.discover.choices.length,3);
+ assert.equal(new Set([l.discoverQuestion,l.reflectQuestion,l.transformQuestion]).size,3);
+ assert.equal(new Set([l.discoverMission,l.mission,l.transformMission]).size,3);
+ assert.ok(l.reflectQuestion.endsWith("?")&&l.transformQuestion.endsWith("?"));
+}
+console.log("PASS: independent decision prompts, reflections and missions across all 30 story/36 Wisdom Lab cases, 90 age-specific chapter prompts, 40 additional reflection questions.");
+
+for(const s of stories)assert.equal(new Set([s.discoverOutcome,s.reflectOutcome,s.transformCase.outcome]).size,3);for(const l of lessons)assert.equal(new Set(Object.values(l.learningOutcomes)).size,3);console.log("PASS: distinct learning goals for all 66 story and Wisdom Lab level experiences.");
